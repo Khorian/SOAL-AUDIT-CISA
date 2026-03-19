@@ -1,0 +1,899 @@
+// Soal 1: Bloom - Mengingat (C1)
+::Q1:: Manakah dari berikut ini yang merupakan fokus utama dari Tata Kelola TI (IT Governance)? {
+    ~A. Memastikan server selalu menyala 24/7
+    =B. Menyelaraskan strategi TI dengan strategi bisnis organisasi
+    ~C. Membeli teknologi terbaru yang tersedia di pasar
+    ~D. Menambah jumlah staf di departemen TI
+    #### Feedback: Fokus utama Tata Kelola TI adalah penyelarasan strategis (strategic alignment) untuk memastikan TI mendukung pencapaian tujuan bisnis.
+}
+
+// Soal 2: Bloom - Memahami (C2)
+::Q2:: Dalam model pertahanan tiga lapis (Three Lines of Defense), fungsi audit internal berada pada lapis keberapa? {
+    ~A. Lapis pertama (Manajemen operasional)
+    ~B. Lapis kedua (Manajemen risiko dan kepatuhan)
+    =C. Lapis ketiga (Internal Audit)
+    ~D. Lapis keempat (Eksekutif)
+    #### Feedback: Audit internal memberikan asurans independen dan merupakan lapis pertahanan ketiga dalam struktur tata kelola.
+}
+
+// Soal 3: Bloom - Menganalisis (C4)
+::Q3:: Seorang auditor IS menemukan bahwa rencana strategis TI tidak diperbarui selama tiga tahun, padahal organisasi telah melakukan transformasi digital. Risiko TERBESAR yang muncul adalah... {
+    ~A. Penurunan performa server secara teknis
+    ~B. Biaya operasional TI yang tetap stabil
+    =C. Investasi TI yang tidak mendukung tujuan bisnis yang baru
+    ~D. Kurangnya pelatihan bagi staf administrasi
+    #### Feedback: Ketidaksinkronan rencana strategis mengakibatkan misalignment, di mana sumber daya digunakan untuk proyek yang tidak lagi relevan dengan visi bisnis.
+}
+
+// Soal 4: Bloom - Mengingat (C1)
+::Q4:: Siapa yang memiliki tanggung jawab AKHIR (ultimate responsibility) atas tata kelola TI dalam sebuah organisasi? {
+    ~A. Chief Information Officer (CIO)
+    ~B. Manajer Operasional TI
+    =C. Dewan Direksi (Board of Directors)
+    ~D. Auditor Internal
+    #### Feedback: Dewan direksi bertanggung jawab penuh atas pengarahan dan pengawasan tata kelola seluruh organisasi, termasuk TI.
+}
+
+// Soal 5: Bloom - Memahami (C2)
+::Q5:: Manakah dari berikut ini yang merupakan indikator utama (KPI) yang baik untuk mengukur efektivitas manajemen risiko TI? {
+    ~A. Jumlah total komputer di kantor
+    =B. Persentase risiko TI yang telah diidentifikasi dan dimitigasi dalam batas toleransi
+    ~C. Kecepatan koneksi internet di ruang rapat
+    ~D. Jumlah email yang dikirim oleh tim IT
+    #### Feedback: KPI harus mencerminkan hasil dari proses manajemen risiko terhadap tujuan perlindungan aset.
+}
+
+// Soal 6: Bloom - Mengaplikasikan (C3)
+::Q6:: Organisasi memutuskan untuk memindahkan pusat datanya ke penyedia layanan cloud (outsourcing). Manakah yang merupakan langkah PERTAMA yang harus dilakukan auditor dalam meninjau keputusan ini? {
+    =A. Meninjau analisis biaya-manfaat (cost-benefit analysis) dan penilaian risiko terkait cloud
+    ~B. Segera menyetujui kontrak dengan vendor termurah
+    ~C. Menghapus semua backup data lokal
+    ~D. Memecat seluruh staf administrator server lokal
+    #### Feedback: Keputusan strategis seperti outsourcing harus didahului dengan penilaian risiko dan kelayakan bisnis.
+}
+
+// Soal 7: Bloom - Memahami (C2)
+::Q7:: Apa perbedaan mendasar antara Tata Kelola (Governance) dan Manajemen (Management)? {
+    ~A. Tata kelola dilakukan staf, manajemen dilakukan direksi
+    =B. Tata kelola menentukan arah dan pengawasan, manajemen merencanakan dan membangun operasional
+    ~C. Manajemen memberikan otoritas, tata kelola melaksanakan instruksi
+    ~D. Keduanya adalah istilah yang sama dan dapat dipertukarkan
+    #### Feedback: Berdasarkan framework COBIT, Governance (EDM: Evaluate, Direct, Monitor) berbeda dengan Management (PBRM: Plan, Build, Run, Monitor).
+}
+
+// Soal 8: Bloom - Mengingat (C1)
+::Q8:: Dokumen manakah yang menjelaskan bagaimana aset TI harus digunakan secara etis oleh karyawan? {
+    ~A. Rencana pemulihan bencana (DRP)
+    =B. Kebijakan penggunaan yang dapat diterima (Acceptable Use Policy - AUP)
+    ~C. Struktur organisasi TI
+    ~D. Log transaksi basis data
+    #### Feedback: AUP adalah dokumen kebijakan yang menetapkan batasan dan etika penggunaan fasilitas TI oleh personel.
+}
+
+// Soal 9: Bloom - Menganalisis (C4)
+::Q9:: Saat meninjau struktur organisasi, auditor menemukan bahwa Manajer Keamanan Informasi (CISO) melapor langsung kepada Manajer Operasional TI. Mengapa hal ini dianggap sebagai temuan audit? {
+    ~A. Karena Manajer Operasional TI memiliki gaji lebih tinggi
+    ~B. Karena melanggar hierarki administrasi umum
+    =C. Karena terdapat potensi konflik kepentingan (conflict of interest)
+    ~D. Karena CISO seharusnya melapor kepada Vendor
+    #### Feedback: Jika CISO melapor ke operasional, objektivitas dalam melaporkan kerentanan operasional mungkin terkompromi demi kelancaran operasional.
+}
+
+// Soal 10: Bloom - Mengingat (C1)
+::Q10:: Manakah dari kerangka kerja berikut yang paling dikenal luas untuk Tata Kelola TI? {
+    ~A. ISO 9001
+    =B. COBIT
+    ~C. PRINCE2
+    ~D. Six Sigma
+    #### Feedback: COBIT (Control Objectives for Information and Related Technologies) adalah kerangka kerja standar global untuk tata kelola dan manajemen TI.
+}
+
+// Soal 11: Bloom - Memahami (C2)
+::Q11:: Apa tujuan dari IT Steering Committee? {
+    ~A. Memperbaiki komputer yang rusak
+    =B. Memastikan proyek TI selaras dengan prioritas bisnis dan mendapatkan dukungan sumber daya
+    ~C. Menulis kode program untuk aplikasi baru
+    ~D. Mengawasi absensi harian staf TI
+    #### Feedback: Komite pengarah TI berfungsi sebagai jembatan komunikasi antara manajemen eksekutif dan operasional TI.
+}
+
+// Soal 12: Bloom - Mengaplikasikan (C3)
+::Q12:: Sebuah organisasi ingin menerapkan Balanced Scorecard (BSC) untuk TI. Manakah dari perspektif berikut yang TIDAK termasuk dalam BSC tradisional? {
+    ~A. Perspektif Keuangan
+    ~B. Perspektif Pelanggan
+    ~C. Perspektif Proses Internal
+    =D. Perspektif Geopolitik
+    #### Feedback: BSC mencakup empat perspektif: Keuangan, Pelanggan, Proses Internal, serta Pembelajaran dan Pertumbuhan.
+}
+
+// Soal 13: Bloom - Mengingat (C1)
+::Q13:: Manakah dari berikut ini yang merupakan risiko "Top-Down"? {
+    =A. Kegagalan strategi bisnis akibat kurangnya dukungan teknologi
+    ~B. Kesalahan input data oleh staf administrasi
+    ~C. Kabel jaringan yang terputus di ruang server
+    ~D. Lupa mengganti password komputer pribadi
+    #### Feedback: Risiko Top-down berkaitan dengan strategi dan tata kelola di tingkat manajemen senior.
+}
+
+// Soal 14: Bloom - Memahami (C2)
+::Q14:: Dalam manajemen sumber daya manusia TI, praktik "Job Rotation" bertujuan untuk... {
+    ~A. Mengurangi gaji karyawan secara berkala
+    ~B. Memastikan karyawan tidak pernah merasa bosan
+    =C. Mengurangi risiko ketergantungan pada satu individu (key person dependency) dan kecurangan
+    ~D. Menambah jumlah kursi di kantor
+    #### Feedback: Rotasi pekerjaan membantu penyebaran pengetahuan dan meminimalisir risiko manipulasi yang dilakukan oleh satu orang dalam waktu lama.
+}
+
+// Soal 15: Bloom - Menganalisis (C4)
+::Q15:: Auditor IS menemukan bahwa banyak proyek TI yang terlambat dan melebihi anggaran. Langkah pertama untuk mengevaluasi akar masalah ini adalah dengan memeriksa... {
+    ~A. Kecepatan mengetik pengembang perangkat lunak
+    =B. Proses manajemen portofolio dan manajemen proyek
+    ~C. Merek komputer yang dibeli perusahaan
+    ~D. Lokasi kantor cabang perusahaan
+    #### Feedback: Masalah jadwal dan biaya biasanya berakar pada lemahnya tata kelola proyek dan pemantauan investasi TI.
+}
+
+// Soal 16: Bloom - Mengingat (C1)
+::Q16:: Apa fungsi dari IT Strategy Committee? {
+    =B. Memberikan saran kepada Dewan Direksi tentang arah strategis TI
+    ~A. Menginstal perangkat lunak di server
+    ~C. Menghitung tagihan listrik departemen TI
+    ~D. Melakukan audit harian terhadap database
+    #### Feedback: Berbeda dengan Steering Committee, Strategy Committee berada di tingkat dewan dan fokus pada visi jangka panjang.
+}
+
+// Soal 17: Bloom - Memahami (C2)
+::Q17:: Manakah yang merupakan contoh dari "Risk Transfer"? {
+    ~A. Menutup bisnis agar tidak ada risiko
+    =B. Membeli asuransi siber (cyber insurance)
+    ~C. Mengabaikan risiko karena biayanya mahal
+    ~D. Memasang firewall yang sangat mahal
+    #### Feedback: Transfer risiko dilakukan dengan mengalihkan dampak finansial risiko kepada pihak lain, seperti perusahaan asuransi.
+}
+
+// Soal 18: Bloom - Mengaplikasikan (C3)
+::Q18:: Organisasi menerapkan kebijakan "Mandatory Vacation" (Cuti Wajib). Apa tujuan utama kontrol ini dari perspektif audit? {
+    ~A. Menyejahterakan kesehatan mental karyawan
+    ~B. Mengurangi beban listrik kantor saat karyawan cuti
+    =C. Memungkinkan deteksi adanya penyimpangan atau fraud yang disembunyikan oleh karyawan tersebut
+    ~D. Mematuhi undang-undang ketenagakerjaan saja
+    #### Feedback: Saat seseorang cuti wajib, tugasnya diambil alih orang lain sehingga praktik ilegal yang mungkin dilakukan bisa terungkap.
+}
+
+// Soal 19: Bloom - Mengingat (C1)
+::Q19:: Apa yang dimaksud dengan "Risk Appetite"? {
+    ~A. Jumlah uang yang hilang akibat serangan hacker
+    =B. Tingkat risiko yang bersedia diterima organisasi untuk mencapai tujuannya
+    ~C. Daftar semua kemungkinan bencana alam
+    ~D. Keinginan karyawan untuk bekerja di area berisiko
+    #### Feedback: Risk appetite ditentukan oleh dewan direksi sebagai batasan dalam pengambilan keputusan strategis.
+}
+
+// Soal 20: Bloom - Menganalisis (C4)
+::Q20:: Auditor menemukan ketiadaan Service Level Agreement (SLA) dalam kontrak dengan vendor cloud kritis. Dampak TERBURUK dari kondisi ini adalah... {
+    ~A. Vendor tidak akan mengirimkan invoice tepat waktu
+    ~B. Karyawan akan kesulitan melakukan login
+    =C. Organisasi tidak memiliki dasar hukum untuk menuntut performa layanan jika terjadi downtime
+    ~D. Warna tampilan aplikasi cloud tidak sesuai keinginan
+    #### Feedback: Tanpa SLA, organisasi tidak memiliki kepastian tingkat layanan (uptime, response time) yang dapat dipertanggungjawabkan secara hukum.
+}
+
+// Soal 21: Bloom - Mengingat (C1)
+::Q21:: Manakah dari berikut ini yang merupakan kontrol administratif? {
+    =A. Kebijakan keamanan informasi (Security Policy)
+    ~B. Penggunaan firewall pada jaringan
+    ~C. Pengunci pintu biometrik
+    ~D. Sistem deteksi intrusi (IDS)
+    #### Feedback: Kontrol administratif berhubungan dengan kebijakan, prosedur, dan standar organisasi.
+}
+
+// Soal 22: Bloom - Memahami (C2)
+::Q22:: Apa peran utama dari Value Delivery dalam Tata Kelola TI? {
+    ~A. Memastikan semua barang TI dikirim tepat waktu oleh kurir
+    =B. Memastikan TI memberikan manfaat ekonomi dan fungsional yang dijanjikan kepada bisnis
+    ~C. Mengurangi jumlah karyawan di departemen TI
+    ~D. Menjual aset TI yang sudah lama
+    #### Feedback: Value delivery memastikan investasi TI menghasilkan nilai yang selaras dengan rencana bisnis.
+}
+
+// Soal 23: Bloom - Mengaplikasikan (C3)
+::Q23:: Saat meninjau proses Business Continuity Planning (BCP), auditor menemukan bahwa BCP hanya fokus pada TI. Auditor harus merekomendasikan agar... {
+    ~A. BCP dihapus karena terlalu teknis
+    ~B. BCP fokus pada penggajian staf TI saja
+    =C. BCP harus didorong oleh kebutuhan bisnis (business-driven) dan mencakup seluruh operasional organisasi
+    ~D. BCP diserahkan sepenuhnya kepada vendor eksternal
+    #### Feedback: BCP bukan sekadar masalah TI, melainkan kelangsungan seluruh fungsi bisnis organisasi.
+}
+
+// Soal 24: Bloom - Mengingat (C1)
+::Q24:: Apa yang dimaksud dengan "Segregation of Duties" (SoD)? {
+    ~A. Memisahkan departemen TI dengan departemen HRD
+    =B. Memastikan bahwa tidak ada satu orang pun yang memiliki kendali penuh atas suatu transaksi dari awal hingga akhir
+    ~C. Memisahkan gedung kantor pusat dengan gedung server
+    ~D. Memberikan satu tugas besar kepada satu orang saja
+    #### Feedback: SoD adalah prinsip kontrol internal untuk mencegah kesalahan atau fraud dengan membagi tanggung jawab transaksi.
+}
+
+// Soal 25: Bloom - Menganalisis (C4)
+::Q25:: Jika sebuah organisasi memiliki banyak silo (departemen yang bekerja sendiri-sendiri) dalam pengelolaan data TI, risiko utamanya terhadap tata kelola adalah... {
+    ~A. Data menjadi terlalu aman karena terpisah-pisah
+    =B. Inefektivitas dalam pengambilan keputusan dan duplikasi sumber daya yang boros
+    ~C. Kecepatan akses data meningkat secara signifikan
+    ~D. Tidak ada risiko yang berarti
+    #### Feedback: Silo menghambat pandangan holistik organisasi dan menyebabkan pemborosan karena sistem yang tumpang tindih.
+}
+
+// Soal 26: Bloom - Mengingat (C1)
+::Q26:: Apa kepanjangan dari RACI chart yang sering digunakan dalam manajemen TI? {
+    =A. Responsible, Accountable, Consulted, Informed
+    ~B. Reliable, Accurate, Complete, Integrated
+    ~C. Risk, Audit, Control, Inspection
+    ~D. Review, Assessment, Check, Improvement
+    #### Feedback: RACI chart membantu mendefinisikan peran dan tanggung jawab dalam proses bisnis atau proyek.
+}
+
+// Soal 27: Bloom - Memahami (C2)
+::Q27:: Dalam konteks manajemen risiko, apa yang dimaksud dengan "Residual Risk"? {
+    ~A. Risiko yang pertama kali diidentifikasi
+    ~B. Risiko yang hilang setelah memasang firewall
+    =C. Risiko yang tetap ada setelah kontrol internal diterapkan
+    ~D. Risiko yang hanya terjadi pada akhir tahun
+    #### Feedback: Residual Risk = Inherent Risk - Mitigated Risk.
+}
+
+// Soal 28: Bloom - Mengaplikasikan (C3)
+::Q28:: Manakah tindakan pertama jika terjadi insiden keamanan siber yang besar menurut tata kelola yang baik? {
+    ~A. Segera mematikan seluruh listrik di gedung
+    =B. Mengaktifkan tim respon insiden (Incident Response Team) sesuai prosedur yang telah ditetapkan
+    ~C. Membeli server baru
+    ~D. Melakukan konferensi pers tanpa data yang jelas
+    #### Feedback: Respon terstruktur melalui tim terlatih adalah kunci tata kelola insiden yang efektif.
+}
+
+// Soal 29: Bloom - Mengingat (C1)
+::Q29:: Apa fungsi utama dari "Termination Procedures" bagi karyawan yang keluar? {
+    ~A. Memberikan pesangon yang besar
+    =B. Memastikan akses fisik dan logis dicabut segera untuk mencegah sabotase atau pencurian data
+    ~C. Menghapus semua foto karyawan di website perusahaan
+    ~D. Memberikan pesta perpisahan
+    #### Feedback: Prosedur pemutusan hubungan kerja sangat krusial untuk menjaga keamanan aset informasi.
+}
+
+// Soal 30: Bloom - Menganalisis (C4)
+::Q30:: Auditor mengamati bahwa CIO memegang peran sebagai ketua IT Steering Committee. Mengapa ini bisa menjadi masalah tata kelola? {
+    ~A. Karena CIO terlalu sibuk dengan urusan teknis
+    =B. Karena dapat menyebabkan bias di mana keputusan komite terlalu didominasi perspektif TI daripada perspektif bisnis
+    ~C. Karena CIO tidak memiliki pengetahuan tentang keuangan
+    ~D. Karena ketua komite haruslah seorang Auditor
+    #### Feedback: Komite pengarah sebaiknya diketuai oleh eksekutif bisnis agar investasi TI benar-benar didorong oleh kebutuhan bisnis.
+}
+
+// Soal 31: Bloom - Mengingat (C1)
+::Q31:: Manakah dari berikut ini yang merupakan contoh kontrol teknis? {
+    ~A. Pelatihan kesadaran keamanan bagi staf
+    ~B. Kebijakan kata sandi
+    =C. Implementasi sistem enkripsi data
+    ~D. Pemeriksaan latar belakang karyawan (background check)
+    #### Feedback: Kontrol teknis (logical) diimplementasikan melalui perangkat lunak atau perangkat keras.
+}
+
+// Soal 32: Bloom - Memahami (C2)
+::Q32:: Apa tujuan dari IT Assurance? {
+    ~A. Menjamin bahwa tidak akan pernah ada serangan hacker
+    =B. Memberikan keyakinan memadai bahwa kontrol TI beroperasi secara efektif dan efisien
+    ~C. Membeli asuransi paling mahal untuk server
+    ~D. Mengganti semua staf IT yang lambat
+    #### Feedback: Assurance memberikan kepercayaan kepada stakeholder melalui pengujian independen.
+}
+
+// Soal 33: Bloom - Mengaplikasikan (C3)
+::Q33:: Sebuah perusahaan menerapkan kebijakan "Bring Your Own Device" (BYOD). Apa langkah tata kelola paling krusial yang harus diambil? {
+    ~A. Melarang semua karyawan membawa ponsel
+    =B. Menetapkan kebijakan BYOD yang jelas dan menerapkan solusi Mobile Device Management (MDM)
+    ~C. Memberikan ponsel gratis kepada semua orang
+    ~D. Mematikan Wi-Fi kantor
+    #### Feedback: BYOD meningkatkan fleksibilitas tetapi membutuhkan kebijakan dan teknologi kontrol (MDM) untuk melindungi data perusahaan di perangkat pribadi.
+}
+
+// Soal 34: Bloom - Mengingat (C1)
+::Q34:: Apa fungsi dari Quality Assurance (QA) dalam pengembangan sistem? {
+    =A. Memastikan bahwa proses pengembangan mematuhi standar dan prosedur yang ditetapkan
+    ~B. Menulis dokumentasi user manual saja
+    ~C. Membeli lisensi software paling murah
+    ~D. Menghapus bug setelah aplikasi dirilis ke publik
+    #### Feedback: QA berfokus pada kualitas proses (process-oriented) untuk menghasilkan produk yang berkualitas.
+}
+
+// Soal 35: Bloom - Menganalisis (C4)
+::Q35:: Jika auditor menemukan bahwa manajemen risiko TI dilakukan secara ad-hoc dan tidak terdokumentasi, level kematangan (maturity level) organisasi tersebut menurut CMMI adalah... {
+    =A. Level 1 (Initial)
+    ~B. Level 3 (Defined)
+    ~C. Level 5 (Optimized)
+    ~D. Level 0 (Non-existent)
+    #### Feedback: Level 1 ditandai dengan proses yang tidak stabil, ad-hoc, dan bergantung pada kemampuan individu bukan sistem.
+}
+
+// Soal 36: Bloom - Mengingat (C1)
+::Q36:: Apa yang dimaksud dengan "Data Sovereignty"? {
+    ~A. Hak pemilik data untuk menjual datanya
+    =B. Aturan hukum bahwa data tunduk pada hukum negara di mana data tersebut disimpan
+    ~C. Kemampuan data untuk berpindah antar server tanpa hambatan
+    ~D. Penggunaan data hanya untuk raja atau pimpinan perusahaan
+    #### Feedback: Kedaulatan data sangat penting dalam tata kelola cloud lintas negara.
+}
+
+// Soal 37: Bloom - Memahami (C2)
+::Q37:: Apa manfaat utama dari penggunaan kerangka kerja standar seperti ITIL? {
+    ~A. Menghilangkan kebutuhan akan staf TI
+    =B. Menyediakan praktik terbaik (best practices) untuk manajemen layanan TI (ITSM)
+    ~C. Mempercepat koneksi internet secara otomatis
+    ~D. Mengurangi biaya lisensi Microsoft Windows
+    #### Feedback: ITIL fokus pada penyampaian layanan TI yang berkualitas kepada pelanggan bisnis.
+}
+
+// Soal 38: Bloom - Mengaplikasikan (C3)
+::Q38:: Dalam proses akuisisi perangkat lunak baru, langkah tata kelola yang paling tepat untuk memastikan keberhasilan adalah... {
+    ~A. Membeli software yang paling banyak iklannya
+    =B. Melakukan uji tuntas (due diligence) terhadap vendor dan fitur produk
+    ~C. Mengikuti saran dari teman di perusahaan lain saja
+    ~D. Langsung menginstal software tanpa mencoba (testing)
+    #### Feedback: Due diligence memastikan vendor stabil dan produk sesuai dengan kebutuhan spesifik organisasi.
+}
+
+// Soal 39: Bloom - Mengingat (C1)
+::Q39:: Manakah yang merupakan komponen utama dari "IT Governance Framework"? {
+    =A. Struktur organisasi, proses, dan mekanisme relasional
+    ~B. Hanya kabel jaringan dan server
+    ~C. Daftar semua password admin
+    ~D. Buku panduan mengetik cepat
+    #### Feedback: Tata kelola TI melibatkan orang (struktur), cara kerja (proses), dan komunikasi (relasional).
+}
+
+// Soal 40: Bloom - Menganalisis (C4)
+::Q40:: Auditor menemukan bahwa Dewan Direksi jarang menerima laporan tentang status keamanan siber. Risiko tata kelola utama di sini adalah... {
+    ~A. Direksi menjadi kurang populer di mata karyawan
+    =B. Kurangnya pengawasan (oversight) yang dapat menyebabkan kegagalan dalam merespon risiko siber material
+    ~C. Biaya audit menjadi lebih murah
+    ~D. Tidak ada risiko selama departemen IT bekerja dengan baik
+    #### Feedback: Tanpa pelaporan yang tepat, dewan tidak dapat menjalankan fungsi pengawasan dan pengambilan keputusan strategis terkait risiko.
+}
+
+// Soal 41: Bloom - Mengingat (C1)
+::Q41:: Apa tujuan dari "Benchmarking" dalam manajemen TI? {
+    ~A. Membeli bangku baru untuk laboratorium TI
+    =B. Membandingkan performa TI organisasi dengan standar industri atau kompetitor
+    ~C. Menghitung jumlah baris kode program
+    ~D. Menentukan siapa karyawan terbaik setiap bulannya
+    #### Feedback: Benchmarking membantu mengidentifikasi area perbaikan berdasarkan performa pihak lain.
+}
+
+// Soal 42: Bloom - Memahami (C2)
+::Q42:: Manakah yang merupakan peran dari "Data Owner"? {
+    ~A. Melakukan backup data setiap hari
+    =B. Mengklasifikasikan data dan menentukan tingkat perlindungan serta hak akses
+    ~C. Memperbaiki hardware server yang rusak
+    ~D. Menulis kode SQL untuk database
+    #### Feedback: Data owner bertanggung jawab atas klasifikasi dan izin akses data, sementara teknisnya dilakukan oleh Data Custodian.
+}
+
+// Soal 43: Bloom - Mengaplikasikan (C3)
+::Q43:: Sebuah organisasi ingin mengurangi biaya TI tanpa mengorbankan keamanan. Strategi tata kelola yang paling tepat adalah... {
+    ~A. Mematikan firewall di malam hari
+    =B. Melakukan konsolidasi infrastruktur dan standarisasi sistem
+    ~C. Mengurangi gaji staf keamanan informasi
+    ~D. Menggunakan software bajakan
+    #### Feedback: Standarisasi dan konsolidasi mengurangi kompleksitas dan biaya operasional jangka panjang.
+}
+
+// Soal 44: Bloom - Mengingat (C1)
+::Q44:: Apa yang dimaksud dengan "IT Investment Portfolio"? {
+    ~A. Kumpulan foto semua server perusahaan
+    =B. Kumpulan semua investasi TI (proyek, aset, layanan) yang dikelola untuk memaksimalkan nilai
+    ~C. Daftar gaji seluruh staf TI
+    ~D. Dompet digital milik manajer TI
+    #### Feedback: Portofolio membantu manajemen melihat keseimbangan antara risiko dan keuntungan dari berbagai investasi TI.
+}
+
+// Soal 45: Bloom - Menganalisis (C4)
+::Q45:: Auditor menemukan bahwa kebijakan keamanan informasi perusahaan belum ditinjau selama 5 tahun. Tindakan auditor yang paling tepat adalah... {
+    ~A. Membiarkannya karena kebijakan tersebut masih berfungsi
+    ~B. Menghapus kebijakan tersebut
+    =C. Merekomendasikan peninjauan segera untuk memastikan relevansi dengan ancaman terbaru dan perubahan teknologi
+    ~D. Menulis kebijakan baru sendirian tanpa melibatkan manajemen
+    #### Feedback: Kebijakan harus bersifat dinamis dan mencerminkan lingkungan ancaman serta hukum yang berlaku saat ini.
+}
+
+// Soal 46: Bloom - Mengingat (C1)
+::Q46:: Apa peran dari "Chief Risk Officer" (CRO)? {
+    =A. Mengelola dan memantau risiko di seluruh organisasi (enterprise-wide)
+    ~B. Memperbaiki bug pada perangkat lunak
+    ~C. Menjaga pintu masuk gedung
+    ~D. Melakukan penjualan produk kepada pelanggan
+    #### Feedback: CRO memastikan pendekatan manajemen risiko dilakukan secara terintegrasi di semua lini bisnis.
+}
+
+// Soal 47: Bloom - Memahami (C2)
+::Q47:: Mengapa "Change Management" (Manajemen Perubahan) dianggap sebagai bagian dari tata kelola TI? {
+    ~A. Karena mengganti monitor lama dengan yang baru adalah hal sulit
+    =B. Untuk memastikan perubahan pada sistem dilakukan secara terencana, teruji, dan tidak mengganggu layanan bisnis
+    ~C. Agar karyawan tidak protes saat ada aturan baru
+    ~D. Untuk menambah jumlah dokumen administrasi
+    #### Feedback: Manajemen perubahan yang buruk adalah penyebab utama downtime sistem yang tidak terencana.
+}
+
+// Soal 48: Bloom - Mengaplikasikan (C3)
+::Q48:: Auditor menemukan bahwa rencana suksesi (succession plan) untuk posisi kunci di TI tidak tersedia. Rekomendasi utama adalah... {
+    ~A. Segera mencari vendor outsourcing untuk semua posisi
+    =B. Mengidentifikasi dan melatih kandidat internal potensial untuk mengisi posisi kunci di masa depan
+    ~C. Melarang pimpinan TI untuk pensiun
+    ~D. Mengabaikan hal tersebut karena karyawan sekarang masih muda
+    #### Feedback: Rencana suksesi menjamin keberlangsungan operasional dan strategi jika terjadi kehilangan personel kunci.
+}
+
+// Soal 49: Bloom - Mengingat (C1)
+::Q49:: Apa kepanjangan dari GRC? {
+    =A. Governance, Risk, and Compliance
+    ~B. General Risk Control
+    ~C. Government Reporting Center
+    ~D. Global Research Committee
+    #### Feedback: GRC adalah kerangka kerja terintegrasi untuk mengelola tata kelola, risiko, dan kepatuhan.
+}
+
+// Soal 50: Bloom - Menganalisis (C4)
+::Q50:: Jika sebuah organisasi menerapkan "Decentralized IT Governance", tantangan TERBESAR yang dihadapi adalah... {
+    ~A. Biaya lisensi software yang menjadi sangat murah
+    =B. Kesulitan dalam standarisasi sistem dan hilangnya ekonomi skala (economy of scale)
+    ~C. Pengambilan keputusan menjadi terlalu cepat
+    ~D. Seluruh server akan terpusat di satu gedung saja
+    #### Feedback: Desentralisasi memberikan fleksibilitas per unit bisnis, namun seringkali menyebabkan inefisiensi dan keberagaman sistem yang sulit dikelola.
+}
+
+// Soal 51: Bloom - Mengingat (C1)
+::Q51:: Manakah dari berikut ini yang merupakan tujuan utama dari manajemen aset TI? {
+    ~A. Menjual perangkat keras bekas dengan harga tinggi
+    =B. Memastikan semua aset TI diidentifikasi, diklasifikasikan, dan dilindungi selama siklus hidupnya
+    ~C. Menambah jumlah inventaris di gudang
+    ~D. Memastikan setiap karyawan memiliki dua laptop
+    #### Feedback: Manajemen aset memastikan organisasi mengetahui apa yang dimilikinya untuk pengelolaan risiko dan kepatuhan lisensi.
+}
+
+// Soal 52: Bloom - Memahami (C2)
+::Q52:: Apa perbedaan utama antara Business Continuity Planning (BCP) dan Disaster Recovery Planning (DRP)? {
+    ~A. BCP hanya untuk TI, DRP untuk gedung
+    =B. BCP fokus pada kelangsungan proses bisnis, sedangkan DRP fokus pada pemulihan infrastruktur TI
+    ~C. DRP dilakukan sebelum bencana, BCP setelah bencana
+    ~D. Tidak ada perbedaan, keduanya istilah yang sama
+    #### Feedback: BCP bersifat holistik (bisnis), sementara DRP bersifat teknis (pemulihan sistem/data).
+}
+
+// Soal 53: Bloom - Menganalisis (C4)
+::Q53:: Auditor menemukan bahwa organisasi tidak pernah melakukan pengujian (testing) terhadap DRP mereka. Risiko TERBESAR dari temuan ini adalah... {
+    ~A. Biaya penyimpanan data menjadi mahal
+    =B. Rencana pemulihan mungkin tidak berfungsi saat bencana nyata terjadi
+    ~C. Karyawan akan lupa cara menyalakan komputer
+    ~D. Auditor eksternal akan memberikan nilai bagus
+    #### Feedback: Tanpa pengujian berkala, validitas dan kesiapan rencana pemulihan tidak dapat dijamin.
+}
+
+// Soal 54: Bloom - Mengingat (C1)
+::Q54:: Apa yang dimaksud dengan RTO (Recovery Time Objective)? {
+    ~A. Jumlah data yang boleh hilang dalam hitungan jam
+    =B. Target waktu maksimal untuk memulihkan sistem setelah terjadi gangguan
+    ~C. Waktu yang dibutuhkan untuk membeli server baru
+    ~D. Durasi waktu kerja karyawan dalam sehari
+    #### Feedback: RTO menentukan seberapa cepat sistem harus kembali online agar bisnis tidak rugi besar.
+}
+
+// Soal 55: Bloom - Memahami (C2)
+::Q55:: Apa yang dimaksud dengan RPO (Recovery Point Objective)? {
+    =A. Toleransi maksimal kehilangan data yang diukur dalam satuan waktu
+    ~B. Lokasi fisik tempat penyimpanan backup
+    ~C. Kecepatan transfer data saat restore
+    ~D. Jumlah staf yang diperlukan untuk pemulihan
+    #### Feedback: RPO menentukan titik waktu terakhir (last backup) di mana data harus dapat dikembalikan.
+}
+
+// Soal 56: Bloom - Mengaplikasikan (C3)
+::Q56:: Dalam pemilihan lokasi pemulihan (Recovery Site), manakah yang paling cepat untuk diaktifkan namun paling mahal? {
+    ~A. Cold Site
+    ~B. Warm Site
+    =C. Hot Site
+    ~D. Mobile Site
+    #### Feedback: Hot Site sudah dilengkapi dengan hardware, software, dan data yang hampir real-time sehingga pemulihan sangat cepat.
+}
+
+// Soal 57: Bloom - Mengingat (C1)
+::Q57:: Manakah dari berikut ini yang merupakan teknik pengujian DRP yang paling sederhana tanpa mengganggu operasional? {
+    =A. Desk Check / Tabletop Walkthrough
+    ~B. Full Interruption Test
+    ~C. Parallel Test
+    ~D. Simulation Test
+    #### Feedback: Desk check melibatkan peninjauan dokumen rencana oleh tim terkait tanpa simulasi fisik.
+}
+
+// Soal 58: Bloom - Menganalisis (C4)
+::Q58:: Auditor menemukan bahwa organisasi menggunakan satu vendor tunggal untuk seluruh layanan TI (monoculture). Risiko tata kelola utama di sini adalah... {
+    ~A. Biaya lisensi menjadi lebih sederhana
+    =B. Risiko konsentrasi dan ketergantungan tinggi (vendor lock-in)
+    ~C. Vendor akan memberikan diskon besar
+    ~D. Kualitas layanan akan selalu sempurna
+    #### Feedback: Ketergantungan berlebih pada satu vendor menciptakan risiko besar jika vendor tersebut mengalami masalah finansial atau teknis.
+}
+
+// Soal 59: Bloom - Mengingat (C1)
+::Q59:: Apa tujuan dari Business Impact Analysis (BIA)? {
+    ~A. Menghitung jumlah komputer yang rusak
+    =B. Mengidentifikasi proses bisnis kritikal dan dampak jika terjadi gangguan
+    ~C. Menentukan siapa yang harus dipecat saat bencana
+    ~D. Menulis kode program untuk backup otomatis
+    #### Feedback: BIA adalah dasar untuk menetapkan RTO dan RPO dalam strategi BCP.
+}
+
+// Soal 60: Bloom - Memahami (C2)
+::Q60:: Dalam pengelolaan kapasitas (Capacity Management), apa tujuan utamanya? {
+    ~A. Membeli harddisk sebanyak mungkin
+    =B. Memastikan sumber daya TI tersedia sesuai kebutuhan bisnis saat ini dan masa depan secara efisien
+    ~C. Mengurangi jumlah pengguna internet
+    ~D. Menghapus data lama secara acak
+    #### Feedback: Manajemen kapasitas menyeimbangkan antara biaya dan kebutuhan performa sistem.
+}
+
+// Soal 61: Bloom - Mengaplikasikan (C3)
+::Q61:: Saat meninjau kontrak outsourcing, auditor harus memastikan adanya "Right to Audit clause". Apa fungsinya? {
+    ~A. Memberikan hak kepada vendor untuk mengaudit pelanggan
+    =B. Memberikan hak kepada organisasi untuk melakukan audit terhadap fasilitas dan kontrol vendor
+    ~C. Menghilangkan kebutuhan akan audit internal
+    ~D. Memastikan auditor dibayar oleh vendor
+    #### Feedback: Klausa ini menjamin organisasi tetap bisa memverifikasi kepatuhan keamanan di sisi pihak ketiga.
+}
+
+// Soal 62: Bloom - Mengingat (C1)
+::Q62:: Manakah yang merupakan contoh dari risiko kepatuhan (Compliance Risk)? {
+    =A. Kegagalan mematuhi regulasi perlindungan data pribadi (UU PDP/GDPR)
+    ~B. Kerusakan harddisk karena usia
+    ~C. Kesalahan logika dalam kode pemrograman
+    ~D. Persaingan bisnis dengan perusahaan lain
+    #### Feedback: Risiko kepatuhan terkait dengan konsekuensi hukum atau denda akibat melanggar aturan pemerintah atau standar industri.
+}
+
+// Soal 63: Bloom - Memahami (C2)
+::Q63:: Apa manfaat utama dari kebijakan "Cross-training"? {
+    ~A. Mengurangi biaya pelatihan
+    =B. Memitigasi risiko jika personel kunci berhalangan hadir (key person risk)
+    ~C. Memastikan karyawan bekerja lebih dari 12 jam
+    ~D. Mengganti semua staf senior dengan staf junior
+    #### Feedback: Pelatihan silang memastikan lebih dari satu orang memahami tugas tertentu untuk menjaga kontinuitas.
+}
+
+// Soal 64: Bloom - Menganalisis (C4)
+::Q64:: Organisasi mengalami pertumbuhan data yang sangat cepat. Auditor menemukan tidak ada kebijakan retensi data. Dampak utamanya adalah... {
+    ~A. Database menjadi sangat rapi
+    =B. Inefisiensi biaya penyimpanan dan potensi risiko hukum karena menyimpan data sensitif terlalu lama
+    ~C. Kecepatan pencarian data meningkat
+    ~D. Data otomatis terhapus sendiri
+    #### Feedback: Kebijakan retensi menentukan kapan data harus dihapus untuk efisiensi dan kepatuhan hukum.
+}
+
+// Soal 65: Bloom - Mengingat (C1)
+::Q65:: Apa yang dimaksud dengan "Off-site Storage"? {
+    ~A. Menyimpan backup di bawah meja admin
+    =B. Menyimpan salinan data atau backup di lokasi fisik yang berbeda dengan pusat data utama
+    ~C. Menyimpan data di dalam flashdisk pribadi
+    ~D. Menghapus data dari server
+    #### Feedback: Penyimpanan di luar lokasi (off-site) melindungi data dari bencana yang melanda lokasi utama (seperti kebakaran).
+}
+
+// Soal 66: Bloom - Memahami (C2)
+::Q66:: Mengapa SDM (Manusia) dianggap sebagai mata rantai terlemah dalam keamanan informasi? {
+    ~A. Karena manusia tidak bisa menggunakan komputer
+    =B. Karena manusia rentan terhadap manipulasi psikologis (social engineering) dan kesalahan tidak sengaja
+    ~C. Karena gaji manusia terlalu mahal
+    ~D. Karena manusia sering lupa mematikan lampu
+    #### Feedback: Kesalahan manusia atau kelalaian menyumbang persentase besar dalam insiden keamanan.
+}
+
+// Soal 67: Bloom - Mengaplikasikan (C3)
+::Q67:: Auditor sedang meninjau "Quality Management System" (QMS). Manakah standar yang paling relevan? {
+    ~A. ISO 27001
+    =B. ISO 9001
+    ~C. ISO 31000
+    ~D. ISO 22301
+    #### Feedback: ISO 9001 adalah standar internasional untuk manajemen kualitas.
+}
+
+// Soal 68: Bloom - Mengingat (C1)
+::Q68:: Apa fungsi dari "Escrow Agreement" dalam pembelian perangkat lunak? {
+    ~A. Memberikan diskon 50% kepada pembeli
+    =B. Memastikan kode sumber (source code) tersedia bagi pembeli jika vendor bangkrut
+    ~C. Mengizinkan vendor untuk mengambil data pelanggan
+    ~D. Melarang auditor memeriksa sistem
+    #### Feedback: Software Escrow melindungi investasi organisasi jika pengembang aplikasi tidak lagi bisa memberikan dukungan teknis.
+}
+
+// Soal 69: Bloom - Menganalisis (C4)
+::Q69:: Auditor menemukan banyak staf TI memiliki hak akses administratif ke sistem produksi (production). Langkah terbaik yang harus direkomendasikan adalah... {
+    ~A. Menghapus semua akses administratif
+    =B. Menerapkan prinsip "Least Privilege" dan pemantauan log aktivitas admin secara ketat
+    ~C. Memberikan akses admin ke semua karyawan agar adil
+    ~D. Membiarkannya karena mereka adalah orang kepercayaan
+    #### Feedback: Hak akses harus diberikan seminimal mungkin sesuai kebutuhan tugas untuk mengurangi risiko sabotase atau kesalahan.
+}
+
+// Soal 70: Bloom - Mengingat (C1)
+::Q70:: Apa kepanjangan dari ITIL? {
+    =A. Information Technology Infrastructure Library
+    ~B. Internal Technology Inspection List
+    ~C. International Telecommunication Industry Law
+    ~D. Integrated Technical Instruction Log
+    #### Feedback: ITIL adalah kerangka kerja paling populer untuk Manajemen Layanan TI (ITSM).
+}
+
+// Soal 71: Bloom - Memahami (C2)
+::Q71:: Manakah yang merupakan tugas dari "Data Custodian"? {
+    ~A. Menentukan siapa yang boleh mengakses data
+    =B. Menjalankan prosedur backup, penyimpanan, dan perlindungan teknis atas data
+    ~C. Bertanggung jawab atas profitabilitas data
+    ~D. Menjual data ke pihak ketiga
+    #### Feedback: Custodian menangani aspek teknis perlindungan data sesuai instruksi dari Data Owner.
+}
+
+// Soal 72: Bloom - Mengaplikasikan (C3)
+::Q72:: Organisasi ingin memastikan TI mereka ramah lingkungan (Green IT). Manakah langkah yang paling tepat? {
+    ~A. Membeli kertas lebih banyak
+    =B. Melakukan virtualisasi server untuk mengurangi konsumsi energi dan panas
+    ~C. Mematikan AC di ruang server
+    ~D. Menggunakan monitor tabung lama
+    #### Feedback: Virtualisasi mengurangi kebutuhan hardware fisik sehingga menghemat energi dan ruang.
+}
+
+// Soal 73: Bloom - Mengingat (C1)
+::Q73:: Apa tujuan dari "Performance Measurement" dalam tata kelola TI? {
+    ~A. Untuk menghukum karyawan yang lambat
+    =B. Untuk memantau apakah tujuan TI tercapai sesuai rencana melalui KPI
+    ~C. Untuk menghitung kecepatan internet
+    ~D. Untuk menentukan siapa yang paling rajin masuk kantor
+    #### Feedback: Pengukuran kinerja memberikan umpan balik bagi manajemen untuk perbaikan berkelanjutan.
+}
+
+// Soal 74: Bloom - Menganalisis (C4)
+::Q74:: Jika audit menemukan bahwa rencana pemulihan bencana (DRP) disimpan di dalam server yang sama dengan server produksi, masalah utamanya adalah... {
+    ~A. Server akan menjadi lambat
+    =B. Jika server tersebut rusak atau terbakar, rencana pemulihan juga ikut hilang dan tidak bisa diakses
+    ~C. Kapasitas penyimpanan server akan cepat habis
+    ~D. Tidak ada masalah, justru lebih mudah dicari
+    #### Feedback: Salinan DRP harus disimpan di tempat yang berbeda agar tetap tersedia saat terjadi bencana di lokasi utama.
+}
+
+// Soal 75: Bloom - Mengingat (C1)
+::Q75:: Manakah dari berikut ini yang merupakan kontrol detektif? {
+    ~A. Password pada laptop
+    =B. Review log aktivitas harian
+    ~C. Pagar kawat di sekeliling gedung
+    ~D. Kebijakan larangan merokok
+    #### Feedback: Review log berfungsi mendeteksi kejadian yang sudah terjadi.
+}
+
+// Soal 76: Bloom - Memahami (C2)
+::Q76:: Apa itu "Shadow IT"? {
+    ~A. Penggunaan komputer di ruangan gelap
+    =B. Penggunaan perangkat keras atau lunak oleh karyawan tanpa persetujuan resmi departemen TI
+    ~C. Sistem cadangan yang selalu aktif
+    ~D. Tim IT yang bekerja secara rahasia
+    #### Feedback: Shadow IT menciptakan risiko keamanan besar karena sistem tersebut tidak terpantau oleh kontrol resmi perusahaan.
+}
+
+// Soal 77: Bloom - Mengaplikasikan (C3)
+::Q77:: Saat mengaudit kontrak pihak ketiga, auditor menemukan tidak ada klausul ganti rugi (indemnification). Hal ini berarti... {
+    ~A. Kontrol teknis vendor sangat bagus
+    =B. Organisasi mungkin tidak terlindungi secara finansial jika terjadi kerugian akibat kesalahan vendor
+    ~C. Vendor tidak akan pernah melakukan kesalahan
+    ~D. Auditor harus membayar denda tersebut
+    #### Feedback: Klausul ganti rugi melindungi organisasi dari kerugian akibat kelalaian pihak ketiga.
+}
+
+// Soal 78: Bloom - Mengingat (C1)
+::Q78:: Apa peran "Internal Control" dalam organisasi? {
+    =A. Memberikan keyakinan memadai bahwa tujuan organisasi tercapai dan risiko diminimalisir
+    ~B. Menghapus semua risiko hingga nol
+    ~C. Menggantikan peran manajer
+    ~D. Menambah beban kerja karyawan agar tidak santai
+    #### Feedback: Kontrol internal dirancang untuk mengarahkan operasional perusahaan agar tetap pada jalurnya.
+}
+
+// Soal 79: Bloom - Menganalisis (C4)
+::Q79:: Auditor menemukan bahwa anggaran TI ditentukan secara subjektif oleh CEO tanpa melibatkan CIO. Dampak tata kelola yang paling mungkin adalah... {
+    ~A. CEO akan sangat senang
+    =B. Anggaran mungkin tidak mencukupi untuk kebutuhan infrastruktur kritikal atau keamanan
+    ~C. Karyawan akan mendapatkan bonus besar
+    ~D. TI akan menjadi departemen paling canggih
+    #### Feedback: Penyusunan anggaran harus kolaboratif agar sesuai dengan kebutuhan teknis dan strategi bisnis.
+}
+
+// Soal 80: Bloom - Mengingat (C1)
+::Q80:: Apa yang dimaksud dengan "IT Risk Register"? {
+    ~A. Daftar kehadiran staf IT
+    =B. Dokumen yang mencatat semua risiko TI yang teridentifikasi, dampaknya, dan status mitigasinya
+    ~C. Buku tamu di ruang server
+    ~D. Daftar belanja perangkat keras
+    #### Feedback: Risk register adalah alat utama dalam memantau profil risiko organisasi secara berkelanjutan.
+}
+
+// Soal 81: Bloom - Memahami (C2)
+::Q81:: Mengapa "Background Check" (Pemeriksaan Latar Belakang) penting bagi staf TI baru? {
+    ~A. Untuk mengetahui hobi mereka
+    =B. Untuk memitigasi risiko ancaman orang dalam (insider threat) berdasarkan riwayat kriminal atau perilaku masa lalu
+    ~C. Karena prosedur tersebut diwajibkan oleh vendor hardware
+    ~D. Untuk menghitung pajak penghasilan mereka
+    #### Feedback: Staf TI seringkali memiliki hak akses istimewa, sehingga integritas mereka harus divalidasi sejak awal.
+}
+
+// Soal 82: Bloom - Mengaplikasikan (C3)
+::Q82:: Organisasi mengalami insiden siber. Langkah "Lessons Learned" dalam manajemen insiden bertujuan untuk... {
+    ~A. Mencari siapa yang harus disalahkan
+    =B. Memperbaiki proses dan kontrol agar insiden serupa tidak terulang di masa depan
+    ~C. Memberikan hukuman potong gaji
+    ~D. Menutup departemen IT selamanya
+    #### Feedback: Evaluasi pasca-insiden sangat penting untuk peningkatan berkelanjutan (continuous improvement).
+}
+
+// Soal 83: Bloom - Mengingat (C1)
+::Q83:: Apa yang dimaksud dengan "Cold Site"? {
+    =A. Lokasi pemulihan yang hanya menyediakan ruang fisik dan infrastruktur dasar (listrik/pendingin) tanpa komputer
+    ~B. Ruang server yang suhunya sangat dingin
+    ~C. Lokasi pemulihan di kutub utara
+    ~D. Backup data yang disimpan di dalam kulkas
+    #### Feedback: Cold site adalah opsi termurah namun membutuhkan waktu lama untuk aktivasi karena hardware harus dikirim dan diinstal terlebih dahulu.
+}
+
+// Soal 84: Bloom - Menganalisis (C4)
+::Q84:: Auditor menemukan bahwa kriteria klasifikasi data tidak jelas di seluruh organisasi. Risiko utama yang muncul adalah... {
+    ~A. Printer akan sering rusak
+    =B. Data rahasia mungkin tidak terlindungi secara memadai, atau biaya berlebih untuk melindungi data yang tidak penting
+    ~C. Karyawan akan malas membaca dokumen
+    ~D. Warna folder penyimpanan akan berantakan
+    #### Feedback: Klasifikasi data memastikan alokasi sumber daya keamanan tepat sasaran sesuai nilai informasinya.
+}
+
+// Soal 85: Bloom - Mengingat (C1)
+::Q85:: Apa itu "Interdependencies" dalam analisis proses bisnis? {
+    ~A. Hubungan antara pimpinan dan bawahan
+    =B. Keterkaitan antara satu proses bisnis dengan proses bisnis lainnya atau dengan sistem TI tertentu
+    ~C. Jumlah kabel yang terhubung di satu switch
+    ~D. Persaingan antar departemen
+    #### Feedback: Memahami interdependensi sangat krusial saat menyusun urutan pemulihan dalam BCP/DRP.
+}
+
+// Soal 86: Bloom - Memahami (C2)
+::Q86:: Apa peran utama dari "Change Advisory Board" (CAB)? {
+    ~A. Menghalangi semua perubahan pada sistem
+    =B. Menilai, memberikan prioritas, dan memberikan otorisasi terhadap perubahan sistem TI
+    ~C. Menulis kode program untuk fitur baru
+    ~D. Membeli perangkat keras baru
+    #### Feedback: CAB memastikan setiap perubahan telah dinilai risikonya terhadap stabilitas sistem secara keseluruhan.
+}
+
+// Soal 87: Bloom - Mengaplikasikan (C3)
+::Q87:: Dalam sistem penggajian, seorang staf input data juga memiliki akses untuk menyetujui (approve) pembayaran. Kontrol apa yang dilanggar? {
+    ~A. Kontrol fisik
+    =B. Segregation of Duties (Pemisahan Tugas)
+    ~C. Manajemen Kapasitas
+    ~D. Kontrol Lingkungan
+    #### Feedback: SoD mengharuskan fungsi input, persetujuan, dan eksekusi dipisahkan untuk mencegah fraud.
+}
+
+// Soal 88: Bloom - Mengingat (C1)
+::Q88:: Manakah dari berikut ini yang merupakan ancaman "Man-made" (buatan manusia) yang disengaja? {
+    =A. Sabotase oleh karyawan yang kecewa
+    ~B. Banjir bandang
+    ~C. Korsleting listrik karena petir
+    ~D. Gempa bumi
+    #### Feedback: Sabotase adalah ancaman insider threat yang disengaja oleh aktor manusia.
+}
+
+// Soal 89: Bloom - Menganalisis (C4)
+::Q89:: Auditor mengamati bahwa server backup berada di gedung yang sama dengan server produksi. Gedung tersebut berada di area rawan banjir. Risiko utamanya adalah... {
+    ~A. Backup akan basah
+    =B. Kegagalan total sistem dan hilangnya data jika banjir merendam gedung tersebut (Single Point of Failure)
+    ~C. Listrik akan lebih boros
+    ~D. Auditor akan kesulitan berjalan saat banjir
+    #### Feedback: Lokasi backup harus cukup jauh (geographically dispersed) agar tidak terkena dampak bencana lokal yang sama.
+}
+
+// Soal 90: Bloom - Mengingat (C1)
+::Q90:: Apa fungsi dari "Gap Analysis" dalam tata kelola TI? {
+    =A. Membandingkan kondisi saat ini (current state) dengan kondisi yang diinginkan (desired state)
+    ~B. Menghitung celah di pintu ruang server
+    ~C. Menentukan jarak antar gedung kantor
+    ~D. Menghitung waktu luang karyawan
+    #### Feedback: Gap analysis membantu organisasi menentukan langkah-langkah yang diperlukan untuk mencapai target kematangan tertentu.
+}
+
+// Soal 91: Bloom - Memahami (C2)
+::Q91:: Mengapa organisasi perlu melakukan "Vendor Performance Review" secara berkala? {
+    ~A. Untuk mencari alasan memutus kontrak
+    =B. Untuk memastikan vendor memenuhi kewajiban SLA dan standar keamanan yang disepakati
+    ~C. Karena diwajibkan oleh departemen kebersihan
+    ~D. Untuk meminta hadiah dari vendor
+    #### Feedback: Monitoring performa menjamin organisasi mendapatkan nilai yang sesuai dari investasi outsourcing.
+}
+
+// Soal 92: Bloom - Mengaplikasikan (C3)
+::Q92:: Organisasi menerapkan kebijakan "Clear Desk and Clear Screen". Apa tujuan utamanya? {
+    ~A. Agar kantor terlihat bersih saat ada tamu
+    =B. Mengurangi risiko akses tidak sah ke informasi rahasia di meja atau layar komputer yang ditinggalkan
+    ~C. Menghemat penggunaan kertas
+    ~D. Mengurangi biaya pembersihan kantor
+    #### Feedback: Ini adalah kontrol fisik dan administratif dasar untuk melindungi kerahasiaan data di lingkungan kerja.
+}
+
+// Soal 93: Bloom - Mengingat (C1)
+::Q93:: Apa yang dimaksud dengan "IT Balanced Scorecard"? {
+    ~A. Alat untuk menghitung berat server
+    =B. Alat manajemen untuk memantau kinerja TI dari berbagai perspektif melampaui sekadar angka keuangan
+    ~C. Kartu skor untuk pertandingan olahraga karyawan TI
+    ~D. Daftar nilai ujian staf TI
+    #### Feedback: IT BSC menyelaraskan aktivitas TI dengan strategi bisnis melalui indikator kinerja yang seimbang.
+}
+
+// Soal 94: Bloom - Menganalisis (C4)
+::Q94:: Auditor menemukan bahwa manajemen tidak memiliki "Exit Strategy" dalam kontrak cloud. Risiko utama yang dihadapi adalah... {
+    ~A. Vendor akan memberikan layanan selamanya
+    =B. Kesulitan memindahkan data atau beralih ke vendor lain jika kerjasama berakhir
+    ~C. Biaya bulanan cloud akan tetap murah
+    ~D. Server cloud akan meledak
+    #### Feedback: Strategi keluar memastikan organisasi tidak terjebak (lock-in) dan dapat bermigrasi dengan aman.
+}
+
+// Soal 95: Bloom - Mengingat (C1)
+::Q95:: Manakah standar internasional yang fokus pada Manajemen Risiko? {
+    ~A. ISO 14001
+    ~B. ISO 45001
+    =C. ISO 31000
+    ~D. ISO 20000
+    #### Feedback: ISO 31000 menyediakan prinsip dan panduan generik untuk manajemen risiko.
+}
+
+// Soal 96: Bloom - Memahami (C2)
+::Q96:: Apa tujuan dari "User Access Review" yang dilakukan setiap tiga bulan? {
+    ~A. Untuk mengetahui siapa karyawan yang paling sering lembur
+    =B. Memastikan hak akses yang ada masih relevan dengan peran/tugas pengguna saat ini
+    ~C. Menghapus semua user yang tidak pernah chatting
+    ~D. Mengganti username agar lebih keren
+    #### Feedback: Tinjauan berkala mencegah "privilege creep" di mana pengguna memiliki akses yang tidak lagi mereka butuhkan.
+}
+
+// Soal 97: Bloom - Mengaplikasikan (C3)
+::Q97:: Sebuah perusahaan memutuskan untuk mengasuransikan pusat datanya terhadap kebakaran. Ini adalah contoh strategi respon risiko... {
+    ~A. Mitigation
+    ~B. Avoidance
+    =C. Transfer / Sharing
+    ~D. Acceptance
+    #### Feedback: Asuransi adalah cara berbagi risiko finansial dengan pihak ketiga.
+}
+
+// Soal 98: Bloom - Mengingat (C1)
+::Q98:: Manakah dari berikut ini yang merupakan "Key Performance Indicator" (KPI) untuk manajemen masalah (Problem Management)? {
+    ~A. Jumlah kopi yang diminum staf IT
+    =B. Waktu rata-rata untuk mengidentifikasi akar penyebab masalah
+    ~C. Jumlah keyboard yang diganti
+    ~D. Jarak tempuh mobil operasional IT
+    #### Feedback: KPI manajemen masalah berfokus pada kecepatan dan efektivitas dalam menemukan solusi permanen.
+}
+
+// Soal 99: Bloom - Menganalisis (C4)
+::Q99:: Auditor menemukan bahwa pimpinan unit bisnis seringkali melewati (bypass) prosedur pengadaan TI resmi untuk membeli aplikasi cloud sendiri. Ini menunjukkan kegagalan dalam... {
+    ~A. Kecepatan pengadaan
+    =B. Tata Kelola TI (IT Governance) dan kontrol sentralisasi
+    ~C. Kemampuan teknis pimpinan tersebut
+    ~D. Hubungan antara pimpinan dan staf
+    #### Feedback: Pengadaan TI "liar" (Shadow IT) merusak standar keamanan dan efisiensi biaya organisasi.
+}
+
+// Soal 100: Bloom - Mengingat (C1)
+::Q100:: Apa peran utama dari "Board of Directors" dalam tata kelola TI? {
+    =A. Menetapkan arah strategis, menyetujui selera risiko, dan mengawasi kinerja manajemen
+    ~B. Memperbaiki database yang error
+    ~C. Melakukan coding aplikasi mobile
+    ~D. Menjawab telepon dari pelanggan yang komplain
+    #### Feedback: Dewan direksi berada di level tertinggi tata kelola untuk memastikan TI melayani kepentingan stakeholder.
+}

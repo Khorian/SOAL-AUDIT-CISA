@@ -1,0 +1,899 @@
+// Soal 1: Bloom - Mengingat (C1)
+::Q1:: Manakah dari berikut ini yang merupakan tujuan utama dari manajemen rilis (Release Management)? {
+    ~A. Menulis kode program baru setiap hari
+    =B. Memastikan bahwa semua perubahan pada lingkungan produksi dilakukan secara teruji dan terkoordinasi
+    ~C. Membeli lisensi perangkat lunak termurah
+    ~D. Menghapus data lama dari server
+    #### Feedback: Manajemen rilis memastikan integrasi perubahan ke produksi tidak mengganggu layanan yang sudah ada. [Bloom: C1]
+}
+
+// Soal 2: Bloom - Memahami (C2)
+::Q2:: Apa perbedaan utama antara "Incident" dan "Problem" dalam kerangka kerja ITIL? {
+    ~A. Insiden adalah kesalahan besar, problem adalah kesalahan kecil
+    =B. Insiden adalah gangguan layanan yang tidak direncanakan, sedangkan problem adalah akar penyebab dari satu atau lebih insiden
+    ~C. Problem dilaporkan oleh user, insiden dilaporkan oleh vendor
+    ~D. Tidak ada perbedaan, keduanya istilah yang sama
+    #### Feedback: Manajemen insiden fokus pada pemulihan cepat, sedangkan manajemen problem fokus pada pencegahan kejadian berulang. [Bloom: C2]
+}
+
+// Soal 3: Bloom - Menganalisis (C4)
+::Q3:: Auditor menemukan bahwa organisasi tidak memiliki prosedur "Job Scheduling" yang otomatis. Risiko TERBESAR yang muncul adalah... {
+    ~A. Listrik kantor akan lebih boros
+    =B. Ketergantungan pada intervensi manual yang meningkatkan risiko kesalahan manusia dan kegagalan proses batch
+    ~C. Kapasitas harddisk akan cepat penuh
+    ~D. Monitor server akan cepat rusak
+    #### Feedback: Penjadwalan manual rawan terhadap kelalaian manusia yang dapat menyebabkan data tidak diproses tepat waktu. [Bloom: C4]
+}
+
+// Soal 4: Bloom - Mengingat (C1)
+::Q4:: Manakah dari berikut ini yang merupakan perangkat keras yang berfungsi menghubungkan dua jaringan yang berbeda protokol di lapisan Network? {
+    ~A. Switch
+    ~B. Hub
+    =C. Router
+    ~D. Repeater
+    #### Feedback: Router bekerja di Layer 3 (Network) untuk mengarahkan paket data antar jaringan yang berbeda. [Bloom: C1]
+}
+
+// Soal 5: Bloom - Memahami (C2)
+::Q5:: Apa fungsi dari protokol DHCP dalam sebuah jaringan lokal (LAN)? {
+    ~A. Memberikan enkripsi pada email
+    =B. Menugaskan alamat IP secara otomatis kepada perangkat yang terhubung ke jaringan
+    ~C. Membatasi akses internet bagi karyawan
+    ~D. Menghitung jumlah file di dalam server
+    #### Feedback: DHCP (Dynamic Host Configuration Protocol) memudahkan pengelolaan alamat IP secara dinamis. [Bloom: C2]
+}
+
+// Soal 6: Bloom - Mengaplikasikan (C3)
+::Q6:: Organisasi ingin memastikan bahwa suhu di ruang pusat data (Data Center) tetap stabil. Sensor manakah yang harus diperiksa oleh auditor? {
+    ~A. Sensor gerak
+    =B. Environmental Monitoring (Suhu dan Kelembaban)
+    ~C. Sensor asap
+    ~D. Water detector
+    #### Feedback: Kontrol lingkungan sangat krusial untuk mencegah kerusakan perangkat keras akibat panas berlebih (overheating). [Bloom: C3]
+}
+
+// Soal 7: Bloom - Mengingat (C1)
+::Q7:: Apa yang dimaksud dengan "Lights-out Data Center"? {
+    =A. Pusat data yang beroperasi secara otomatis tanpa kehadiran staf manusia di lokasi secara permanen
+    ~B. Pusat data yang lampunya selalu mati untuk menghemat listrik
+    ~C. Pusat data yang tidak memiliki koneksi internet
+    ~D. Pusat data yang hanya berfungsi di malam hari
+    #### Feedback: Lights-out operation mengandalkan manajemen jarak jauh (remote management) untuk efisiensi. [Bloom: C1]
+}
+
+// Soal 8: Bloom - Memahami (C2)
+::Q8:: Apa tujuan utama dari manajemen kapasitas (Capacity Management)? {
+    ~A. Membeli server sebanyak-banyaknya
+    =B. Memastikan sumber daya TI tersedia tepat waktu dan dalam jumlah yang tepat untuk memenuhi kebutuhan bisnis
+    ~C. Menghapus user yang tidak aktif
+    ~D. Mengurangi gaji staf TI
+    #### Feedback: Manajemen kapasitas menyeimbangkan antara performa sistem dan biaya investasi. [Bloom: C2]
+}
+
+// Soal 9: Bloom - Menganalisis (C4)
+::Q9:: Auditor menemukan bahwa log aktivitas administrator (privileged user) tidak ditinjau oleh pihak independen. Dampaknya adalah... {
+    ~A. Server akan menjadi lambat
+    =B. Penyalahgunaan hak akses oleh administrator mungkin tidak terdeteksi (insider threat)
+    ~C. Kapasitas penyimpanan log akan cepat habis
+    ~D. Administrator akan bekerja lebih rajin
+    #### Feedback: Review terhadap privileged user adalah kontrol detektif yang wajib dilakukan untuk menjaga akuntabilitas. [Bloom: C4]
+}
+
+// Soal 10: Bloom - Mengingat (C1)
+::Q10:: Manakah dari berikut ini yang merupakan jenis media transmisi nirkabel? {
+    ~A. Kabel Coaxial
+    =B. Gelombang Mikro (Microwave)
+    ~C. Serat Optik (Fiber Optic)
+    ~D. Kabel UTP
+    #### Feedback: Microwave adalah contoh transmisi nirkabel yang sering digunakan untuk koneksi point-to-point. [Bloom: C1]
+}
+
+// Soal 11: Bloom - Memahami (C2)
+::Q11:: Apa kegunaan dari "Database Management System" (DBMS)? {
+    ~A. Memperbaiki printer yang rusak
+    =B. Menyediakan antarmuka untuk menyimpan, memanipulasi, dan mengambil data secara terorganisir
+    ~C. Mengirim email secara otomatis
+    ~D. Melakukan scanning virus di komputer user
+    #### Feedback: DBMS seperti MySQL atau Oracle mengelola integritas dan keamanan data secara terpusat. [Bloom: C2]
+}
+
+// Soal 12: Bloom - Mengaplikasikan (C3)
+::Q12:: Saat mengaudit jaringan Wi-Fi perusahaan, auditor menemukan penggunaan enkripsi WEP. Rekomendasi utama adalah... {
+    ~A. Menambah jumlah access point
+    =B. Mengganti WEP dengan WPA2 atau WPA3 yang lebih aman
+    ~C. Mematikan Wi-Fi selamanya
+    ~D. Menurunkan kecepatan internet
+    #### Feedback: WEP memiliki kerentanan keamanan yang serius dan sangat mudah ditembus oleh penyerang. [Bloom: C3]
+}
+
+// Soal 13: Bloom - Mengingat (C1)
+::Q13:: Apa yang dimaksud dengan "Cold Boot" pada komputer? {
+    =A. Memulai ulang komputer dari kondisi mati total (power off)
+    ~B. Memasukkan komputer ke dalam kulkas
+    ~C. Menginstal sistem operasi baru
+    ~D. Menjalankan antivirus saat sistem berjalan
+    #### Feedback: Cold boot membersihkan memori (RAM) secara total dari sisa data residu. [Bloom: C1]
+}
+
+// Soal 14: Bloom - Memahami (C2)
+::Q14:: Apa fungsi utama dari UPS (Uninterruptible Power Supply) di ruang server? {
+    ~A. Mendinginkan ruangan
+    =B. Menyediakan daya listrik sementara saat terjadi kegagalan sumber listrik utama (PLN)
+    ~C. Mengenkripsi data di dalam harddisk
+    ~D. Mempercepat koneksi internet
+    #### Feedback: UPS memberikan waktu bagi administrator untuk melakukan shutdown sistem secara aman saat listrik padam. [Bloom: C2]
+}
+
+// Soal 15: Bloom - Menganalisis (C4)
+::Q15:: Auditor menemukan bahwa "Asset Inventory" perangkat keras terakhir diperbarui dua tahun lalu. Risiko utamanya adalah... {
+    ~A. Perangkat akan cepat berdebu
+    =B. Kesulitan dalam pemeliharaan, penilaian risiko, serta potensi kehilangan aset yang tidak terdeteksi
+    ~C. Biaya listrik akan naik
+    ~D. Karyawan akan mendapatkan laptop baru
+    #### Feedback: Inventaris yang akurat adalah dasar dari manajemen aset dan keamanan fisik. [Bloom: C4]
+}
+
+// Soal 16: Bloom - Mengingat (C1)
+::Q16:: Apa kepanjangan dari RAID dalam arsitektur penyimpanan data? {
+    =A. Redundant Array of Independent Disks
+    ~B. Rapid Access to Integrated Data
+    ~C. Random Allocation of Internet Devices
+    ~D. Reliable Archive of Information and Documents
+    #### Feedback: RAID digunakan untuk meningkatkan performa atau toleransi kesalahan (fault tolerance) pada media penyimpanan. [Bloom: C1]
+}
+
+// Soal 17: Bloom - Memahami (C2)
+::Q17:: Dalam model OSI, di lapisan manakah proses "routing" data terjadi? {
+    ~A. Data Link Layer
+    =B. Network Layer
+    ~C. Transport Layer
+    ~D. Physical Layer
+    #### Feedback: Layer 3 (Network) bertanggung jawab atas pengalamatan IP dan penentuan jalur data (routing). [Bloom: C2]
+}
+
+// Soal 18: Bloom - Mengaplikasikan (C3)
+::Q18:: Organisasi ingin meminimalkan waktu henti (downtime) jika salah satu server database gagal. Teknologi manakah yang paling tepat? {
+    ~A. Single server
+    =B. Clustering (High Availability Cluster)
+    ~C. Off-site storage
+    ~D. Tape backup
+    #### Feedback: Clustering memungkinkan server cadangan mengambil alih tugas server utama secara instan saat terjadi kegagalan. [Bloom: C3]
+}
+
+// Soal 19: Bloom - Mengingat (C1)
+::Q19:: Apa fungsi dari protokol SNMP? {
+    ~A. Mengirim file antar server
+    =B. Mengelola dan memantau perangkat jaringan dari jarak jauh
+    ~C. Mengenkripsi lalu lintas web
+    ~D. Membuat website menjadi lebih interaktif
+    #### Feedback: SNMP (Simple Network Management Protocol) digunakan untuk memantau status kesehatan perangkat jaringan. [Bloom: C1]
+}
+
+// Soal 20: Bloom - Menganalisis (C4)
+::Q20:: Jika auditor menemukan bahwa backup data dilakukan setiap hari, tetapi "Restore Test" tidak pernah dilakukan, maka... {
+    ~A. Backup tersebut pasti aman
+    =B. Tidak ada jaminan bahwa data di dalam media backup dapat digunakan saat dibutuhkan (integritas backup diragukan)
+    ~C. Kapasitas backup akan cepat penuh
+    ~D. Organisasi akan menghemat biaya operasional
+    #### Feedback: Tanpa pengujian pemulihan, media backup bisa saja rusak atau datanya korup tanpa diketahui. [Bloom: C4]
+}
+
+// Soal 21: Bloom - Mengingat (C1)
+::Q21:: Manakah dari berikut ini yang merupakan contoh kontrol fisik di pusat data? {
+    =A. Biometric Access Control (Sidik Jari/Wajah)
+    ~B. Password pada aplikasi
+    ~C. Firewall jaringan
+    ~D. Kebijakan penggunaan internet
+    #### Feedback: Kontrol fisik membatasi akses manusia secara nyata ke fasilitas sensitif. [Bloom: C1]
+}
+
+// Soal 22: Bloom - Memahami (C2)
+::Q22:: Apa yang dimaksud dengan "Latency" dalam jaringan komputer? {
+    ~A. Jumlah data yang dikirim per detik
+    =B. Waktu tunda atau keterlambatan dalam pengiriman paket data dari pengirim ke penerima
+    ~C. Panjang kabel jaringan
+    ~D. Jumlah komputer yang terhubung
+    #### Feedback: Latensi rendah sangat penting untuk aplikasi real-time seperti VoIP atau video conferencing. [Bloom: C2]
+}
+
+// Soal 23: Bloom - Mengaplikasikan (C3)
+::Q23:: Auditor ingin memverifikasi apakah ada perubahan parameter pada database produksi. Dokumen manakah yang paling relevan untuk diperiksa? {
+    ~A. Daftar gaji karyawan
+    =B. Database Change Logs atau Audit Trail
+    ~C. Brosur dari vendor database
+    ~D. Sertifikat pelatihan administrator
+    #### Feedback: Audit trail database mencatat aktivitas modifikasi data atau struktur database. [Bloom: C3]
+}
+
+// Soal 24: Bloom - Mengingat (C1)
+::Q24:: Apa kepanjangan dari SAN dalam teknologi penyimpanan? {
+    =A. Storage Area Network
+    ~B. Secure Access Node
+    ~C. System Analysis and Network
+    ~D. Server and Network
+    #### Feedback: SAN adalah jaringan khusus yang menghubungkan server dengan perangkat penyimpanan data masal (storage). [Bloom: C1]
+}
+
+// Soal 25: Bloom - Menganalisis (C4)
+::Q25:: Auditor mengamati kabel jaringan di ruang server tidak berlabel dan berantakan. Risiko teknis utama yang dihadapi adalah... {
+    ~A. Kabel akan cepat berdebu
+    =B. Kesalahan saat melakukan troubleshooting atau pemeliharaan yang dapat menyebabkan downtime tidak sengaja
+    ~C. Kecepatan internet akan menurun drastis
+    ~D. Kabel akan dimakan tikus
+    #### Feedback: Manajemen kabel (cable management) yang buruk mempersulit identifikasi koneksi saat terjadi gangguan. [Bloom: C4]
+}
+
+// Soal 26: Bloom - Mengingat (C1)
+::Q26:: Apa itu "Mainframe"? {
+    =A. Komputer besar berperforma tinggi yang digunakan untuk memproses data masal (seperti transaksi bank)
+    ~B. Kerangka fisik lemari server
+    ~C. Komputer pribadi yang sangat tipis
+    ~D. Sistem operasi untuk smartphone
+    #### Feedback: Mainframe dikenal karena stabilitas dan kemampuannya menangani volume transaksi yang sangat besar. [Bloom: C1]
+}
+
+// Soal 27: Bloom - Memahami (C2)
+::Q27:: Apa keuntungan utama dari "Server Virtualization"? {
+    ~A. Menghilangkan kebutuhan akan sistem operasi
+    =B. Efisiensi penggunaan perangkat keras dengan menjalankan beberapa server virtual di satu mesin fisik
+    ~C. Membuat internet menjadi lebih aman
+    ~D. Mengurangi kebutuhan akan database
+    #### Feedback: Virtualisasi menghemat biaya hardware, ruang, dan konsumsi energi. [Bloom: C2]
+}
+
+// Soal 28: Bloom - Mengaplikasikan (C3)
+::Q28:: Sebuah perusahaan ingin menghubungkan kantor cabang di kota lain secara aman melalui internet publik. Teknologi mana yang paling tepat? {
+    ~A. Dial-up
+    =B. Virtual Private Network (VPN)
+    ~C. Hub biasa
+    ~D. Kabel UTP sepanjang kota
+    #### Feedback: VPN menciptakan terowongan terenkripsi (encrypted tunnel) di atas jaringan publik. [Bloom: C3]
+}
+
+// Soal 29: Bloom - Mengingat (C1)
+::Q29:: Apa fungsi utama dari sistem monitor "Patch Management"? {
+    ~A. Menambah fitur baru pada aplikasi
+    =B. Mengidentifikasi, menguji, dan menginstal pembaruan keamanan pada sistem secara teratur
+    ~C. Menghitung jumlah klik mouse user
+    ~D. Membeli lisensi secara otomatis
+    #### Feedback: Patch management yang baik adalah pertahanan utama terhadap kerentanan yang diketahui (known vulnerabilities). [Bloom: C1]
+}
+
+// Soal 30: Bloom - Menganalisis (C4)
+::Q30:: Auditor menemukan bahwa file "Master Password" administrator disimpan di file teks biasa (plaintext) di desktop server. Risiko utamanya adalah... {
+    ~A. Desktop akan terlihat berantakan
+    =B. Siapa pun yang memiliki akses fisik atau logis ke server tersebut dapat dengan mudah mengambil alih seluruh sistem
+    ~C. Monitor server akan cepat rusak
+    ~D. Administrator akan lupa password-nya
+    #### Feedback: Kredensial sensitif harus disimpan dalam pengelola kata sandi yang terenkripsi (vault). [Bloom: C4]
+}
+
+// Soal 31: Bloom - Mengingat (C1)
+::Q31:: Manakah dari berikut ini yang merupakan perangkat Layer 2 (Data Link)? {
+    =A. Switch
+    ~B. Router
+    ~C. Firewall
+    ~D. Kabel Serat Optik
+    #### Feedback: Switch bekerja menggunakan alamat fisik (MAC address) untuk mengirimkan data ke port yang tepat. [Bloom: C1]
+}
+
+// Soal 32: Bloom - Memahami (C2)
+::Q32:: Apa tujuan dari "Help Desk / Service Desk" dalam manajemen TI? {
+    ~A. Tempat istirahat staf TI
+    =B. Menjadi titik kontak tunggal (Single Point of Contact) antara pengguna dan departemen TI untuk menangani keluhan dan permintaan
+    ~C. Menjual perangkat keras kepada karyawan
+    ~D. Menulis laporan tahunan perusahaan
+    #### Feedback: Service desk memfasilitasi komunikasi dan penyelesaian masalah teknis bagi pengguna akhir. [Bloom: C2]
+}
+
+// Soal 33: Bloom - Mengaplikasikan (C3)
+::Q33:: Jika sebuah organisasi ingin membagi satu jaringan fisik menjadi beberapa segmen logis untuk keamanan. Teknologi mana yang digunakan? {
+    ~A. VPN
+    =B. VLAN (Virtual Local Area Network)
+    ~C. NAT
+    ~D. DNS
+    #### Feedback: VLAN memungkinkan pemisahan lalu lintas data antar departemen meskipun berada pada switch yang sama. [Bloom: C3]
+}
+
+// Soal 34: Bloom - Mengingat (C1)
+::Q34:: Apa fungsi dari protokol DNS? {
+    ~A. Mengenkripsi password
+    =B. Menerjemahkan nama domain (seperti google.com) menjadi alamat IP yang dapat dipahami komputer
+    ~C. Mempercepat pengiriman email
+    ~D. Melindungi server dari petir
+    #### Feedback: DNS adalah "buku telepon" internet yang memetakan nama ke alamat IP. [Bloom: C1]
+}
+
+// Soal 35: Bloom - Menganalisis (C4)
+::Q35:: Dalam audit pusat data, auditor melihat kabel listrik dan kabel data diletakkan di jalur yang sama secara berdampingan tanpa pelindung. Risikonya adalah... {
+    ~A. Kabel listrik akan menjadi panas
+    =B. Gangguan elektromagnetik (EMI) yang dapat menyebabkan korupsi data atau penurunan performa jaringan
+    ~C. Kabel data akan mengeluarkan api
+    ~D. Tidak ada risiko selama kabelnya baru
+    #### Feedback: Kabel data sensitif terhadap interferensi dari arus listrik yang kuat. [Bloom: C4]
+}
+
+// Soal 36: Bloom - Mengingat (C1)
+::Q36:: Apa yang dimaksud dengan "Cold Site" dalam pemulihan bencana? {
+    =A. Lokasi pemulihan yang hanya menyediakan ruang fisik, listrik, dan AC tanpa perangkat keras komputer
+    ~B. Lokasi pemulihan di daerah bersalju
+    ~C. Lokasi pemulihan yang suhunya di bawah 0 derajat
+    ~D. Penyimpanan backup di gudang bawah tanah
+    #### Feedback: Cold site adalah opsi pemulihan termurah namun membutuhkan waktu lama untuk aktivasi. [Bloom: C1]
+}
+
+// Soal 37: Bloom - Memahami (C2)
+::Q37:: Apa fungsi dari protokol TCP dalam pengiriman data? {
+    ~A. Memperkecil ukuran file
+    =B. Memastikan data sampai ke tujuan secara lengkap, berurutan, dan bebas kesalahan (reliable delivery)
+    ~C. Memberikan nama pada komputer
+    ~D. Menghapus virus di jaringan
+    #### Feedback: TCP adalah protokol berorientasi koneksi yang menjamin integritas transmisi paket data. [Bloom: C2]
+}
+
+// Soal 38: Bloom - Mengaplikasikan (C3)
+::Q38:: Organisasi ingin mencegah orang luar mencolokkan laptop mereka ke port LAN di dinding kantor. Kontrol apa yang paling tepat? {
+    ~A. Mewarnai kabel dengan warna merah
+    =B. Port Security pada switch (MAC address filtering)
+    ~C. Memasang CCTV di setiap meja
+    ~D. Mematikan semua lampu kantor
+    #### Feedback: Port security membatasi akses ke jaringan hanya untuk perangkat yang sudah terdaftar MAC address-nya. [Bloom: C3]
+}
+
+// Soal 39: Bloom - Mengingat (C1)
+::Q39:: Apa yang dimaksud dengan "Differential Backup"? {
+    ~A. Backup yang dilakukan dengan cara yang berbeda-beda setiap hari
+    =B. Menyalin semua file yang berubah sejak backup penuh (Full Backup) terakhir
+    ~C. Menghapus file lama dan menggantinya dengan yang baru
+    ~D. Backup yang hanya dilakukan jika ada permintaan dari atasan
+    #### Feedback: Differential backup lebih cepat daripada full backup dan mempermudah proses pemulihan (restore). [Bloom: C1]
+}
+
+// Soal 40: Bloom - Menganalisis (C4)
+::Q40:: Auditor menemukan bahwa "Disaster Recovery Plan" (DRP) hanya fokus pada pemulihan server, tetapi tidak mencakup ketersediaan staf atau vendor. Akibatnya... {
+    ~A. Server akan pulih lebih cepat
+    =B. Pemulihan bisnis secara keseluruhan mungkin gagal karena tidak ada personil yang tahu cara mengoperasikan sistem yang telah pulih
+    ~C. Biaya audit akan lebih murah
+    ~D. Tidak ada dampak selama servernya canggih
+    #### Feedback: Rencana pemulihan yang efektif harus mencakup People, Process, dan Technology. [Bloom: C4]
+}
+
+// Soal 41: Bloom - Mengingat (C1)
+::Q41:: Apa itu "Middleware"? {
+    =A. Perangkat lunak yang menghubungkan dua aplikasi atau sistem yang berbeda agar bisa bertukar data
+    ~B. Baju pelindung bagi staf TI
+    ~C. Kabel yang berada di tengah-tengah switch
+    ~D. Sistem operasi untuk komputer lama
+    #### Feedback: Middleware sering digunakan dalam arsitektur sistem yang heterogen untuk integrasi data. [Bloom: C1]
+}
+
+// Soal 42: Bloom - Memahami (C2)
+::Q42:: Mengapa "Change Management" sangat krusial dalam operasional TI? {
+    ~A. Agar karyawan tidak bosan dengan tampilan aplikasi
+    =B. Untuk meminimalkan risiko gangguan layanan akibat perubahan sistem yang tidak teruji atau tidak terkoordinasi
+    ~C. Untuk menambah jumlah dokumen di kantor
+    ~D. Untuk menaikkan gaji staf TI
+    #### Feedback: Sebagian besar downtime sistem disebabkan oleh perubahan yang dilakukan secara tidak hati-hati. [Bloom: C2]
+}
+
+// Soal 43: Bloom - Mengaplikasikan (C3)
+::Q43:: Jika sebuah harddisk di dalam server RAID 5 rusak. Apa yang harus dilakukan sistem? {
+    ~A. Berhenti bekerja total
+    =B. Tetap beroperasi dengan menggunakan data paritas dari disk yang tersisa
+    ~C. Menghapus semua data secara otomatis
+    ~D. Mengirimkan pesan WhatsApp ke CEO
+    #### Feedback: RAID 5 memberikan toleransi terhadap kegagalan satu disk tanpa kehilangan data. [Bloom: C3]
+}
+
+// Soal 44: Bloom - Mengingat (C1)
+::Q44:: Apa tujuan dari "Problem Management"? {
+    =A. Menemukan akar penyebab (root cause) dari gangguan layanan dan mencegahnya terjadi kembali
+    ~B. Menghapus semua file yang menyebabkan masalah
+    ~C. Memarahi karyawan yang menyebabkan masalah
+    ~D. Membeli perangkat keras baru setiap ada masalah
+    #### Feedback: Fokus manajemen problem adalah resolusi permanen, bukan sekadar perbaikan sementara. [Bloom: C1]
+}
+
+// Soal 45: Bloom - Menganalisis (C4)
+::Q45:: Auditor menemukan bahwa organisasi tidak memiliki "Service Level Agreement" (SLA) dengan penyedia ISP internet mereka. Dampaknya adalah... {
+    ~A. Koneksi internet akan selalu cepat
+    =B. Tidak ada jaminan waktu perbaikan (uptime) dan kompensasi jika terjadi gangguan internet yang merugikan bisnis
+    ~C. ISP akan memberikan diskon besar
+    ~D. Router akan sering meledak
+    #### Feedback: SLA memberikan kepastian tingkat layanan yang harus dipenuhi oleh pihak ketiga. [Bloom: C4]
+}
+
+// Soal 46: Bloom - Mengingat (C1)
+::Q46:: Apa itu "Hot Site"? {
+    =A. Lokasi pemulihan yang sudah lengkap dengan perangkat keras, jaringan, dan salinan data terkini yang siap digunakan instan
+    ~B. Lokasi pusat data yang suhunya sangat panas
+    ~C. Ruang server yang berada di dekat kompor
+    ~D. Lokasi backup yang hanya bisa diakses saat siang hari
+    #### Feedback: Hot site adalah opsi pemulihan tercepat namun dengan biaya operasional tertinggi. [Bloom: C1]
+}
+
+// Soal 47: Bloom - Memahami (C2)
+::Q47:: Apa fungsi dari sistem "Intrusion Detection System" (IDS)? {
+    ~A. Menghapus file sampah
+    =B. Memantau aktivitas jaringan atau sistem untuk mendeteksi tanda-tanda serangan siber
+    ~C. Mempercepat download file
+    ~D. Memberikan password otomatis kepada user
+    #### Feedback: IDS berfungsi sebagai alarm yang memberitahu administrator jika terjadi aktivitas mencurigakan. [Bloom: C2]
+}
+
+// Soal 48: Bloom - Mengaplikasikan (C3)
+::Q48:: Auditor ingin memverifikasi pemisahan tugas (SoD) di operasional TI. Manakah dua fungsi yang HARUS dipisahkan? {
+    ~A. Staf HRD dan Staf IT
+    =B. Administrator Database (DBA) dan Analis Keamanan (Security Analyst)
+    ~C. Staf Kebersihan dan Staf Kantin
+    ~D. Programmer dan Staf Marketing
+    #### Feedback: DBA yang juga mengelola keamanan dapat menghapus jejak audit aktivitasnya sendiri pada database. [Bloom: C3]
+}
+
+// Soal 49: Bloom - Mengingat (C1)
+::Q49:: Apa yang dimaksud dengan "Incremental Backup"? {
+    =A. Menyalin semua file yang berubah sejak backup terakhir (baik backup penuh maupun incremental sebelumnya)
+    ~B. Melakukan backup hanya pada hari libur
+    ~C. Menambah jumlah harddisk secara terus menerus
+    ~D. Menghapus data lama sebelum melakukan backup
+    #### Feedback: Incremental backup adalah jenis backup tercepat karena hanya menyalin data yang benar-benar baru sejak sesi terakhir. [Bloom: C1]
+}
+
+// Soal 50: Bloom - Menganalisis (C4)
+::Q50:: Auditor menemukan bahwa "Emergency Power Generator" tidak pernah diuji coba selama setahun. Risiko utamanya adalah... {
+    ~A. Generator akan menjadi berkarat
+    =B. Kegagalan total sistem saat terjadi pemadaman listrik yang lama jika baterai UPS habis dan generator gagal menyala
+    ~C. Bahan bakar generator akan menjadi basi
+    ~D. Suara generator akan menjadi sangat bising
+    #### Feedback: Pengetesan beban (load test) pada generator sangat penting untuk memastikan sistem daya cadangan berfungsi saat dibutuhkan. [Bloom: C4]
+}
+
+// Soal 51: Bloom - Mengingat (C1)
+::Q51:: Apa tujuan utama dari Business Continuity Planning (BCP)? {
+    ~A. Membeli server baru setiap tahun
+    =B. Menjamin kelangsungan fungsi bisnis kritikal saat terjadi gangguan atau bencana
+    ~C. Menghapus data lama yang tidak terpakai
+    ~D. Mengurangi jumlah karyawan di kantor
+    #### Feedback: BCP berfokus pada proses bisnis secara keseluruhan, bukan hanya aspek teknis TI. [Bloom: C1]
+}
+
+// Soal 52: Bloom - Memahami (C2)
+::Q52:: Apa perbedaan antara Hot Site dan Warm Site? {
+    ~A. Hot Site lebih dingin suhunya daripada Warm Site
+    =B. Hot Site sudah siap operasional dengan data terkini, sedangkan Warm Site memiliki hardware tetapi perlu instalasi data/software sebelum digunakan
+    ~C. Warm Site lebih mahal daripada Hot Site
+    ~D. Hot Site hanya digunakan saat musim panas
+    #### Feedback: Perbedaan utama terletak pada kesiapan (readiness) dan waktu pemulihan (RTO). [Bloom: C2]
+}
+
+// Soal 53: Bloom - Menganalisis (C4)
+::Q53:: Auditor menemukan bahwa RTO yang ditetapkan bisnis adalah 4 jam, namun prosedur backup hanya memungkinkan pemulihan dalam 12 jam. Masalah utama yang terjadi adalah... {
+    ~A. Prosedur backup terlalu canggih
+    =B. Ketidakselarasan (gap) antara kebutuhan bisnis dan kemampuan teknis pemulihan
+    ~C. Bisnis akan mendapatkan keuntungan lebih besar
+    ~D. Waktu istirahat karyawan menjadi lebih lama
+    #### Feedback: Kemampuan TI (Recovery Capability) harus mampu memenuhi atau melampaui kebutuhan bisnis (Recovery Requirement). [Bloom: C4]
+}
+
+// Soal 54: Bloom - Mengingat (C1)
+::Q54:: Manakah dari berikut ini yang merupakan contoh bencana "Non-natural" (buatan manusia)? {
+    =A. Serangan Ransomware yang melumpuhkan server
+    ~B. Gempa bumi berkekuatan besar
+    ~C. Letusan gunung berapi
+    ~D. Badai tropis
+    #### Feedback: Serangan siber adalah ancaman buatan manusia yang menjadi risiko utama dalam Domain 4. [Bloom: C1]
+}
+
+// Soal 55: Bloom - Memahami (C2)
+::Q55:: Apa fungsi dari "Business Impact Analysis" (BIA) dalam penyusunan BCP? {
+    ~A. Menghitung jumlah komputer yang rusak karena banjir
+    =B. Mengidentifikasi proses bisnis yang paling kritis dan menentukan dampak finansial/operasional jika proses tersebut berhenti
+    ~C. Menentukan siapa yang harus disalahkan saat terjadi bencana
+    ~D. Menulis kode program untuk antivirus
+    #### Feedback: BIA adalah dasar untuk menetapkan prioritas pemulihan dan nilai RTO/RPO. [Bloom: C2]
+}
+
+// Soal 56: Bloom - Mengaplikasikan (C3)
+::Q56:: Organisasi ingin memindahkan data secara real-time ke lokasi bencana agar RPO mendekati nol. Teknologi mana yang paling tepat? {
+    ~A. Tape Backup yang dikirim mingguan
+    =B. Synchronous Data Replication (Replikasi Data Sinkron)
+    ~C. Email data ke admin
+    ~D. Menggunakan disket
+    #### Feedback: Replikasi sinkron memastikan data di lokasi utama dan lokasi cadangan selalu identik di waktu yang sama. [Bloom: C3]
+}
+
+// Soal 57: Bloom - Mengingat (C1)
+::Q57:: Apa yang dimaksud dengan "Reciprocal Agreement" dalam pemulihan bencana? {
+    =A. Perjanjian antara dua organisasi untuk saling berbagi fasilitas pusat data jika salah satu mengalami bencana
+    ~B. Perjanjian untuk tidak saling menuntut
+    ~C. Perjanjian pembelian hardware massal
+    ~D. Perjanjian gaji karyawan saat lembur
+    #### Feedback: Meskipun murah, metode ini berisiko jika kedua organisasi mengalami bencana yang sama atau adanya masalah kompatibilitas hardware. [Bloom: C1]
+}
+
+// Soal 58: Bloom - Memahami (C2)
+::Q58:: Mengapa "Off-site Storage" harus berada pada jarak geografis yang cukup jauh dari pusat data utama? {
+    ~A. Agar karyawan bisa jalan-jalan saat mengambil data
+    =B. Untuk memastikan lokasi penyimpanan tidak terkena dampak bencana regional yang sama (misal: gempa atau banjir yang luas)
+    ~C. Agar tidak terlihat oleh kompetitor
+    ~D. Karena harga tanah di luar kota lebih murah
+    #### Feedback: Pemisahan geografis memitigasi risiko "Common-mode failure" di mana lokasi utama dan cadangan hancur sekaligus. [Bloom: C2]
+}
+
+// Soal 59: Bloom - Menganalisis (C4)
+::Q59:: Auditor mengamati bahwa personil yang bertanggung jawab atas BCP tidak pernah diberikan pelatihan. Risiko utamanya adalah... {
+    ~A. Personil tersebut akan sering bolos kerja
+    =B. Kegagalan eksekusi rencana pemulihan karena personil tidak tahu peran dan tanggung jawab mereka saat krisis
+    ~C. Biaya pelatihan akan menjadi nol
+    ~D. Personil akan meminta kenaikan jabatan
+    #### Feedback: Rencana sehebat apapun tidak akan berguna jika orang yang harus menjalankannya tidak kompeten. [Bloom: C4]
+}
+
+// Soal 60: Bloom - Mengingat (C1)
+::Q60:: Manakah dari berikut ini yang merupakan pengujian BCP yang paling intensif karena melibatkan penghentian sistem produksi? {
+    ~A. Tabletop Exercise
+    =B. Full Interruption Test (Uji Penghentian Penuh)
+    ~C. Simulation Test
+    ~D. Walkthrough Test
+    #### Feedback: Full interruption test memberikan bukti kesiapan tertinggi tetapi memiliki risiko gangguan bisnis yang besar. [Bloom: C1]
+}
+
+// Soal 61: Bloom - Memahami (C2)
+::Q61:: Apa peran dari "Database Administrator" (DBA) dalam operasional TI? {
+    ~A. Menjual data pelanggan
+    =B. Mengelola desain, implementasi, keamanan, dan performa basis data organisasi
+    ~C. Memperbaiki printer yang macet
+    ~D. Membuat konten media sosial perusahaan
+    #### Feedback: DBA memastikan integritas, ketersediaan, dan kerahasiaan data di tingkat basis data. [Bloom: C2]
+}
+
+// Soal 62: Bloom - Mengaplikasikan (C3)
+::Q62:: Organisasi ingin mencegah terjadinya tabrakan data saat dua orang mencoba mengedit data yang sama di database. Teknologi apa yang digunakan? {
+    ~A. Antivirus
+    =B. Concurrency Controls (Pengendalian Konkurensi / Locking)
+    ~C. Firewall
+    ~D. UPS
+    #### Feedback: Kontrol konkurensi memastikan integritas data tetap terjaga saat akses simultan terjadi. [Bloom: C3]
+}
+
+// Soal 63: Bloom - Mengingat (C1)
+::Q63:: Apa yang dimaksud dengan "Data Dictionary"? {
+    =A. Repositori pusat yang berisi definisi, format, dan struktur semua elemen data dalam database
+    ~B. Kamus bahasa Inggris untuk programmer
+    ~C. Daftar semua nama karyawan
+    ~D. Buku manual cara menginstal Windows
+    #### Feedback: Kamus data membantu standarisasi dan pemahaman elemen data di seluruh sistem. [Bloom: C1]
+}
+
+// Soal 64: Bloom - Menganalisis (C4)
+::Q64:: Auditor menemukan banyak "Database Triggers" yang tidak terdokumentasi. Risiko utamanya adalah... {
+    ~A. Database akan menjadi sangat cepat
+    =B. Perubahan data otomatis yang tidak terduga dan kesulitan dalam melakukan troubleshooting
+    ~C. Ukuran database akan mengecil
+    ~D. Tidak ada risiko selama database-nya bermerek terkenal
+    #### Feedback: Trigger yang tidak terpantau dapat mengubah data secara otomatis tanpa sepengetahuan admin/auditor. [Bloom: C4]
+}
+
+// Soal 65: Bloom - Mengingat (C1)
+::Q65:: Apa fungsi dari "Normalization" dalam desain database? {
+    =A. Mengurangi redundansi data dan mencegah anomali pembaruan data
+    ~B. Membuat semua data menjadi angka
+    ~C. Menghapus data yang tidak normal secara otomatis
+    ~D. Menyamakan ukuran semua file
+    #### Feedback: Normalisasi bertujuan untuk efisiensi penyimpanan dan integritas relasi antar data. [Bloom: C1]
+}
+
+// Soal 66: Bloom - Memahami (C2)
+::Q66:: Manakah yang merupakan keuntungan dari penggunaan "Object-Oriented Database"? {
+    ~A. Harganya selalu gratis
+    =B. Kemampuan menyimpan data kompleks (seperti audio, video, dan grafis) secara lebih efisien daripada database relasional
+    ~C. Tidak membutuhkan kapasitas harddisk
+    ~D. Tidak perlu menggunakan password
+    #### Feedback: OODB cocok untuk aplikasi multimedia atau desain yang memiliki struktur data rumit. [Bloom: C2]
+}
+
+// Soal 67: Bloom - Mengaplikasikan (C3)
+::Q67:: Saat mengaudit jaringan, auditor menemukan bahwa lalu lintas data sensitif dikirim dalam bentuk teks biasa (plaintext). Protokol mana yang harus disarankan? {
+    ~A. HTTP
+    ~B. Telnet
+    =C. SSH (Secure Shell) atau HTTPS
+    ~D. FTP biasa
+    #### Feedback: SSH dan HTTPS menyediakan enkripsi untuk melindungi data dari penyadapan. [Bloom: C3]
+}
+
+// Soal 68: Bloom - Mengingat (C1)
+::Q68:: Apa yang dimaksud dengan "Latensi" dalam performa jaringan? {
+    =A. Waktu tunda yang dibutuhkan paket data untuk berpindah dari sumber ke tujuan
+    ~B. Jumlah total data yang bisa dikirim
+    ~C. Berat fisik kabel jaringan
+    ~D. Harga langganan internet per bulan
+    #### Feedback: Latensi tinggi akan menyebabkan aplikasi terasa lambat (lag). [Bloom: C1]
+}
+
+// Soal 69: Bloom - Menganalisis (C4)
+::Q69:: Auditor menemukan bahwa perusahaan menggunakan "Single Service Provider" untuk seluruh koneksi internet utama dan cadangan. Risiko utamanya adalah... {
+    ~A. Kecepatan internet akan terlalu kencang
+    =B. Jika provider tersebut mengalami gangguan massal, organisasi akan kehilangan koneksi sepenuhnya (Single Point of Failure)
+    ~C. Biaya tagihan akan menjadi sangat murah
+    ~D. Router akan menjadi dingin
+    #### Feedback: Redundansi sejati membutuhkan provider yang berbeda (diverse routing) untuk memastikan ketersediaan. [Bloom: C4]
+}
+
+// Soal 70: Bloom - Mengingat (C1)
+::Q70:: Apa kepanjangan dari OSI dalam model referensi jaringan? {
+    =A. Open Systems Interconnection
+    ~B. Official System Integration
+    ~C. Online Security International
+    ~D. Optical Signal Interface
+    #### Feedback: Model OSI terdiri dari 7 lapisan yang mendefinisikan standar komunikasi jaringan. [Bloom: C1]
+}
+
+// Soal 71: Bloom - Memahami (C2)
+::Q71:: Apa fungsi utama dari "Firewall" dalam operasional TI? {
+    ~A. Mendinginkan suhu server
+    =B. Mengontrol lalu lintas jaringan masuk dan keluar berdasarkan aturan keamanan yang ditetapkan
+    ~C. Mempercepat pengiriman email
+    ~D. Menghitung jumlah klik mouse user
+    #### Feedback: Firewall bertindak sebagai gerbang pengamanan antar zona jaringan yang berbeda (misal: Internet dan LAN). [Bloom: C2]
+}
+
+// Soal 72: Bloom - Mengaplikasikan (C3)
+::Q72:: Sebuah organisasi ingin mendeteksi upaya serangan secara real-time dan memblokirnya secara otomatis. Teknologi mana yang tepat? {
+    ~A. IDS (Intrusion Detection System)
+    =B. IPS (Intrusion Prevention System)
+    ~C. Antivirus biasa
+    ~D. Kabel Serat Optik
+    #### Feedback: Berbeda dengan IDS yang hanya memberi alarm, IPS memiliki kemampuan untuk menghentikan serangan secara aktif. [Bloom: C3]
+}
+
+// Soal 73: Bloom - Mengingat (C1)
+::Q73:: Apa itu "Honey Pot" dalam keamanan jaringan? {
+    =A. Sistem umpan yang sengaja dibuat rentan untuk menarik penyerang dan mempelajari teknik mereka
+    ~B. Server berisi data asli pelanggan
+    ~C. Alat pembersih debu di ruang server
+    ~D. Perangkat lunak untuk membuat laporan grafik
+    #### Feedback: Honey pot adalah kontrol detektif untuk mengalihkan perhatian penyerang dari sistem asli. [Bloom: C1]
+}
+
+// Soal 74: Bloom - Menganalisis (C4)
+::Q74:: Auditor menemukan bahwa aturan firewall (firewall rules) tidak pernah ditinjau selama 3 tahun. Risiko utamanya adalah... {
+    ~A. Firewall akan menjadi berkarat
+    =B. Adanya aturan yang terlalu permisif atau sudah tidak relevan yang bisa dimanfaatkan penyerang untuk masuk ke jaringan
+    ~C. Listrik kantor akan boros
+    ~D. Kecepatan internet akan meningkat otomatis
+    #### Feedback: Firewall hygiene (pembersihan aturan) sangat penting untuk menjaga postur keamanan yang kuat. [Bloom: C4]
+}
+
+// Soal 75: Bloom - Mengingat (C1)
+::Q75:: Manakah dari berikut ini yang merupakan perangkat di lapisan Physical (Layer 1) model OSI? {
+    ~A. Switch
+    ~B. Router
+    =C. Hub atau Repeater
+    ~D. Gateway
+    #### Feedback: Perangkat Layer 1 hanya berfungsi meneruskan bit data tanpa memahami alamat logis/fisik. [Bloom: C1]
+}
+
+// Soal 76: Bloom - Memahami (C2)
+::Q76:: Apa kelemahan utama dari topologi jaringan "Bus"? {
+    ~A. Harganya sangat mahal
+    =B. Jika kabel utama putus, seluruh jaringan akan lumpuh (Single Point of Failure)
+    ~C. Membutuhkan banyak switch
+    ~D. Kecepatannya terlalu tinggi untuk komputer biasa
+    #### Feedback: Topologi bus sangat bergantung pada integritas satu jalur kabel utama. [Bloom: C2]
+}
+
+// Soal 77: Bloom - Mengaplikasikan (C3)
+::Q77:: Organisasi ingin membagi jaringan fisik menjadi beberapa zona keamanan (misal: Finance, HR, Public). Teknologi mana yang digunakan? {
+    ~A. VPN
+    =B. VLAN (Virtual Local Area Network)
+    ~C. DNS
+    ~D. DHCP
+    #### Feedback: VLAN memungkinkan segmentasi jaringan secara logis pada switch yang sama. [Bloom: C3]
+}
+
+// Soal 78: Bloom - Mengingat (C1)
+::Q78:: Apa yang dimaksud dengan "Phishing"? {
+    =A. Teknik penipuan untuk mendapatkan informasi sensitif melalui email atau situs web palsu
+    ~B. Menangkap ikan di server
+    ~C. Menginstal hardware baru
+    ~D. Mempercepat koneksi internet
+    #### Feedback: Phishing adalah bentuk serangan social engineering yang sangat umum di operasional harian. [Bloom: C1]
+}
+
+// Soal 79: Bloom - Menganalisis (C4)
+::Q79:: Auditor menemukan banyak "Access Point" Wi-Fi liar (Rogue AP) yang terhubung ke jaringan kantor. Risiko utamanya adalah... {
+    ~A. Wi-Fi kantor menjadi sangat luas
+    =B. Penyerang dapat masuk ke jaringan internal tanpa melewati firewall resmi perusahaan
+    ~C. Baterai laptop karyawan akan cepat habis
+    ~D. Signal Wi-Fi akan menjadi terlalu kuat
+    #### Feedback: Rogue AP menciptakan celah keamanan yang tidak terpantau oleh manajemen TI. [Bloom: C4]
+}
+
+// Soal 80: Bloom - Mengingat (C1)
+::Q80:: Apa fungsi dari protokol "IMAP" dalam layanan email? {
+    =A. Memungkinkan akses dan sinkronisasi email di server dari berbagai perangkat
+    ~B. Mengirim email ke server lain (Relay)
+    ~C. Mengenkripsi isi pesan email
+    ~D. Menghapus email sampah secara otomatis
+    #### Feedback: IMAP menjaga pesan tetap ada di server sehingga bisa diakses dari HP, Laptop, dan Tablet secara sinkron. [Bloom: C1]
+}
+
+// Soal 81: Bloom - Memahami (C2)
+::Q81:: Apa risiko utama dari penggunaan "Shared Accounts" (akun bersama) dalam operasional TI? {
+    ~A. Menghemat biaya lisensi
+    =B. Kehilangan akuntabilitas (tidak bisa diketahui siapa sebenarnya yang melakukan perubahan)
+    ~C. Password menjadi terlalu mudah diingat
+    ~D. Server akan menjadi lambat
+    #### Feedback: Setiap aktivitas sensitif harus bisa ditelusuri ke individu tertentu (Individual Accountability). [Bloom: C2]
+}
+
+// Soal 82: Bloom - Mengaplikasikan (C3)
+::Q82:: Organisasi ingin memastikan hanya laptop resmi kantor yang bisa terhubung ke port LAN. Kontrol apa yang paling tepat? {
+    ~A. Mengecat kabel LAN dengan warna tertentu
+    =B. Port Security pada switch (MAC Address Filtering) atau 802.1X
+    ~C. Memasang CCTV di setiap lubang LAN
+    ~D. Meminta karyawan menandatangani surat janji
+    #### Feedback: Port security membatasi perangkat berdasarkan identitas fisik kartu jaringannya. [Bloom: C3]
+}
+
+// Soal 83: Bloom - Mengingat (C1)
+::Q83:: Apa yang dimaksud dengan "Capacity Planning"? {
+    =A. Proses memprediksi kebutuhan sumber daya TI masa depan berdasarkan tren penggunaan saat ini
+    ~B. Menghitung luas ruangan kantor
+    ~C. Menentukan berapa banyak kopi yang harus dibeli
+    ~D. Menghitung jumlah total karyawan
+    #### Feedback: Perencanaan kapasitas mencegah terjadinya downtime akibat kehabisan sumber daya (CPU, RAM, Storage). [Bloom: C1]
+}
+
+// Soal 84: Bloom - Menganalisis (C4)
+::Q84:: Auditor menemukan bahwa "Incident Log" tidak mencatat waktu resolusi masalah. Dampaknya adalah... {
+    ~A. Masalah akan selesai lebih cepat
+    =B. Manajemen tidak dapat mengukur kinerja penyelesaian insiden terhadap target SLA (Service Level Agreement)
+    ~C. Database log akan menjadi kecil
+    ~D. Karyawan akan senang karena tidak diawasi
+    #### Feedback: Data waktu resolusi sangat penting untuk perbaikan proses manajemen layanan. [Bloom: C4]
+}
+
+// Soal 85: Bloom - Mengingat (C1)
+::Q85:: Apa itu "UPS" (Uninterruptible Power Supply) dalam konteks operasional? {
+    =A. Perangkat yang menyediakan daya listrik sementara saat listrik utama padam
+    ~B. Sistem pengiriman barang kilat
+    ~C. Perangkat untuk mempercepat internet
+    ~D. Sistem operasi server
+    #### Feedback: UPS memberikan waktu bagi sistem untuk melakukan shutdown secara aman atau generator untuk menyala. [Bloom: C1]
+}
+
+// Soal 86: Bloom - Memahami (C2)
+::Q86:: Apa fungsi dari "Water Detector" di pusat data? {
+    ~A. Memberikan minum kepada staf TI
+    =B. Mendeteksi adanya kebocoran air (misal: dari pipa atau AC) yang dapat merusak perangkat elektronik
+    ~C. Menghitung curah hujan di luar gedung
+    ~D. Menyiram tanaman di dalam kantor
+    #### Feedback: Deteksi dini kebocoran air sangat krusial untuk mencegah korsleting listrik massal. [Bloom: C2]
+}
+
+// Soal 87: Bloom - Mengaplikasikan (C3)
+::Q87:: Auditor ingin meminimalkan risiko kebakaran di ruang server tanpa merusak peralatan elektronik. Sistem pemadam apa yang disarankan? {
+    ~A. Sprinkler air biasa
+    =B. Gas pemadam api (seperti FM-200 atau Novec 1230)
+    ~C. Pasir dan ember
+    ~D. Kipas angin besar
+    #### Feedback: Gas pemadam (Clean Agent) efektif mematikan api tanpa meninggalkan residu cair yang merusak sirkuit elektronik. [Bloom: C3]
+}
+
+// Soal 88: Bloom - Mengingat (C1)
+::Q88:: Apa yang dimaksud dengan "Master File" dalam pemrosesan data? {
+    =A. File permanen yang berisi data utama yang jarang berubah (misal: Data Karyawan, Data Pelanggan)
+    ~B. File berisi transaksi harian saja
+    ~C. File yang sudah dihapus
+    ~D. File lagu di komputer admin
+    #### Feedback: Integritas master file sangat krusial karena menjadi referensi bagi semua transaksi. [Bloom: C1]
+}
+
+// Soal 89: Bloom - Menganalisis (C4)
+::Q89:: Auditor mengamati bahwa "Job Scheduling" untuk backup seringkali gagal karena berbenturan dengan waktu pemeliharaan server. Masalahnya adalah... {
+    ~A. Server terlalu lambat
+    =B. Kurangnya koordinasi dalam manajemen operasional dan penjadwalan tugas (Job Scheduling conflict)
+    ~C. Listrik mati setiap malam
+    ~D. Backup tidak diperlukan setiap hari
+    #### Feedback: Penjadwalan tugas harus diatur sedemikian rupa agar proses kritikal tidak saling mengganggu. [Bloom: C4]
+}
+
+// Soal 90: Bloom - Mengingat (C1)
+::Q90:: Apa itu "Remote Access Server" (RAS)? {
+    =A. Layanan yang memungkinkan pengguna terhubung ke jaringan internal organisasi dari lokasi jarak jauh (Internet)
+    ~B. Server yang diletakkan di luar angkasa
+    ~C. Remote TV untuk presentasi
+    ~D. Kabel panjang untuk menghubungkan monitor
+    #### Feedback: RAS biasanya dikombinasikan dengan VPN dan Multi-Factor Authentication (MFA) untuk keamanan. [Bloom: C1]
+}
+
+// Soal 91: Bloom - Memahami (C2)
+::Q91:: Apa tujuan dari "Problem Management" jika dibandingkan dengan "Incident Management"? {
+    ~A. Sama-sama memperbaiki komputer
+    =B. Incident Management fokus pada kecepatan pemulihan, Problem Management fokus pada mencari akar penyebab agar tidak terulang
+    ~C. Problem Management hanya untuk pimpinan
+    ~D. Incident Management dikerjakan oleh vendor luar
+    #### Feedback: Problem management bertujuan untuk meminimalkan dampak dan jumlah insiden secara permanen. [Bloom: C2]
+}
+
+// Soal 92: Bloom - Mengaplikasikan (C3)
+::Q92:: Auditor ingin memeriksa efektivitas "Change Management". Sampel data mana yang paling tepat diambil? {
+    ~A. Daftar kehadiran karyawan
+    =B. Perubahan kode di produksi dibandingkan dengan formulir persetujuan perubahan (Change Request)
+    ~C. Jumlah hardware baru yang dibeli
+    ~D. Foto-foto ruang server terbaru
+    #### Feedback: Verifikasi silang antara catatan sistem (log) dan dokumen otorisasi adalah teknik audit standar. [Bloom: C3]
+}
+
+// Soal 93: Bloom - Mengingat (C1)
+::Q93:: Apa yang dimaksud dengan "Cold Site"? {
+    =A. Lokasi pemulihan bencana yang hanya menyediakan ruang fisik tanpa peralatan TI
+    ~B. Ruang pendingin makanan
+    ~C. Server yang tidak pernah dinyalakan
+    ~D. Lokasi backup di kutub utara
+    #### Feedback: Cold site membutuhkan waktu aktivasi paling lama karena peralatan harus dikirim dan dikonfigurasi dulu. [Bloom: C1]
+}
+
+// Soal 7: Bloom - Menganalisis (C4)
+::Q94:: Auditor menemukan bahwa "Service Desk" sering memberikan password baru melalui telepon tanpa verifikasi identitas. Risiko utamanya adalah... {
+    ~A. Tagihan telepon akan mahal
+    =B. Penyerang dapat melakukan "Social Engineering" untuk mengambil alih akun pengguna (Account Takeover)
+    ~C. User akan sering lupa password lagi
+    ~D. Suara staf service desk akan menjadi serak
+    #### Feedback: Verifikasi identitas adalah langkah wajib sebelum melakukan reset password atau pemberian hak akses. [Bloom: C4]
+}
+
+// Soal 95: Bloom - Mengingat (C1)
+::Q95:: Apa itu "RAID 1"? {
+    =A. Teknik "Mirroring" di mana data disalin secara identik ke dua atau lebih disk
+    ~B. Menghapus data secara acak
+    ~C. Menambah kecepatan akses database
+    ~D. Menghubungkan printer ke server
+    #### Feedback: RAID 1 memberikan redundansi tinggi karena jika satu disk rusak, disk lainnya memiliki salinan lengkap. [Bloom: C1]
+}
+
+// Soal 96: Bloom - Memahami (C2)
+::Q96:: Apa fungsi dari "Log Monitoring Tools"? {
+    ~A. Menghapus file sampah secara otomatis
+    =B. Mengumpulkan dan menganalisis log dari berbagai perangkat untuk mendeteksi anomali atau ancaman secara terpusat
+    ~C. Mempercepat koneksi internet
+    ~D. Menampilkan iklan kepada administrator
+    #### Feedback: Alat monitoring log (seperti SIEM) membantu deteksi dini insiden keamanan. [Bloom: C2]
+}
+
+// Soal 97: Bloom - Mengaplikasikan (C3)
+::Q97:: Sebuah perusahaan ingin menjaga kestabilan daya listrik dari gangguan "Spike" (lonjakan tegangan tiba-tiba). Perangkat apa yang diperlukan? {
+    ~A. Kipas angin
+    =B. Surge Protector atau Stabilizer
+    ~C. Modem
+    ~D. Scanner
+    #### Feedback: Surge protector melindungi sirkuit sensitif dari kerusakan akibat lonjakan voltase listrik. [Bloom: C3]
+}
+
+// Soal 98: Bloom - Mengingat (C1)
+::Q98:: Apa yang dimaksud dengan "IT Infrastructure"? {
+    =A. Gabungan perangkat keras, perangkat lunak, jaringan, dan fasilitas yang digunakan untuk mengembangkan, menguji, dan menjalankan layanan TI
+    ~B. Hanya gedung kantor TI saja
+    ~C. Daftar semua gaji staf TI
+    ~D. Kabel-kabel di bawah meja
+    #### Feedback: Infrastruktur adalah pondasi yang mendukung seluruh layanan informasi organisasi. [Bloom: C1]
+}
+
+// Soal 99: Bloom - Menganalisis (C4)
+::Q99:: Auditor menemukan bahwa "Disaster Recovery Testing" hanya melibatkan tim IT tanpa melibatkan unit bisnis. Akibatnya... {
+    ~A. Testing akan berjalan lebih cepat
+    =B. Tidak ada validasi apakah proses bisnis benar-benar dapat berjalan normal setelah sistem TI pulih
+    ~C. Server akan menjadi sangat kuat
+    ~D. Auditor akan mendapatkan bonus
+    #### Feedback: Validasi bisnis sangat krusial karena tujuan akhir DRP adalah mendukung operasional bisnis. [Bloom: C4]
+}
+
+// Soal 100: Bloom - Mengingat (C1)
+::Q100:: Apa peran utama auditor IS dalam operasional TI harian? {
+    ~A. Memperbaiki server yang rusak
+    =B. Mengevaluasi apakah kontrol operasional berjalan efektif untuk memitigasi risiko sesuai kebijakan organisasi
+    ~C. Menentukan jadwal liburan karyawan
+    ~D. Membeli perangkat keras baru
+    #### Feedback: Auditor memberikan opini independen mengenai efektivitas pengendalian internal dalam operasional harian. [Bloom: C1]
+}

@@ -1,0 +1,899 @@
+// Soal 1: Bloom - Mengingat (C1)
+::Q1:: Manakah dari berikut ini yang merupakan fase pertama dalam siklus hidup pengembangan sistem (SDLC) tradisional (Waterfall)? {
+    =A. Studi Kelayakan (Feasibility Study)
+    ~B. Desain Sistem
+    ~C. Pengujian (Testing)
+    ~D. Implementasi
+    #### Feedback: SDLC dimulai dengan studi kelayakan untuk menentukan apakah proyek tersebut layak secara teknis, ekonomi, dan operasional. [Bloom: C1]
+}
+
+// Soal 2: Bloom - Memahami (C2)
+::Q2:: Apa keuntungan utama dari metode pengembangan perangkat lunak Agile dibandingkan Waterfall? {
+    ~A. Dokumentasi yang lebih tebal dan kaku
+    ~B. Tidak membutuhkan keterlibatan pengguna
+    =C. Kemampuan untuk merespon perubahan kebutuhan dengan cepat melalui iterasi
+    ~D. Biaya yang selalu jauh lebih murah
+    #### Feedback: Agile menekankan pada fleksibilitas dan pengiriman fungsionalitas secara bertahap melalui iterasi pendek (sprint). [Bloom: C2]
+}
+
+// Soal 3: Bloom - Menganalisis (C4)
+::Q3:: Seorang auditor IS menemukan bahwa pengguna akhir (end-user) tidak dilibatkan dalam fase pendefinisian kebutuhan. Risiko TERBESAR adalah... {
+    ~A. Sistem akan memiliki terlalu banyak fitur keamanan
+    ~B. Dokumentasi teknis akan sulit dibaca
+    =C. Sistem yang dihasilkan tidak memenuhi kebutuhan bisnis atau fungsional pengguna
+    ~D. Pengembang akan bekerja terlalu cepat
+    #### Feedback: Tanpa keterlibatan user, ada risiko besar "expectation gap" di mana sistem tidak relevan dengan proses bisnis nyata. [Bloom: C4]
+}
+
+// Soal 4: Bloom - Mengingat (C1)
+::Q4:: Apa yang dimaksud dengan "Critical Path" dalam manajemen proyek (metode CPM)? {
+    ~A. Jalur tugas yang paling mudah dikerjakan
+    =B. Rangkaian aktivitas terpanjang yang menentukan durasi total proyek
+    ~C. Daftar semua staf yang terlibat dalam proyek
+    ~D. Lokasi fisik tempat penyimpanan server proyek
+    #### Feedback: Jalur kritis (Critical Path) adalah urutan aktivitas yang jika tertunda satu hari saja akan menunda seluruh proyek. [Bloom: C1]
+}
+
+// Soal 5: Bloom - Memahami (C2)
+::Q5:: Dalam manajemen proyek, apa fungsi dari "Project Steering Committee"? {
+    ~A. Menulis kode program setiap hari
+    =B. Memberikan arahan strategis, menyetujui anggaran, dan memantau kemajuan proyek
+    ~C. Melakukan instalasi kabel jaringan
+    ~D. Menghapus bug pada aplikasi
+    #### Feedback: Komite Pengarah Proyek bertanggung jawab atas pengawasan tingkat tinggi dan keselarasan proyek dengan tujuan organisasi. [Bloom: C2]
+}
+
+// Soal 6: Bloom - Mengaplikasikan (C3)
+::Q6:: Organisasi memutuskan untuk membeli paket perangkat lunak (COTS) daripada membangun sendiri. Manakah langkah pertama yang harus dilakukan? {
+    ~A. Langsung menginstal perangkat lunak di server produksi
+    =B. Menentukan kebutuhan bisnis dan fungsional secara detail (Requirement Definition)
+    ~C. Membayar lisensi penuh di muka
+    ~D. Memecat tim pengembang internal
+    #### Feedback: Sebelum membeli (Build vs Buy), organisasi harus tahu persis apa yang mereka butuhkan agar produk yang dibeli sesuai. [Bloom: C3]
+}
+
+// Soal 7: Bloom - Mengingat (C1)
+::Q7:: Apa yang dimaksud dengan "Unit Testing"? {
+    =A. Pengujian komponen atau modul terkecil dari perangkat lunak secara individual
+    ~B. Pengujian seluruh sistem secara bersamaan oleh pengguna
+    ~C. Pengujian kecepatan internet di kantor
+    ~D. Pengujian ketahanan server terhadap api
+    #### Feedback: Unit testing dilakukan oleh pengembang untuk memastikan setiap bagian kecil kode berfungsi dengan benar. [Bloom: C1]
+}
+
+// Soal 8: Bloom - Memahami (C2)
+::Q8:: Apa tujuan dari "User Acceptance Testing" (UAT)? {
+    ~A. Menghitung jumlah baris kode program
+    =B. Memastikan sistem bekerja sesuai dengan kebutuhan pengguna sebelum diimplementasikan
+    ~C. Memberikan pelatihan mengetik kepada karyawan
+    ~D. Menguji kekuatan fisik casing server
+    #### Feedback: UAT adalah fase kritis di mana pengguna memvalidasi bahwa sistem siap digunakan untuk operasional bisnis. [Bloom: C2]
+}
+
+// Soal 9: Bloom - Menganalisis (C4)
+::Q9:: Auditor menemukan bahwa file dokumentasi desain sistem tidak diperbarui setelah ada perubahan kode selama pengembangan. Dampak utamanya adalah... {
+    ~A. Aplikasi tidak akan bisa dijalankan
+    =B. Kesulitan dalam pemeliharaan (maintenance) dan pengembangan sistem di masa depan
+    ~C. Kecepatan loading aplikasi menurun
+    ~D. Database akan otomatis terhapus
+    #### Feedback: Dokumentasi yang tidak mutakhir membuat tim pemeliharaan sulit memahami logika sistem di kemudian hari. [Bloom: C4]
+}
+
+// Soal 10: Bloom - Mengingat (C1)
+::Q10:: Manakah dari berikut ini yang merupakan teknik estimasi biaya proyek? {
+    ~A. Unit Testing
+    =B. Function Point Analysis (FPA)
+    ~C. Segregation of Duties
+    ~D. Business Impact Analysis
+    #### Feedback: FPA digunakan untuk mengestimasi kompleksitas dan biaya pengembangan berdasarkan fungsionalitas sistem. [Bloom: C1]
+}
+
+// Soal 11: Bloom - Memahami (C2)
+::Q11:: Apa risiko utama dari penggunaan metode "Prototyping"? {
+    ~A. Sistem menjadi terlalu aman
+    =B. Risiko "Scope Creep" atau pengembangan yang tidak kunjung selesai karena perubahan terus-menerus
+    ~C. Pengguna tidak mau mencoba sistem
+    ~D. Biaya awal yang terlalu murah
+    #### Feedback: Prototyping memudahkan visualisasi, namun tanpa kontrol ketat, lingkup proyek bisa membengkak tanpa henti. [Bloom: C2]
+}
+
+// Soal 12: Bloom - Mengaplikasikan (C3)
+::Q12:: Selama migrasi data, auditor menemukan bahwa integritas data tidak diperiksa setelah dipindahkan ke sistem baru. Auditor harus merekomendasikan... {
+    ~A. Membatalkan migrasi dan kembali ke kertas manual
+    =B. Melakukan rekonsiliasi total kontrol dan pengujian sampel data antara sistem lama dan baru
+    ~C. Menghapus data yang terlihat salah secara manual
+    ~D. Membiarkannya karena data akan terkoreksi sendiri seiring waktu
+    #### Feedback: Verifikasi migrasi data (checksum/reconciliation) wajib dilakukan untuk memastikan tidak ada data yang hilang atau rusak. [Bloom: C3]
+}
+
+// Soal 13: Bloom - Mengingat (C1)
+::Q13:: Apa peran "Quality Assurance" (QA) dalam SDLC? {
+    ~A. Menulis seluruh kode program
+    =B. Memastikan proses pengembangan mengikuti standar dan metodologi yang telah ditetapkan
+    ~C. Mengoperasikan helpdesk untuk pengguna
+    ~D. Menentukan anggaran gaji karyawan
+    #### Feedback: QA berfokus pada kualitas proses untuk meminimalkan cacat pada produk akhir. [Bloom: C1]
+}
+
+// Soal 14: Bloom - Memahami (C2)
+::Q14:: Apa yang dimaksud dengan "Regression Testing"? {
+    ~A. Pengujian untuk melihat seberapa cepat sistem rusak
+    =B. Pengujian ulang untuk memastikan perubahan baru tidak merusak fungsi yang sudah ada sebelumnya
+    ~C. Pengujian yang dilakukan oleh auditor eksternal saja
+    ~D. Pengujian khusus untuk sistem operasi lama
+    #### Feedback: Regression testing menjamin stabilitas sistem setelah adanya update atau perbaikan bug. [Bloom: C2]
+}
+
+// Soal 15: Bloom - Menganalisis (C4)
+::Q15:: Auditor mengamati bahwa programmer memiliki akses untuk memindahkan kode langsung ke lingkungan produksi (production). Kontrol apa yang dilanggar? {
+    ~A. Kontrol input data
+    =B. Pemisahan Tugas (Segregation of Duties) antara pengembangan dan operasional
+    ~C. Manajemen Kapasitas
+    ~D. Kontrol Lingkungan (Suhu)
+    #### Feedback: Programmer tidak boleh memiliki akses ke produksi untuk mencegah perubahan tidak sah atau sabotase. [Bloom: C4]
+}
+
+// Soal 16: Bloom - Mengingat (C1)
+::Q16:: Apa tujuan dari "Post-Implementation Review" (PIR)? {
+    =A. Mengevaluasi apakah proyek mencapai tujuannya dan memberikan manfaat yang diharapkan
+    ~B. Menulis kode tambahan setelah sistem berjalan
+    ~C. Menghukum tim proyek yang terlambat
+    ~D. Membayar bonus kepada vendor
+    #### Feedback: PIR dilakukan beberapa bulan setelah sistem live untuk menilai ROI dan efektivitas sistem. [Bloom: C1]
+}
+
+// Soal 17: Bloom - Memahami (C2)
+::Q17:: Dalam manajemen proyek, "Scope Creep" terjadi ketika... {
+    ~A. Anggaran proyek dikurangi secara tiba-tiba
+    =B. Kebutuhan proyek bertambah secara tidak terkendali tanpa penyesuaian waktu dan biaya
+    ~C. Proyek selesai lebih cepat dari jadwal
+    ~D. Seluruh anggota tim proyek mengundurkan diri
+    #### Feedback: Scope creep adalah musuh utama kesuksesan proyek karena menguras sumber daya tanpa perencanaan awal. [Bloom: C2]
+}
+
+// Soal 18: Bloom - Mengaplikasikan (C3)
+::Q18:: Organisasi ingin mengganti sistem lama dengan sistem baru secara instan dalam satu malam. Strategi implementasi ini disebut... {
+    ~A. Parallel Changeover
+    ~B. Phased Approach
+    =C. Direct Cutover (Abrupt Changeover)
+    ~D. Pilot Study
+    #### Feedback: Direct cutover adalah yang paling berisiko karena tidak ada sistem cadangan jika sistem baru gagal. [Bloom: C3]
+}
+
+// Soal 19: Bloom - Mengingat (C1)
+::Q19:: Apa kegunaan dari "Gantt Chart" dalam proyek TI? {
+    ~A. Menghitung jumlah database
+    =B. Memvisualisasikan jadwal proyek, durasi tugas, dan ketergantungan antar aktivitas
+    ~C. Menampilkan struktur gaji tim proyek
+    ~D. Mengukur suhu ruangan server
+    #### Feedback: Gantt Chart adalah alat manajemen waktu yang paling umum digunakan untuk memantau progres proyek. [Bloom: C1]
+}
+
+// Soal 20: Bloom - Menganalisis (C4)
+::Q20:: Auditor menemukan bahwa tes keamanan (security testing) hanya dilakukan di akhir siklus pengembangan. Rekomendasi terbaik adalah... {
+    ~A. Menghilangkan tes keamanan agar cepat selesai
+    =B. Menerapkan pengujian keamanan di setiap tahap SDLC (Security by Design)
+    ~C. Menugaskan vendor luar untuk tes keamanan saja
+    ~D. Menggunakan software bajakan untuk tes keamanan
+    #### Feedback: Memperbaiki masalah keamanan di akhir jauh lebih mahal daripada mendeteksinya sejak fase desain. [Bloom: C4]
+}
+
+// Soal 21: Bloom - Mengingat (C1)
+::Q21:: Apa yang dimaksud dengan "White-box Testing"? {
+    =A. Pengujian yang dilakukan dengan mengetahui struktur internal dan kode program
+    ~B. Pengujian yang dilakukan tanpa melihat kode, hanya fungsionalitas luar
+    ~C. Pengujian yang dilakukan di ruangan berwarna putih
+    ~D. Pengujian khusus untuk perangkat keras putih
+    #### Feedback: White-box testing fokus pada logika internal aplikasi. [Bloom: C1]
+}
+
+// Soal 22: Bloom - Memahami (C2)
+::Q22:: Manakah yang merupakan keuntungan dari strategi "Parallel Implementation"? {
+    ~A. Biayanya sangat murah
+    =B. Risiko kegagalan bisnis rendah karena sistem lama masih tersedia sebagai cadangan
+    ~C. Tidak membutuhkan beban kerja ganda bagi staf
+    ~D. Proses implementasi menjadi sangat cepat
+    #### Feedback: Meskipun mahal karena menjalankan dua sistem, strategi ini paling aman bagi operasional bisnis. [Bloom: C2]
+}
+
+// Soal 23: Bloom - Mengaplikasikan (C3)
+::Q23:: Selama audit pengembangan sistem, manakah bukti paling andal untuk memastikan bahwa otorisasi pengguna telah diuji? {
+    ~A. Wawancara dengan manajer proyek
+    =B. Laporan hasil pengujian (Test Logs) yang menunjukkan skenario lolos/gagal
+    ~C. Foto tim saat sedang rapat pengujian
+    ~D. Email konfirmasi dari programmer
+    #### Feedback: Test logs memberikan bukti objektif tentang apa yang sebenarnya diuji dan hasilnya. [Bloom: C3]
+}
+
+// Soal 24: Bloom - Mengingat (C1)
+::Q24:: Apa yang dimaksud dengan "Black-box Testing"? {
+    ~A. Pengujian kotak hitam pesawat
+    =B. Pengujian fungsionalitas aplikasi tanpa mengetahui kode internalnya
+    ~C. Pengujian yang dilakukan saat lampu padam
+    ~D. Pengujian khusus untuk keamanan fisik
+    #### Feedback: Black-box testing mensimulasikan pandangan pengguna akhir terhadap aplikasi. [Bloom: C1]
+}
+
+// Soal 25: Bloom - Menganalisis (C4)
+::Q25:: Dalam audit proyek, ditemukan bahwa "Project Manager" melapor kepada "Vendor". Mengapa hal ini menjadi perhatian audit? {
+    ~A. Karena vendor biasanya lebih pintar
+    =B. Potensi konflik kepentingan dan hilangnya kontrol organisasi terhadap hasil proyek
+    ~C. Karena vendor tidak memiliki kantor tetap
+    ~D. Karena melanggar aturan lalu lintas
+    #### Feedback: Project Manager harus mewakili kepentingan organisasi (client), bukan kepentingan vendor (supplier). [Bloom: C4]
+}
+
+// Soal 26: Bloom - Mengingat (C1)
+::Q26:: Apa kepanjangan dari CASE dalam pengembangan sistem? {
+    =A. Computer-Aided Software Engineering
+    ~B. Centralized Application Security Environment
+    ~C. Critical Access System Entry
+    ~D. Control and Audit Support Equipment
+    #### Feedback: CASE adalah penggunaan perangkat lunak untuk membantu otomatisasi pengembangan sistem. [Bloom: C1]
+}
+
+// Soal 27: Bloom - Memahami (C2)
+::Q27:: Apa risiko utama dari metode "End-User Development" (EUD)? {
+    ~A. Pengguna menjadi terlalu mahir IT
+    =B. Kurangnya dokumentasi, kontrol keamanan, dan standar pengembangan yang seragam
+    ~C. Biaya lisensi software menjadi nol
+    ~D. Komputer pengguna akan cepat panas
+    #### Feedback: EUD seringkali mengabaikan kontrol formal karena dikembangkan di luar pengawasan departemen TI. [Bloom: C2]
+}
+
+// Soal 28: Bloom - Mengaplikasikan (C3)
+::Q28:: Sebuah organisasi ingin mempercepat pengembangan dengan menggunakan komponen yang sudah jadi. Teknik ini disebut... {
+    ~A. Waterfall
+    =B. Component-Based Development
+    ~C. Manual Coding
+    ~D. Database Indexing
+    #### Feedback: Pengembangan berbasis komponen meningkatkan kecepatan dan reusability kode. [Bloom: C3]
+}
+
+// Soal 29: Bloom - Mengingat (C1)
+::Q29:: Apa tujuan dari "System Hardening" sebelum implementasi? {
+    ~A. Membuat casing server lebih keras
+    =B. Meminimalkan kerentanan keamanan dengan menonaktifkan layanan yang tidak perlu
+    ~C. Meningkatkan kecepatan mengetik admin
+    ~D. Menghapus semua data pengguna
+    #### Feedback: Hardening memastikan sistem memiliki permukaan serangan (attack surface) sekecil mungkin. [Bloom: C1]
+}
+
+// Soal 30: Bloom - Menganalisis (C4)
+::Q30:: Auditor menemukan bahwa estimasi waktu proyek hanya didasarkan pada insting manajer proyek. Apa dampaknya? {
+    ~A. Proyek akan selalu selesai tepat waktu
+    =B. Risiko tinggi terjadinya keterlambatan proyek dan pembengkakan biaya (cost overrun)
+    ~C. Tim proyek akan bekerja lebih santai
+    ~D. Tidak ada dampak selama manajer tersebut berpengalaman
+    #### Feedback: Estimasi harus menggunakan metode formal (seperti PERT atau FPA) untuk akurasi dan akuntabilitas. [Bloom: C4]
+}
+
+// Soal 31: Bloom - Mengingat (C1)
+::Q31:: Manakah yang merupakan contoh "Data Validation Control"? {
+    =A. Range Check (Pengecekan batasan nilai)
+    ~B. Mengunci pintu ruang server
+    ~C. Memasang antivirus
+    ~D. Menandatangani surat jalan
+    #### Feedback: Range check memastikan data yang diinput masuk dalam batas logika yang ditentukan. [Bloom: C1]
+}
+
+// Soal 32: Bloom - Memahami (C2)
+::Q32:: Apa yang dimaksud dengan "Beta Testing"? {
+    ~A. Pengujian oleh robot
+    =B. Pengujian versi awal oleh kelompok pengguna terpilih di lingkungan nyata
+    ~C. Pengujian oleh tim pengembang sendiri
+    ~D. Pengujian kekuatan sinyal Wi-Fi
+    #### Feedback: Beta testing membantu menemukan bug yang mungkin tidak muncul di lingkungan laboratorium. [Bloom: C2]
+}
+
+// Soal 33: Bloom - Mengaplikasikan (C3)
+::Q33:: Jika sebuah proyek TI memiliki risiko kegagalan yang sangat tinggi, auditor harus menyarankan penggunaan strategi implementasi... {
+    ~A. Direct Cutover
+    =B. Pilot Study (Implementasi di satu lokasi kecil dahulu)
+    ~C. Big Bang
+    ~D. No Testing
+    #### Feedback: Pilot study meminimalkan dampak kegagalan jika sistem ternyata bermasalah saat live. [Bloom: C3]
+}
+
+// Soal 34: Bloom - Mengingat (C1)
+::Q34:: Apa fungsi dari "Software Escrow"? {
+    ~A. Menyimpan uang di bank
+    =B. Menyimpan kode sumber di pihak ketiga sebagai jaminan jika vendor bangkrut
+    ~C. Menghapus kode program secara otomatis
+    ~D. Mempercepat proses download software
+    #### Feedback: Escrow menjamin kontinuitas bisnis organisasi jika vendor perangkat lunak tidak lagi bisa mendukung produknya. [Bloom: C1]
+}
+
+// Soal 35: Bloom - Menganalisis (C4)
+::Q35:: Dalam audit SDLC, ditemukan bahwa tidak ada kriteria keberhasilan (success criteria) yang didefinisikan di awal. Apa konsekuensinya? {
+    ~A. Sistem akan otomatis sukses
+    =B. Sulit untuk menentukan secara objektif apakah proyek telah selesai dan memenuhi ekspektasi
+    ~C. Biaya proyek akan menjadi nol
+    ~D. Programmer tidak perlu dibayar
+    #### Feedback: Tanpa kriteria keberhasilan, penutupan proyek menjadi subjektif dan rawan konflik. [Bloom: C4]
+}
+
+// Soal 36: Bloom - Mengingat (C1)
+::Q36:: Apa yang dimaksud dengan "Decision Support System" (DSS)? {
+    =A. Sistem interaktif yang membantu manajer mengambil keputusan berdasarkan data dan model
+    ~B. Sistem yang otomatis mengambil semua keputusan tanpa manusia
+    ~C. Sistem untuk menghitung absensi staf
+    ~D. Sistem keamanan kamera CCTV
+    #### Feedback: DSS dirancang untuk membantu pemecahan masalah yang tidak terstruktur. [Bloom: C1]
+}
+
+// Soal 37: Bloom - Memahami (C2)
+::Q37:: Apa perbedaan antara "Verification" dan "Validation" dalam pengembangan sistem? {
+    ~A. Keduanya sama saja
+    =B. Verification memastikan sistem dibangun dengan benar; Validation memastikan sistem yang dibangun adalah sistem yang benar (sesuai kebutuhan)
+    ~C. Verification dilakukan oleh user, Validation oleh mesin
+    ~D. Verification dilakukan setelah sistem rusak
+    #### Feedback: Verification (Are we building the product right?) vs Validation (Are we building the right product?). [Bloom: C2]
+}
+
+// Soal 38: Bloom - Mengaplikasikan (C3)
+::Q38:: Sebuah sistem baru memerlukan input data dari ribuan formulir kertas. Kontrol apa yang paling efektif untuk memastikan akurasi data entry? {
+    ~A. Menggunakan font yang besar di formulir
+    =B. Hash Totals atau Batch Totals
+    ~C. Membeli scanner yang sangat mahal
+    ~D. Menyuruh karyawan bekerja lembur
+    #### Feedback: Batch totals membantu memastikan jumlah data yang diproses sesuai dengan jumlah data yang dikirim. [Bloom: C3]
+}
+
+// Soal 39: Bloom - Mengingat (C1)
+::Q39:: Apa itu "Gap Analysis" dalam implementasi sistem paket? {
+    =A. Mengidentifikasi perbedaan antara fitur sistem paket dengan kebutuhan bisnis organisasi
+    ~B. Menghitung celah antar kabel di pusat data
+    ~C. Menentukan jarak waktu antara pagi dan sore
+    ~D. Menganalisis alasan karyawan berhenti kerja
+    #### Feedback: Gap analysis menentukan seberapa banyak kustomisasi yang diperlukan pada sistem paket. [Bloom: C1]
+}
+
+// Soal 40: Bloom - Menganalisis (C4)
+::Q40:: Auditor menemukan bahwa user manual tidak mencakup prosedur penanganan error. Dampaknya bagi operasional adalah... {
+    ~A. User akan menjadi sangat kreatif
+    =B. Peningkatan beban kerja helpdesk dan inefisiensi saat terjadi masalah pada sistem
+    ~C. Aplikasi akan otomatis memperbaiki diri
+    ~D. Tidak ada dampak karena user tidak pernah membaca manual
+    #### Feedback: Prosedur error yang jelas membantu pengguna menangani masalah minor secara mandiri. [Bloom: C4]
+}
+
+// Soal 41: Bloom - Mengingat (C1)
+::Q41:: Apa tujuan dari "Code Review"? {
+    ~A. Memberikan nilai pada tulisan tangan programmer
+    =B. Mengidentifikasi kesalahan logika, kerentanan keamanan, dan kepatuhan pada standar coding
+    ~C. Menghitung jumlah kata dalam program
+    ~D. Mempercantik tampilan antarmuka (UI)
+    #### Feedback: Code review adalah kontrol preventif untuk memastikan kualitas dan keamanan kode. [Bloom: C1]
+}
+
+// Soal 42: Bloom - Memahami (C2)
+::Q42:: Dalam metodologi Agile, apa peran dari "Product Owner"? {
+    ~A. Menulis kode program paling banyak
+    =B. Mewakili kepentingan bisnis dan memprioritaskan daftar kebutuhan (backlog)
+    ~C. Melakukan pengujian hardware
+    ~D. Membayar tagihan listrik kantor
+    #### Feedback: Product Owner memastikan tim pengembang mengerjakan hal yang memberikan nilai bisnis tertinggi. [Bloom: C2]
+}
+
+// Soal 43: Bloom - Mengaplikasikan (C3)
+::Q43:: Jika organisasi menerapkan "DevOps", kontrol mana yang paling krusial untuk otomatisasi pengujian? {
+    ~A. Menulis laporan manual setiap jam
+    =B. Continuous Integration / Continuous Deployment (CI/CD) dengan pipeline pengujian otomatis
+    ~C. Mematikan server setiap malam
+    ~D. Menggunakan disket untuk transfer kode
+    #### Feedback: DevOps mengandalkan pipeline otomatis untuk memastikan kecepatan tanpa mengorbankan kualitas. [Bloom: C3]
+}
+
+// Soal 44: Bloom - Mengingat (C1)
+::Q44:: Apa yang dimaksud dengan "Stress Testing"? {
+    ~A. Mengukur tingkat stres staf TI
+    =B. Menguji performa sistem di bawah beban kerja yang ekstrem (melebihi kapasitas normal)
+    ~C. Menjatuhkan laptop dari ketinggian 2 meter
+    ~D. Memberikan beban kerja berat kepada manajer proyek
+    #### Feedback: Stress testing menentukan titik di mana sistem akan gagal (breaking point). [Bloom: C1]
+}
+
+// Soal 45: Bloom - Menganalisis (C4)
+::Q45:: Auditor mengamati bahwa data produksi yang asli (live data) digunakan untuk pengujian tanpa anonimisasi. Risiko utamanya adalah... {
+    ~A. Data menjadi cepat usang
+    =B. Pelanggaran privasi data dan kebocoran informasi rahasia ke lingkungan pengujian yang kurang aman
+    ~C. Server testing akan menjadi lambat
+    ~D. Data produksi akan otomatis terhapus
+    #### Feedback: Data testing harus di-masking atau menggunakan data buatan untuk melindungi privasi. [Bloom: C4]
+}
+
+// Soal 6: Bloom - Mengingat (C1)
+::Q46:: Apa itu "Post-mortem Meeting" dalam manajemen proyek? {
+    =A. Rapat evaluasi setelah proyek selesai untuk membahas apa yang berjalan baik dan apa yang gagal
+    ~B. Rapat untuk membahas asuransi kematian anggota tim
+    ~C. Rapat di rumah sakit
+    ~D. Rapat yang dilakukan tengah malam
+    #### Feedback: Post-mortem membantu organisasi belajar dari kesalahan masa lalu (lessons learned). [Bloom: C1]
+}
+
+// Soal 47: Bloom - Memahami (C2)
+::Q47:: Apa peran dari "System Architect"? {
+    ~A. Mendesain gedung kantor TI
+    =B. Merancang struktur teknis keseluruhan sistem agar terintegrasi dan scalable
+    ~C. Menjual produk kepada klien
+    ~D. Menjawab telepon helpdesk
+    #### Feedback: Arsitek sistem memastikan komponen teknologi bekerja harmonis secara keseluruhan. [Bloom: C2]
+}
+
+// Soal 48: Bloom - Mengaplikasikan (C3)
+::Q48:: Dalam proyek besar, manakah alat yang paling efektif untuk melacak isu dan bug? {
+    ~A. Kertas post-it di dinding
+    =B. Automated Issue Tracking System (seperti Jira atau ServiceNow)
+    ~C. Buku harian pribadi manajer proyek
+    ~D. Ingatan masing-masing programmer
+    #### Feedback: Sistem pelacakan otomatis memberikan visibilitas dan akuntabilitas status perbaikan bug. [Bloom: C3]
+}
+
+// Soal 49: Bloom - Mengingat (C1)
+::Q49:: Apa yang dimaksud dengan "Configuration Management" dalam pengembangan sistem? {
+    ~A. Mengatur meja kerja karyawan
+    =B. Mengelola dan melacak perubahan pada semua elemen sistem (kode, dokumen, hardware)
+    ~C. Mengatur jadwal liburan staf
+    ~D. Menentukan konfigurasi warna logo perusahaan
+    #### Feedback: Manajemen konfigurasi memastikan integritas sistem terjaga selama siklus hidupnya. [Bloom: C1]
+}
+
+// Soal 50: Bloom - Menganalisis (C4)
+::Q50:: Auditor menemukan bahwa tidak ada rencana pelatihan bagi pengguna sebelum sistem baru diluncurkan. Dampak tata kelola TI-nya adalah... {
+    ~A. Pengguna akan belajar sendiri dengan cepat
+    =B. Rendahnya tingkat adopsi sistem dan risiko tinggi terjadinya kesalahan input data
+    ~C. Biaya lisensi akan menurun
+    ~D. Tidak ada dampak karena sistem sudah didesain sangat mudah
+    #### Feedback: Pelatihan adalah komponen "People" dalam People-Process-Technology yang sering diabaikan namun krusial bagi kesuksesan implementasi. [Bloom: C4]
+}
+
+// Soal 51: Bloom - Mengingat (C1)
+::Q51:: Manakah dari berikut ini yang merupakan karakteristik utama dari sistem Enterprise Resource Planning (ERP)? {
+    ~A. Terdiri dari banyak database yang terpisah untuk setiap departemen
+    =B. Mengintegrasikan semua departemen dan fungsi ke dalam satu sistem terpusat dengan database tunggal
+    ~C. Hanya digunakan oleh departemen sumber daya manusia
+    ~D. Tidak memerlukan pemeliharaan rutin
+    #### Feedback: ERP bertujuan untuk mengintegrasikan proses bisnis organisasi secara end-to-end dalam satu sumber kebenaran data (single source of truth). [Bloom: C1]
+}
+
+// Soal 52: Bloom - Memahami (C2)
+::Q52:: Apa risiko utama terkait dengan implementasi sistem EDI (Electronic Data Interchange)? {
+    ~A. Penggunaan kertas yang terlalu banyak
+    =B. Ketergantungan pada integritas pesan dan otorisasi transaksi otomatis antar mitra bisnis
+    ~C. Lambatnya pengiriman email manual
+    ~D. Biaya tinta printer yang mahal
+    #### Feedback: EDI melakukan pertukaran data otomatis tanpa campur tangan manusia, sehingga kontrol atas otorisasi dan integritas transmisi sangat krusial. [Bloom: C2]
+}
+
+// Soal 53: Bloom - Menganalisis (C4)
+::Q53:: Auditor menemukan bahwa sistem e-commerce perusahaan tidak menggunakan sertifikat SSL/TLS (HTTPS). Risiko TERBESAR yang dihadapi adalah... {
+    ~A. Tampilan website menjadi kurang menarik
+    =B. Data kartu kredit dan informasi pribadi pelanggan dapat disadap (eavesdropping) saat transit
+    ~C. Website akan otomatis terhapus dari mesin pencari
+    ~D. Pelanggan akan mendapatkan diskon gratis
+    #### Feedback: Ketiadaan enkripsi pada jalur komunikasi publik (Internet) mengekspos data sensitif terhadap serangan man-in-the-middle. [Bloom: C4]
+}
+
+// Soal 54: Bloom - Mengingat (C1)
+::Q54:: Apa fungsi dari "Check Digit" dalam kontrol input? {
+    ~A. Menghitung jumlah total karyawan
+    =B. Mendeteksi kesalahan transposisi atau pengetikan pada nomor identifikasi (seperti nomor akun)
+    ~C. Mengunci keyboard jika salah input
+    ~D. Menghapus data yang tidak valid secara otomatis
+    #### Feedback: Check digit adalah algoritma matematis (seperti modulus 10) yang ditambahkan pada angka untuk memvalidasi akurasi input. [Bloom: C1]
+}
+
+// Soal 55: Bloom - Memahami (C2)
+::Q55:: Dalam pengembangan sistem, apa yang dimaksud dengan "Decision Tree"? {
+    ~A. Pohon yang ditanam di depan kantor TI
+    =B. Alat bantu grafis untuk menggambarkan logika keputusan dan konsekuensinya
+    ~C. Struktur organisasi departemen TI
+    ~D. Daftar semua folder di dalam server
+    #### Feedback: Decision tree membantu analis sistem memetakan kondisi logika yang kompleks menjadi jalur keputusan yang jelas. [Bloom: C2]
+}
+
+// Soal 56: Bloom - Mengaplikasikan (C3)
+::Q56:: Organisasi ingin memastikan bahwa hanya transaksi yang lengkap yang diproses oleh sistem. Kontrol mana yang paling efektif? {
+    ~A. Password yang panjang
+    =B. Completeness Check (Pengecekan kelengkapan field)
+    ~C. Pemasangan firewall terbaru
+    ~D. Penggunaan monitor layar sentuh
+    #### Feedback: Completeness check memastikan semua field wajib (mandatory) telah diisi sebelum transaksi dapat dilanjutkan. [Bloom: C3]
+}
+
+// Soal 57: Bloom - Mengingat (C1)
+::Q57:: Apa yang dimaksud dengan "Data Dictionary"? {
+    =A. Repositori pusat yang mendefinisikan elemen data, format, dan hubungannya dalam database
+    ~B. Kamus bahasa asing untuk programmer
+    ~C. Daftar semua nama karyawan perusahaan
+    ~D. Buku panduan cara menginstal database
+    #### Feedback: Kamus data sangat penting untuk standarisasi data di seluruh organisasi. [Bloom: C1]
+}
+
+// Soal 58: Bloom - Menganalisis (C4)
+::Q58:: Auditor menemukan bahwa kontrol "Output Reconciliation" tidak dilakukan. Apa risiko utama yang mungkin terjadi? {
+    ~A. Komputer akan cepat panas
+    =B. Laporan yang dihasilkan sistem mungkin tidak akurat atau tidak lengkap namun tetap digunakan untuk pengambilan keputusan
+    ~C. Tinta printer akan cepat habis
+    ~D. Karyawan akan malas membaca laporan
+    #### Feedback: Rekonsiliasi output memastikan bahwa hasil pemrosesan sesuai dengan input yang diberikan (Input-Process-Output integrity). [Bloom: C4]
+}
+
+// Soal 59: Bloom - Mengingat (C1)
+::Q59:: Manakah dari berikut ini yang merupakan contoh dari "Application Control"? {
+    ~A. Penjagaan fisik di gerbang kantor
+    =B. Validasi format tanggal pada aplikasi penggajian
+    ~C. Kebijakan penggunaan internet perusahaan
+    ~D. Pembersihan rutin AC di ruang server
+    #### Feedback: Application control adalah kontrol yang spesifik berada di dalam fungsionalitas aplikasi itu sendiri. [Bloom: C1]
+}
+
+// Soal 60: Bloom - Memahami (C2)
+::Q60:: Apa peran dari "Middleware" dalam arsitektur sistem? {
+    ~A. Menjaga suhu server agar tetap stabil
+    =B. Perangkat lunak yang menghubungkan dua aplikasi atau sistem yang berbeda agar dapat berkomunikasi
+    ~C. Antivirus yang bekerja di tengah malam
+    ~D. Orang yang berada di antara programmer dan user
+    #### Feedback: Middleware memfasilitasi integrasi antar sistem yang heterogen (berbeda platform). [Bloom: C2]
+}
+
+// Soal 61: Bloom - Mengaplikasikan (C3)
+::Q61:: Dalam sistem perbankan, sistem membatasi jumlah penarikan maksimal Rp 10.000.000 per hari. Jenis kontrol ini disebut... {
+    ~A. Sequence Check
+    =B. Limit Check (Pengecekan batas nilai)
+    ~C. Format Check
+    ~D. Existence Check
+    #### Feedback: Limit check digunakan untuk memastikan transaksi tidak melebihi batas yang diizinkan secara logika bisnis. [Bloom: C3]
+}
+
+// Soal 62: Bloom - Mengingat (C1)
+::Q62:: Apa yang dimaksud dengan "Referential Integrity" dalam database relasional? {
+    ~A. Memberikan referensi buku kepada programmer
+    =B. Memastikan hubungan antar tabel tetap konsisten (misal: tidak ada pesanan untuk pelanggan yang tidak ada)
+    ~C. Menghapus semua data yang sudah tua
+    ~D. Menggunakan password untuk setiap tabel
+    #### Feedback: Integritas referensial mencegah data "yatim piatu" dan menjaga konsistensi database. [Bloom: C1]
+}
+
+// Soal 63: Bloom - Memahami (C2)
+::Q63:: Apa manfaat utama dari penggunaan "Object-Oriented Programming" (OOP)? {
+    ~A. Membuat kode program menjadi lebih sulit dibaca
+    =B. Meningkatkan penggunaan kembali kode (reusability) dan kemudahan pemeliharaan melalui enkapsulasi
+    ~C. Mengurangi kebutuhan akan memori komputer
+    ~D. Menghilangkan kebutuhan akan database
+    #### Feedback: OOP memungkinkan pengembang membangun sistem dari objek-objek yang sudah teruji. [Bloom: C2]
+}
+
+// Soal 64: Bloom - Menganalisis (C4)
+::Q64:: Seorang auditor menemukan bahwa sistem tidak mencatat (log) perubahan pada tabel master gaji. Dampak utamanya adalah... {
+    ~A. Gaji karyawan tidak akan terbayar
+    =B. Ketiadaan jejak audit (audit trail) untuk mendeteksi atau menginvestigasi perubahan tidak sah pada data sensitif
+    ~C. Database akan menjadi sangat lambat
+    ~D. Ukuran file database akan mengecil
+    #### Feedback: Audit trail pada data master sangat krusial untuk akuntabilitas dan deteksi fraud. [Bloom: C4]
+}
+
+// Soal 65: Bloom - Mengingat (C1)
+::Q65:: Apa yang dimaksud dengan "Normalization" dalam desain database? {
+    =A. Proses mengorganisir data untuk mengurangi redundansi (pengulangan) dan meningkatkan integritas
+    ~B. Membuat semua data menjadi huruf besar (kapital)
+    ~C. Menghapus semua data yang tidak normal
+    ~D. Menyamakan kecepatan akses semua user
+    #### Feedback: Normalisasi bertujuan meminimalkan duplikasi data yang dapat menyebabkan anomali saat update. [Bloom: C1]
+}
+
+// Soal 66: Bloom - Memahami (C2)
+::Q66:: Manakah yang merupakan risiko keamanan pada "Web Services" (API)? {
+    ~A. Kabel fiber optik yang terlalu panjang
+    =B. Injeksi parameter (parameter injection) dan kurangnya otentikasi antar layanan
+    ~C. Monitor user yang pecah
+    ~D. Terlalu banyak orang yang mengunjungi website
+    #### Feedback: API seringkali menjadi pintu masuk serangan jika tidak diamankan dengan token otentikasi dan validasi input. [Bloom: C2]
+}
+
+// Soal 67: Bloom - Mengaplikasikan (C3)
+::Q67:: Saat mengaudit sistem kasir (Point of Sale), auditor menemukan sistem menerima input jumlah barang negatif. Auditor harus merekomendasikan kontrol... {
+    ~A. Sequence Check
+    =B. Reasonableness Check / Sign Check (Pengecekan tanda nilai)
+    ~C. Hash Total
+    ~D. Key Verification
+    #### Feedback: Sign check memastikan data yang dimasukkan memiliki tanda yang benar (misal: jumlah barang harus positif). [Bloom: C3]
+}
+
+// Soal 68: Bloom - Mengingat (C1)
+::Q68:: Apa fungsi dari "Foreign Key" dalam database? {
+    ~A. Kunci untuk membuka kantor di luar negeri
+    =B. Kolom yang menghubungkan satu tabel dengan tabel lainnya (primary key tabel lain)
+    ~C. Password khusus untuk hacker
+    ~D. Alat untuk mengenkripsi database
+    #### Feedback: Foreign key adalah dasar dari relasi antar data dalam database relasional. [Bloom: C1]
+}
+
+// Soal 69: Bloom - Menganalisis (C4)
+::Q69:: Auditor mengamati bahwa perusahaan menggunakan "Rapid Application Development" (RAD). Risiko kualitas utama dari metode ini adalah... {
+    ~A. Pengembangan menjadi terlalu lambat
+    =B. Dokumentasi sistem dan pengujian mendalam seringkali diabaikan demi kecepatan rilis
+    ~C. Biaya lisensi komputer menjadi mahal
+    ~D. User tidak mau menggunakan aplikasi
+    #### Feedback: RAD mengejar kecepatan (time-to-market), namun risikonya adalah sistem yang tidak terdokumentasi dengan baik. [Bloom: C4]
+}
+
+// Soal 70: Bloom - Mengingat (C1)
+::Q70:: Apa yang dimaksud dengan "Business Process Reengineering" (BPR)? {
+    =A. Pemikiran ulang dan desain ulang radikal atas proses bisnis untuk mencapai peningkatan kinerja yang signifikan
+    ~B. Memperbaiki mesin printer yang rusak
+    ~C. Menambah jumlah staf administrasi
+    ~D. Mengganti nama perusahaan
+    #### Feedback: BPR seringkali dilakukan bersamaan dengan implementasi ERP untuk efisiensi maksimal. [Bloom: C1]
+}
+
+// Soal 71: Bloom - Memahami (C2)
+::Q71:: Mengapa "Prototyping" sering digunakan dalam pengembangan antarmuka pengguna (UI)? {
+    ~A. Agar programmer tidak perlu bekerja keras
+    =B. Untuk mendapatkan umpan balik awal dari pengguna mengenai tampilan dan alur sistem
+    ~C. Untuk menghemat biaya listrik
+    ~D. Untuk menggantikan dokumentasi teknis
+    #### Feedback: Prototipe membantu pengguna memvisualisasikan sistem sebelum sistem final dibangun. [Bloom: C2]
+}
+
+// Soal 72: Bloom - Mengaplikasikan (C3)
+::Q72:: Sebuah aplikasi mengharuskan user memasukkan kode pos. Sistem menolak jika yang dimasukkan adalah huruf. Ini adalah contoh kontrol... {
+    ~A. Completeness Check
+    =B. Field / Format Check
+    ~C. Range Check
+    ~D. Duplicate Check
+    #### Feedback: Field check memastikan tipe data yang dimasukkan sesuai (misal: numerik saja). [Bloom: C3]
+}
+
+// Soal 73: Bloom - Mengingat (C1)
+::Q73:: Apa tujuan utama dari "Batch Control Totals"? {
+    ~A. Menambah kecepatan proses data
+    =B. Memastikan bahwa semua catatan dalam satu kelompok (batch) telah diproses dengan benar tanpa ada yang hilang
+    ~C. Menghitung jumlah kopi yang diminum operator
+    ~D. Mengunci sistem jika ada data yang salah
+    #### Feedback: Batch totals memberikan keyakinan atas integritas pemrosesan data masal. [Bloom: C1]
+}
+
+// Soal 74: Bloom - Menganalisis (C4)
+::Q74:: Jika audit menemukan bahwa tidak ada "Service Level Agreement" (SLA) untuk dukungan aplikasi pasca-implementasi, risiko utamanya adalah... {
+    ~A. Aplikasi akan otomatis berhenti berfungsi
+    =B. Ketidakpastian waktu perbaikan saat terjadi bug atau kerusakan sistem yang mengganggu bisnis
+    ~C. Biaya operasional akan menjadi nol
+    ~D. Programmer akan bekerja lebih rajin
+    #### Feedback: SLA menjamin adanya komitmen waktu respon dan resolusi dari tim pendukung (support). [Bloom: C4]
+}
+
+// Soal 75: Bloom - Mengingat (C1)
+::Q75:: Manakah dari berikut ini yang merupakan teknik audit berbantuan komputer (CAATs) untuk menguji logika program? {
+    =A. Parallel Simulation (Simulasi Paralel)
+    ~B. Menghitung jumlah server secara manual
+    ~C. Mewawancarai pengguna
+    ~D. Memeriksa label fisik pada kabel
+    #### Feedback: Simulasi paralel melibatkan auditor menulis program sendiri untuk membandingkan outputnya dengan sistem klien. [Bloom: C1]
+}
+
+// Soal 76: Bloom - Memahami (C2)
+::Q76:: Apa itu "Shadow Data"? {
+    ~A. Data yang berwarna hitam
+    =B. Data yang dikelola oleh user di luar kontrol database resmi (seperti file Excel pribadi untuk analisis bisnis)
+    ~C. Data cadangan yang selalu tersembunyi
+    ~D. Data milik kompetitor
+    #### Feedback: Shadow data seringkali tidak terjamin integritas dan keamanannya karena di luar kontrol IT resmi. [Bloom: C2]
+}
+
+// Soal 77: Bloom - Mengaplikasikan (C3)
+::Q77:: Auditor ingin menguji apakah sistem dapat menangani 1.000 transaksi secara bersamaan. Jenis pengujian ini disebut... {
+    ~A. Unit Testing
+    =B. Load Testing / Performance Testing
+    ~C. White-box Testing
+    ~D. Regression Testing
+    #### Feedback: Load testing memastikan sistem tetap stabil saat beban pengguna mencapai kapasitas puncaknya. [Bloom: C3]
+}
+
+// Soal 78: Bloom - Mengingat (C1)
+::Q78:: Apa kepanjangan dari CRM? {
+    =A. Customer Relationship Management
+    ~B. Critical Resource Monitoring
+    ~C. Centralized Risk Management
+    ~D. Computer Repair Methodology
+    #### Feedback: CRM adalah sistem untuk mengelola interaksi perusahaan dengan pelanggan saat ini dan potensial. [Bloom: C1]
+}
+
+// Soal 79: Bloom - Menganalisis (C4)
+::Q79:: Auditor menemukan bahwa "Change Management Log" tidak mencatat alasan mengapa sebuah perubahan sistem dilakukan. Dampaknya adalah... {
+    ~A. Perubahan tersebut tidak akan berhasil
+    =B. Kesulitan dalam melakukan post-mortem review dan melacak otorisasi perubahan yang mendasari keputusan teknis
+    ~C. Server akan meledak
+    ~D. Programmer akan lupa bahasa pemrograman
+    #### Feedback: Alasan perubahan sangat penting untuk akuntabilitas dan pemahaman konteks bisnis di masa depan. [Bloom: C4]
+}
+
+// Soal 80: Bloom - Mengingat (C1)
+::Q80:: Apa yang dimaksud dengan "Atomic" dalam transaksi database (konsep ACID)? {
+    ~A. Database yang sangat kecil
+    =B. Transaksi harus diselesaikan sepenuhnya atau tidak sama sekali (tidak boleh setengah jadi)
+    ~C. Database yang menggunakan tenaga nuklir
+    ~D. Data yang bisa meledak
+    #### Feedback: Atomicity menjamin konsistensi data bahkan jika terjadi kegagalan sistem di tengah proses transaksi. [Bloom: C1]
+}
+
+// Soal 81: Bloom - Memahami (C2)
+::Q81:: Apa risiko utama dari penggunaan "Open Source Software" dalam aplikasi bisnis kritikal? {
+    ~A. Tidak bisa digunakan di komputer Windows
+    =B. Potensi kurangnya dukungan teknis (support) resmi dan kerentanan keamanan yang diketahui publik
+    ~C. Harganya yang terlalu mahal
+    ~D. Tidak ada orang yang tahu cara menggunakannya
+    #### Feedback: Meskipun murah, software open source membutuhkan manajemen risiko terkait patch keamanan dan dukungan berkelanjutan. [Bloom: C2]
+}
+
+// Soal 82: Bloom - Mengaplikasikan (C3)
+::Q82:: Organisasi ingin memastikan bahwa pesan EDI tidak diubah selama transmisi. Kontrol apa yang paling tepat? {
+    ~A. Password yang rumit
+    =B. Digital Signatures (Tanda Tangan Digital) atau Hash Totals
+    ~C. Memasang CCTV di ruang server
+    ~D. Menelpon penerima pesan
+    #### Feedback: Tanda tangan digital menjamin integritas data dan non-repudiation (penyangkalan). [Bloom: C3]
+}
+
+// Soal 83: Bloom - Mengingat (C1)
+::Q83:: Apa fungsi dari "User Requirements Document" (URD)? {
+    =A. Mendokumentasikan apa yang dibutuhkan pengguna dari sistem baru
+    ~B. Daftar semua user yang sudah dipecat
+    ~C. Manual cara memperbaiki keyboard
+    ~D. Kuitansi pembelian software
+    #### Feedback: URD adalah kontrak antara pengguna dan pengembang mengenai fungsi sistem yang akan dibangun. [Bloom: C1]
+}
+
+// Soal 84: Bloom - Menganalisis (C4)
+::Q84:: Auditor menemukan bahwa organisasi menggunakan "Hard-coded passwords" di dalam kode sumber aplikasi. Risiko utamanya adalah... {
+    ~A. Password akan mudah diingat
+    =B. Password tersebut sulit diganti dan siapa pun yang memiliki akses ke kode sumber dapat mengetahui kredensial tersebut
+    ~C. Aplikasi akan berjalan lebih cepat
+    ~D. Tidak ada risiko selama kode sumber dirahasiakan
+    #### Feedback: Hard-coding kredensial adalah praktik keamanan yang sangat buruk dan memudahkan akses ilegal. [Bloom: C4]
+}
+
+// Soal 85: Bloom - Mengingat (C1)
+::Q85:: Apa yang dimaksud dengan "Data Mining"? {
+    ~A. Mencari data di bawah tanah
+    =B. Proses menemukan pola, tren, dan korelasi dalam kumpulan data besar untuk pengambilan keputusan
+    ~C. Menghapus data yang tidak berguna
+    ~D. Mencuri data milik orang lain
+    #### Feedback: Data mining memberikan wawasan bisnis yang berharga dari tumpukan data mentah. [Bloom: C1]
+}
+
+// Soal 86: Bloom - Memahami (C2)
+::Q86:: Apa itu "Software Development Plan"? {
+    ~A. Rencana liburan para programmer
+    =B. Dokumen yang merinci metodologi, jadwal, sumber daya, dan kontrol untuk proyek pengembangan
+    ~C. Daftar semua software yang diinstal di komputer
+    ~D. Panduan cara mengetik kode
+    #### Feedback: Rencana pengembangan memastikan proyek memiliki struktur dan arah yang jelas. [Bloom: C2]
+}
+
+// Soal 87: Bloom - Mengaplikasikan (C3)
+::Q87:: Dalam pengujian input, sistem menolak tanggal lahir yang jatuh di masa depan. Ini adalah contoh... {
+    ~A. Completeness Check
+    =B. Reasonableness Check / Validity Check
+    ~C. Sequence Check
+    ~D. Duplicate Check
+    #### Feedback: Pengecekan kewajaran memastikan data masuk akal secara logika waktu/konteks. [Bloom: C3]
+}
+
+// Soal 88: Bloom - Mengingat (C1)
+::Q88:: Apa peran "System Analyst"? {
+    =A. Menganalisis kebutuhan bisnis dan menerjemahkannya ke dalam spesifikasi teknis untuk programmer
+    ~B. Memperbaiki perangkat keras yang rusak
+    ~C. Melakukan penjualan software
+    ~D. Menjawab pertanyaan pelanggan
+    #### Feedback: System analyst adalah jembatan antara dunia bisnis dan dunia teknis. [Bloom: C1]
+}
+
+// Soal 89: Bloom - Menganalisis (C4)
+::Q89:: Auditor mengamati bahwa "Emergency Changes" (perubahan darurat) sering dilakukan tanpa dokumentasi pasca-insiden. Dampaknya adalah... {
+    ~A. Sistem akan menjadi lebih stabil
+    =B. Risiko adanya perubahan tidak sah yang masuk ke sistem dan ketiadaan riwayat konfigurasi yang akurat
+    ~C. Biaya pemeliharaan akan menurun
+    ~D. Programmer akan merasa lebih bebas
+    #### Feedback: Perubahan darurat tetap harus didokumentasikan dan ditinjau segera setelah situasi terkendali. [Bloom: C4]
+}
+
+// Soal 90: Bloom - Mengingat (C1)
+::Q90:: Apa yang dimaksud dengan "Data Warehouse"? {
+    =A. Sistem penyimpanan besar yang mengumpulkan data dari berbagai sumber untuk pelaporan dan analisis
+    ~B. Gudang fisik tempat menyimpan harddisk
+    ~C. Tempat membuang data yang sudah rusak
+    ~D. Kantor pusat perusahaan data
+    #### Feedback: Data warehouse dirancang untuk mendukung Business Intelligence (BI). [Bloom: C1]
+}
+
+// Soal 91: Bloom - Memahami (C2)
+::Q91:: Mengapa "Separation of Environments" (Development, Test, Production) itu penting? {
+    ~A. Agar kantor terlihat lebih luas
+    =B. Untuk mencegah kode yang belum teruji merusak data produksi dan memastikan integritas operasional
+    ~C. Agar setiap programmer punya server sendiri
+    ~D. Untuk menambah biaya pembelian server
+    #### Feedback: Pemisahan lingkungan adalah kontrol dasar dalam SDLC untuk menjaga stabilitas sistem live. [Bloom: C2]
+}
+
+// Soal 92: Bloom - Mengaplikasikan (C3)
+::Q92:: Auditor ingin memeriksa apakah semua nomor invoice berurutan dan tidak ada yang hilang. Teknik yang digunakan adalah... {
+    ~A. Limit Check
+    =B. Sequence Check
+    ~C. Existence Check
+    ~D. Range Check
+    #### Feedback: Sequence check mendeteksi adanya celah atau duplikasi dalam urutan dokumen. [Bloom: C3]
+}
+
+// Soal 93: Bloom - Mengingat (C1)
+::Q93:: Apa itu "User Acceptance Sign-off"? {
+    ~A. User mengundurkan diri dari perusahaan
+    =B. Persetujuan formal dari pengguna bahwa sistem telah memenuhi kebutuhan dan siap untuk live
+    ~C. User memberikan password kepada admin
+    ~D. User mematikan komputer setelah bekerja
+    #### Feedback: Sign-off adalah bukti otorisasi penting untuk memindahkan tanggung jawab dari tim proyek ke operasional. [Bloom: C1]
+}
+
+// Soal 94: Bloom - Menganalisis (C4)
+::Q94:: Auditor menemukan bahwa "Business Case" untuk proyek besar tidak mencakup analisis ROI (Return on Investment). Dampak tata kelola TI-nya adalah... {
+    ~A. Proyek akan otomatis gagal
+    =B. Organisasi mungkin membuang sumber daya pada proyek yang tidak memberikan nilai ekonomi yang memadai
+    ~C. Proyek akan selesai lebih cepat
+    ~D. Tidak ada dampak selama proyeknya canggih
+    #### Feedback: Setiap investasi besar harus didukung oleh justifikasi nilai bisnis yang jelas. [Bloom: C4]
+}
+
+// Soal 95: Bloom - Mengingat (C1)
+::Q95:: Apa fungsi dari "Log File" dalam aplikasi? {
+    ~A. Menyimpan data cadangan
+    =B. Mencatat aktivitas sistem, kesalahan, dan transaksi untuk tujuan pemantauan dan audit
+    ~C. Mempercepat koneksi internet
+    ~D. Menampilkan iklan kepada user
+    #### Feedback: Log file adalah sumber bukti utama bagi auditor untuk melakukan penelusuran aktivitas sistem. [Bloom: C1]
+}
+
+// Soal 96: Bloom - Memahami (C2)
+::Q96:: Manakah yang merupakan risiko dari "Software as a Service" (SaaS)? {
+    ~A. Tidak perlu menginstal software di komputer
+    =B. Kehilangan kontrol langsung atas keamanan data dan ketergantungan pada stabilitas vendor cloud
+    ~C. Biaya awal yang rendah
+    ~D. Pembaruan software otomatis
+    #### Feedback: Dalam SaaS, organisasi menyerahkan kendali infrastruktur kepada pihak ketiga, sehingga kepercayaan pada kontrol vendor sangat krusial. [Bloom: C2]
+}
+
+// Soal 97: Bloom - Mengaplikasikan (C3)
+::Q97:: Sebuah sistem secara otomatis mengisi nama kota saat user memasukkan kode pos. Ini adalah kontrol... {
+    ~A. Hash Total
+    =B. Pre-recorded Input / Default Values
+    ~C. Sign Check
+    ~D. Limit Check
+    #### Feedback: Otomasi input mengurangi risiko kesalahan pengetikan manual oleh pengguna. [Bloom: C3]
+}
+
+// Soal 98: Bloom - Mengingat (C1)
+::Q98:: Apa yang dimaksud dengan "Decision Support System" (DSS)? {
+    =A. Sistem informasi yang membantu pengambilan keputusan bisnis atau organisasi
+    ~B. Sistem yang menghukum karyawan yang salah
+    ~C. Sistem untuk voting pemilihan direksi
+    ~D. Manual prosedur tertulis
+    #### Feedback: DSS menggunakan data dan model untuk membantu manajer memecahkan masalah. [Bloom: C1]
+}
+
+// Soal 99: Bloom - Menganalisis (C4)
+::Q99:: Auditor mengamati bahwa dokumentasi user tidak diperbarui selama fase pemeliharaan sistem. Risiko utamanya adalah... {
+    ~A. User akan berhenti bekerja
+    =B. Inefisiensi operasional dan meningkatnya tingkat kesalahan user karena panduan tidak sesuai dengan fungsi sistem terbaru
+    ~C. Komputer user akan rusak
+    ~D. Printer tidak bisa mencetak manual tersebut
+    #### Feedback: Dokumentasi yang kadaluwarsa merusak nilai investasi sistem dan membingungkan pengguna. [Bloom: C4]
+}
+
+// Soal 100: Bloom - Mengingat (C1)
+::Q100:: Apa peran utama auditor IS selama fase desain sistem dalam SDLC? {
+    ~A. Menulis kode program untuk keamanan
+    =B. Memastikan bahwa kebutuhan kontrol dan jejak audit telah dirancang ke dalam sistem (Auditability)
+    ~C. Menentukan anggaran proyek
+    ~D. Memilih merek hardware yang akan dibeli
+    #### Feedback: Auditor harus memastikan "Controls are built-in, not bolt-on" (kontrol dibangun di dalam, bukan ditempel belakangan). [Bloom: C1]
+}

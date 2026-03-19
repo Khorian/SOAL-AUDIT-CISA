@@ -1,0 +1,899 @@
+// Soal 1: Bloom - Mengingat (C1)
+::Q1:: Manakah dari berikut ini yang merupakan tujuan utama dari keamanan informasi? {
+    ~A. Menambah kecepatan jaringan
+    =B. Melindungi kerahasiaan, integritas, dan ketersediaan data (CIA Triad)
+    ~C. Membeli firewall paling mahal
+    ~D. Mengurangi jumlah pengguna sistem
+    #### Feedback: CIA Triad adalah fondasi dasar dari semua strategi perlindungan aset informasi. [C1]
+}
+
+// Soal 2: Bloom - Memahami (C2)
+::Q2:: Apa perbedaan antara identifikasi dan otentikasi? {
+    ~A. Identifikasi menggunakan password, otentikasi menggunakan username
+    =B. Identifikasi menyatakan siapa pengguna, otentikasi membuktikan klaim identitas tersebut
+    ~C. Keduanya adalah proses yang sama
+    ~D. Otentikasi dilakukan sebelum identifikasi
+    #### Feedback: Identifikasi adalah pengakuan identitas (misal: username), sedangkan otentikasi adalah pembuktiannya (misal: password/biometrik). [C2]
+}
+
+// Soal 3: Bloom - Menganalisis (C4)
+::Q3:: Auditor menemukan bahwa "Administrative Privileges" diberikan kepada staf magang untuk mempermudah pekerjaan. Risiko TERBESAR adalah... {
+    ~A. Staf magang akan bekerja lebih cepat
+    =B. Potensi penyalahgunaan akses atau kesalahan konfigurasi yang tidak sengaja namun berdampak luas (Privilege Creep)
+    ~C. Komputer akan menjadi panas
+    ~D. Staf magang akan meminta kenaikan gaji
+    #### Feedback: Hak akses harus diberikan berdasarkan prinsip "Least Privilege" (hak akses minimal yang dibutuhkan). [C4]
+}
+
+// Soal 4: Bloom - Mengingat (C1)
+::Q4:: Manakah yang merupakan contoh otentikasi "Something You Are"? {
+    ~A. Kata sandi (Password)
+    ~B. Kartu pintar (Smart Card)
+    =C. Pemindaian iris mata (Iris Scan)
+    ~D. Kode OTP dari SMS
+    #### Feedback: Biometrik (wajah, sidik jari, iris) termasuk dalam kategori "Something You Are". [C1]
+}
+
+// Soal 5: Bloom - Memahami (C2)
+::Q5:: Apa kegunaan utama dari Single Sign-On (SSO)? {
+    ~A. Membuat satu orang memegang semua akun perusahaan
+    =B. Memungkinkan pengguna mengakses berbagai sistem dengan satu set kredensial otentikasi
+    ~C. Menghilangkan kebutuhan akan password
+    ~D. Mempercepat koneksi internet
+    #### Feedback: SSO meningkatkan kenyamanan pengguna dan efisiensi manajemen akun, namun menjadi titik kegagalan tunggal (SPOF). [C2]
+}
+
+// Soal 6: Bloom - Mengaplikasikan (C3)
+::Q6:: Organisasi ingin menerapkan otentikasi dua faktor (2FA). Manakah kombinasi yang benar? {
+    ~A. Username dan Password
+    ~B. PIN dan Password
+    =C. Smart Card dan Sidik Jari
+    ~D. Pertanyaan keamanan dan Password
+    #### Feedback: 2FA harus menggunakan dua kategori berbeda (Know, Have, Are). PIN & Password sama-sama kategori "Know". [C3]
+}
+
+// Soal 7: Bloom - Mengingat (C1)
+::Q7:: Apa yang dimaksud dengan "Phishing"? {
+    =A. Upaya mendapatkan informasi sensitif dengan menyamar sebagai entitas tepercaya dalam komunikasi elektronik
+    ~B. Mencuri laptop dari kantor
+    ~C. Memutus kabel jaringan
+    ~D. Menjual data di pasar gelap
+    #### Feedback: Phishing adalah serangan social engineering yang menyasar kelalaian manusia. [C1]
+}
+
+// Soal 8: Bloom - Memahami (C2)
+::Q8:: Dalam kontrol akses berbasis peran (RBAC), hak akses diberikan berdasarkan... {
+    ~A. Keinginan pribadi manajer TI
+    =B. Fungsi pekerjaan atau jabatan pengguna dalam organisasi
+    ~C. Siapa yang paling lama bekerja
+    ~D. Alamat IP komputer yang digunakan
+    #### Feedback: RBAC menyederhanakan manajemen akses dengan mengelompokkan izin ke dalam peran pekerjaan tertentu. [C2]
+}
+
+// Soal 9: Bloom - Menganalisis (C4)
+::Q9:: Auditor mengamati bahwa log akses ke database sensitif tidak pernah ditinjau. Risiko utamanya adalah... {
+    ~A. Database akan penuh dengan file log
+    =B. Aktivitas akses tidak sah atau pencurian data tidak akan terdeteksi tepat waktu
+    ~C. Database akan berjalan lebih lambat
+    ~D. Administrator akan lupa cara mengakses log
+    #### Feedback: Log akses adalah kontrol detektif yang hanya efektif jika ditinjau secara berkala. [C4]
+}
+
+// Soal 10: Bloom - Mengingat (C1)
+::Q10:: Manakah yang merupakan protokol enkripsi untuk mengamankan lalu lintas web (HTTPS)? {
+    =A. TLS (Transport Layer Security)
+    ~B. FTP
+    ~C. Telnet
+    ~D. SMTP
+    #### Feedback: TLS (penerus SSL) menyediakan enkripsi dan otentikasi untuk data yang dikirim melalui web. [C1]
+}
+
+// Soal 11: Bloom - Memahami (C2)
+::Q11:: Apa itu "Asymmetric Encryption" (Enkripsi Asimetris)? {
+    ~A. Menggunakan satu kunci yang sama untuk enkripsi dan dekripsi
+    =B. Menggunakan sepasang kunci (Public Key dan Private Key) yang berbeda namun terkait secara matematis
+    ~C. Menggunakan password yang sangat panjang
+    ~D. Mengenkripsi data secara manual dengan kertas
+    #### Feedback: Enkripsi asimetris mendasari teknologi Tanda Tangan Digital dan Infrastruktur Kunci Publik (PKI). [C2]
+}
+
+// Soal 12: Bloom - Mengaplikasikan (C3)
+::Q12:: Auditor menyarankan penggunaan "Salting" pada penyimpanan password di database. Apa fungsinya? {
+    ~A. Membuat database menjadi asin
+    =B. Menambahkan data acak ke password sebelum di-hash untuk mencegah serangan "Rainbow Table"
+    ~C. Mempercepat proses login
+    ~D. Menghapus password lama secara otomatis
+    #### Feedback: Salting memastikan hash password yang sama akan terlihat berbeda, mempersulit peretasan masal. [C3]
+}
+
+// Soal 13: Bloom - Mengingat (C1)
+::Q13:: Apa peran "Certificate Authority" (CA) dalam sistem PKI? {
+    =A. Entitas tepercaya yang menerbitkan dan memverifikasi sertifikat digital
+    ~B. Perusahaan asuransi untuk komputer
+    ~C. Vendor yang menjual server
+    ~D. Tim keamanan yang menangkap hacker
+    #### Feedback: CA bertindak sebagai pihak ketiga tepercaya untuk menjamin keaslian identitas digital. [C1]
+}
+
+// Soal 14: Bloom - Memahami (C2)
+::Q14:: Apa yang dimaksud dengan "Non-repudiation" (Nir-sangkal)? {
+    ~A. Data tidak boleh bocor ke publik
+    =B. Jaminan bahwa seseorang tidak dapat menyangkal telah mengirimkan pesan atau melakukan transaksi
+    ~C. Data tidak boleh terhapus secara sengaja
+    ~D. Sistem harus selalu menyala 24 jam
+    #### Feedback: Nir-sangkal dicapai melalui penggunaan Tanda Tangan Digital. [C2]
+}
+
+// Soal 15: Bloom - Menganalisis (C4)
+::Q15:: Auditor menemukan bahwa enkripsi data hanya dilakukan pada data saat disimpan (at rest), namun tidak saat dikirim (in transit). Risikonya adalah... {
+    ~A. Harddisk akan cepat rusak
+    =B. Data dapat disadap oleh pihak ketiga saat melewati jaringan (eavesdropping)
+    ~C. Ukuran data akan membengkak
+    ~D. Database akan menolak input data
+    #### Feedback: Perlindungan aset harus mencakup seluruh siklus hidup data (at rest, in transit, in use). [C4]
+}
+
+// Soal 16: Bloom - Mengingat (C1)
+::Q16:: Apa tujuan dari "Intrusion Prevention System" (IPS)? {
+    =A. Mendeteksi dan secara otomatis memblokir aktivitas serangan di jaringan
+    ~B. Menghapus virus dari email
+    ~C. Menyembunyikan alamat IP server
+    ~D. Mempercepat koneksi Wi-Fi
+    #### Feedback: Berbeda dengan IDS (deteksi), IPS memiliki kemampuan aktif untuk menghentikan serangan (pencegahan). [C1]
+}
+
+// Soal 17: Bloom - Memahami (C2)
+::Q17:: Apa itu "SQL Injection"? {
+    ~A. Memberikan vaksin ke database
+    =B. Teknik serangan yang memasukkan perintah SQL berbahaya melalui input aplikasi untuk memanipulasi database
+    ~C. Mempercepat proses query database
+    ~D. Menghapus semua tabel secara tidak sengaja
+    #### Feedback: SQL Injection terjadi karena kurangnya validasi input pada aplikasi web. [C2]
+}
+
+// Soal 18: Bloom - Mengaplikasikan (C3)
+::Q18:: Organisasi ingin membagi jaringan internal agar departemen Keuangan tidak bisa diakses oleh departemen Pemasaran. Teknologi mana yang tepat? {
+    ~A. VPN
+    =B. Jaringan Tersegmentasi (Network Segmentation / VLAN)
+    ~C. Kabel LAN yang lebih panjang
+    ~D. Antivirus di setiap PC
+    #### Feedback: Segmentasi jaringan membatasi "lateral movement" penyerang di dalam jaringan internal. [C3]
+}
+
+// Soal 19: Bloom - Mengingat (C1)
+::Q19:: Apa yang dimaksud dengan "Social Engineering"? {
+    =A. Memanipulasi psikologi manusia untuk membocorkan informasi rahasia atau melakukan tindakan tertentu
+    ~B. Memperbaiki hubungan antar karyawan
+    ~C. Mendesain tata ruang kantor yang nyaman
+    ~D. Menjual data melalui media sosial
+    #### Feedback: Manusia seringkali menjadi titik terlemah dalam rantai keamanan informasi. [C1]
+}
+
+// Soal 20: Bloom - Menganalisis (C4)
+::Q20:: Auditor menemukan bahwa firewall perusahaan diatur dengan kebijakan "Permit All" secara default. Dampaknya adalah... {
+    ~A. Jaringan menjadi sangat cepat
+    =B. Keamanan jaringan sangat rendah karena semua lalu lintas diizinkan kecuali yang diblokir secara manual
+    ~C. Firewall akan menghemat penggunaan listrik
+    ~D. Pengguna tidak akan bisa mengakses internet
+    #### Feedback: Praktik terbaik adalah "Deny All" secara default, dan hanya mengizinkan lalu lintas yang diperlukan. [C4]
+}
+
+// Soal 21: Bloom - Mengingat (C1)
+::Q21:: Apa itu "Honey Pot"? {
+    =A. Sistem umpan yang dirancang untuk menarik dan menjebak penyerang agar aktivitas mereka dapat dipelajari
+    ~B. Server penyimpanan cadangan data rahasia
+    ~C. Hadiah untuk karyawan yang jujur
+    ~D. Perangkat pembersih debu di ruang server
+    #### Feedback: Honey pot digunakan untuk mengalihkan penyerang dari aset asli dan memberikan intelijen serangan. [C1]
+}
+
+// Soal 22: Bloom - Memahami (C2)
+::Q22:: Apa perbedaan antara pengujian penetrasi (Penetration Test) dan penilaian kerentanan (Vulnerability Assessment)? {
+    ~A. Pen test hanya mencari celah, VA mencoba mengeksploitasinya
+    =B. VA mengidentifikasi celah keamanan, Pen test mencoba mengeksploitasi celah tersebut untuk membuktikan risiko
+    ~C. VA dilakukan oleh hacker, Pen test oleh staf internal
+    ~D. Tidak ada perbedaan
+    #### Feedback: VA bersifat pemindaian (scanning), sedangkan Pen Test bersifat serangan simulasi (active exploitation). [C2]
+}
+
+// Soal 23: Bloom - Mengaplikasikan (C3)
+::Q23:: Auditor ingin meminimalkan risiko pencurian data melalui USB flashdisk. Kontrol apa yang paling tepat? {
+    ~A. Mewarnai semua USB dengan warna merah
+    =B. Implementasi kebijakan Data Loss Prevention (DLP) untuk memblokir port USB atau mengenkripsi data yang keluar
+    ~C. Memasang kamera CCTV di depan setiap komputer
+    ~D. Meminta karyawan berjanji tidak menggunakan USB
+    #### Feedback: DLP secara teknis memantau dan memblokir perpindahan data sensitif ke media eksternal. [C3]
+}
+
+// Soal 24: Bloom - Mengingat (C1)
+::Q24:: Apa itu "Ransomware"? {
+    =A. Malware yang mengenkripsi data korban dan meminta bayaran untuk kunci dekripsinya
+    ~B. Iklan yang muncul terus-menerus di layar
+    ~C. Software gratis untuk mempercepat PC
+    ~D. Virus yang menghapus seluruh harddisk secara instan
+    #### Feedback: Ransomware menyerang aspek ketersediaan (Availability) data. [C1]
+}
+
+// Soal 25: Bloom - Menganalisis (C4)
+::Q25:: Saat meninjau pusat data, auditor melihat kabel listrik dan kabel data diletakkan di jalur yang sama tanpa pelindung. Risikonya adalah... {
+    ~A. Kabel listrik akan mencuri data
+    =B. Interferensi elektromagnetik (EMI) yang dapat merusak integritas data yang lewat di kabel data
+    ~C. Kabel akan terlihat tidak rapi
+    ~D. Tidak ada risiko teknis
+    #### Feedback: Kabel data harus memiliki pelindung atau jarak dari kabel daya untuk mencegah korupsi data. [C4]
+}
+
+// Soal 26: Bloom - Mengingat (C1)
+::Q26:: Apa fungsi dari protokol "SSH" (Secure Shell)? {
+    =A. Memberikan akses jarak jauh yang terenkripsi ke server
+    ~B. Mengirim email secara massal
+    ~C. Menghapus file sementara di Windows
+    ~D. Mempercepat loading website
+    #### Feedback: SSH menggantikan Telnet yang tidak aman karena Telnet mengirimkan password dalam teks biasa. [C1]
+}
+
+// Soal 27: Bloom - Memahami (C2)
+::Q27:: Apa yang dimaksud dengan "Zero-day Vulnerability"? {
+    ~A. Celah keamanan yang sudah diperbaiki sejak lama
+    =B. Kerentanan yang baru ditemukan dan belum tersedia patch (perbaikan) dari vendornya
+    ~C. Celah keamanan yang hanya muncul di tanggal 0
+    ~D. Kerentanan yang tidak berbahaya
+    #### Feedback: Serangan Zero-day sangat berbahaya karena belum ada pertahanan teknis yang siap (patch). [C2]
+}
+
+// Soal 28: Bloom - Mengaplikasikan (C3)
+::Q28:: Organisasi ingin mencegah akses fisik ke ruang server oleh orang yang tidak berkepentingan. Kontrol mana yang paling efektif? {
+    ~A. Memasang tanda "Dilarang Masuk"
+    =B. Menggunakan kontrol akses biometrik dan sistem pemantauan alarm
+    ~C. Menyimpan kunci di bawah keset
+    ~D. Mempekerjakan staf kebersihan untuk menjaga pintu
+    #### Feedback: Kontrol fisik berlapis (biometrik, CCTV, alarm) adalah standar perlindungan ruang server. [C3]
+}
+
+// Soal 29: Bloom - Mengingat (C1)
+::Q29:: Apa fungsi utama dari "Digital Watermarking"? {
+    ~A. Menghapus noda dari foto digital
+    =B. Menanamkan informasi identitas ke dalam media digital untuk melindungi hak cipta dan melacak distribusi ilegal
+    ~C. Memberikan efek air pada video
+    ~D. Memperkecil ukuran file gambar
+    #### Feedback: Watermarking membantu identifikasi kepemilikan aset informasi. [C1]
+}
+
+// Soal 30: Bloom - Menganalisis (C4)
+::Q30:: Auditor menemukan bahwa backup data rahasia disimpan di lokasi yang sama dengan pusat data utama. Masalahnya adalah... {
+    ~A. Backup akan menjadi cepat panas
+    =B. Jika terjadi bencana fisik di pusat data (kebakaran/banjir), backup juga akan ikut hancur (SPOF)
+    ~C. Biaya listrik akan lebih boros
+    ~D. Backup tidak akan bisa diakses oleh admin
+    #### Feedback: Prinsip off-site storage mengharuskan backup disimpan di jarak geografis yang aman. [C4]
+}
+
+// Soal 31: Bloom - Mengingat (C1)
+::Q31:: Manakah dari berikut ini yang merupakan jenis serangan "Man-in-the-Middle"? {
+    =A. Penyerang menyadap dan mungkin mengubah komunikasi antara dua pihak tanpa mereka ketahui
+    ~B. Penyerang mencuri PC saat karyawan sedang makan siang
+    ~C. Penyerang berteriak di tengah kantor
+    ~D. Penyerang memberikan hadiah kepada administrator
+    #### Feedback: MITM menargetkan kerahasiaan dan integritas data saat transit. [C1]
+}
+
+// Soal 32: Bloom - Memahami (C2)
+::Q32:: Apa tujuan dari "Data Classification" (Klasifikasi Data)? {
+    ~A. Menentukan siapa karyawan yang paling rajin
+    =B. Menetapkan tingkat perlindungan yang sesuai berdasarkan nilai dan sensitivitas data bagi organisasi
+    ~C. Memisahkan data berdasarkan abjad saja
+    ~D. Menghapus data yang sudah tidak digunakan
+    #### Feedback: Klasifikasi (Public, Internal, Confidential) membantu alokasi sumber daya keamanan secara efisien. [C2]
+}
+
+// Soal 33: Bloom - Mengaplikasikan (C3)
+::Q33:: Sebuah perusahaan ingin mengizinkan karyawan bekerja dari rumah dengan akses ke jaringan internal kantor. Teknologi mana yang paling aman? {
+    ~A. Menggunakan Telnet melalui internet publik
+    =B. Virtual Private Network (VPN) dengan otentikasi multi-faktor (MFA)
+    ~C. Membuka semua port firewall
+    ~D. Mengirimkan database melalui email pribadi
+    #### Feedback: VPN menyediakan terowongan aman (encrypted tunnel) di atas internet publik. [C3]
+}
+
+// Soal 34: Bloom - Mengingat (C1)
+::Q34:: Apa fungsi dari "Fire Suppression System" (Gas FM-200) di ruang server? {
+    =A. Memadamkan api tanpa meninggalkan residu cair yang merusak peralatan elektronik
+    ~B. Mendinginkan suhu ruangan saat AC mati
+    ~C. Memberikan aroma wangi di ruang server
+    ~D. Mengusir nyamuk dan serangga
+    #### Feedback: Penggunaan air (sprinkler) di ruang server sangat dihindari karena merusak sirkuit listrik. [C1]
+}
+
+// Soal 35: Bloom - Menganalisis (C4)
+::Q35:: Auditor mengamati bahwa staf TI sering berbagi akun "admin" yang sama. Dampak tata kelolanya adalah... {
+    ~A. Penghematan biaya lisensi
+    =B. Hilangnya akuntabilitas individu (tidak bisa melacak siapa yang melakukan perubahan tertentu)
+    ~C. Kerja sama tim menjadi lebih baik
+    ~D. Server akan berjalan lebih stabil
+    #### Feedback: Setiap tindakan sensitif harus dapat diatribusikan ke identitas pengguna yang unik. [C4]
+}
+
+// Soal 36: Bloom - Mengingat (C1)
+::Q36:: Apa yang dimaksud dengan "Cold Site"? {
+    =A. Lokasi pemulihan bencana yang hanya menyediakan ruang fisik tanpa peralatan TI
+    ~B. Ruang server yang suhunya sangat rendah
+    ~C. Lokasi backup yang berada di kutub utara
+    ~D. Harddisk yang tidak pernah digunakan
+    #### Feedback: Cold site adalah opsi termurah namun memiliki waktu pemulihan (RTO) paling lama. [C1]
+}
+
+// Soal 37: Bloom - Memahami (C2)
+::Q37:: Apa fungsi dari sistem "Patch Management"? {
+    ~A. Mengganti hardware yang rusak
+    =B. Mengelola pembaruan perangkat lunak untuk memperbaiki bug dan kerentanan keamanan
+    ~C. Menambah fitur baru pada aplikasi setiap hari
+    ~D. Mempercepat koneksi internet
+    #### Feedback: Patching tepat waktu mencegah eksploitasi celah keamanan yang sudah diketahui publik. [C2]
+}
+
+// Soal 38: Bloom - Mengaplikasikan (C3)
+::Q38:: Auditor ingin memverifikasi pemisahan tugas (SoD) di lingkungan TI. Manakah yang harus dipisahkan? {
+    ~A. Staf HRD dan Staf IT
+    =B. Programmer aplikasi dan Administrator sistem produksi
+    ~C. Staf Kebersihan dan Staf Keamanan
+    ~D. Direktur Keuangan dan Sekretaris
+    #### Feedback: Pengembang (Programmer) tidak boleh memiliki akses ke lingkungan produksi untuk mencegah sabotase atau perubahan tidak sah. [C3]
+}
+
+// Soal 39: Bloom - Mengingat (C1)
+::Q39:: Apa yang dimaksud dengan "Denial of Service" (DoS)? {
+    =A. Serangan yang bertujuan membuat layanan sistem atau jaringan menjadi tidak tersedia bagi pengguna sah
+    ~B. Penolakan admin untuk memperbaiki komputer
+    ~C. Pencurian password melalui email
+    ~D. Penghapusan data secara permanen
+    #### Feedback: DoS (dan DDoS) menyerang aspek ketersediaan (Availability). [C1]
+}
+
+// Soal 40: Bloom - Menganalisis (C4)
+::Q40:: Auditor menemukan bahwa data pribadi pelanggan disimpan tanpa enkripsi di database. Risiko hukum utamanya adalah... {
+    ~A. Pelanggan akan meminta diskon
+    =B. Pelanggaran regulasi perlindungan data (seperti UU PDP atau GDPR) yang berujung denda besar
+    ~C. Database akan menjadi sangat besar
+    ~D. Kompetitor akan meniru produk perusahaan
+    #### Feedback: Perlindungan data pribadi (PII) adalah kewajiban hukum yang sangat ketat di era digital. [C4]
+}
+
+// Soal 41: Bloom - Mengingat (C1)
+::Q41:: Apa itu "Keylogger"? {
+    =A. Malware atau perangkat keras yang merekam setiap ketukan keyboard pengguna untuk mencuri kredensial
+    ~B. Alat untuk memperbaiki kunci pintu yang rusak
+    ~C. Software untuk menghitung kecepatan mengetik
+    ~D. Database pusat untuk menyimpan semua kunci enkripsi
+    #### Feedback: Keylogger adalah ancaman serius bagi kerahasiaan password dan data rahasia. [C1]
+}
+
+// Soal 42: Bloom - Memahami (C2)
+::Q42:: Manakah yang merupakan keuntungan utama dari biometrik dibandingkan password? {
+    ~A. Biometrik lebih mudah diganti jika dicuri
+    =B. Biometrik tidak bisa dipinjamkan, dilupakan, atau hilang seperti password fisik
+    ~C. Biometrik selalu 100% akurat tanpa kesalahan
+    ~D. Biometrik lebih murah diimplementasikan
+    #### Feedback: Biometrik mengikat identitas ke karakteristik fisik unik individu. [C2]
+}
+
+// Soal 43: Bloom - Mengaplikasikan (C3)
+::Q43:: Sebuah organisasi ingin mendeteksi jika ada orang yang masuk ke ruang server di luar jam kerja. Kontrol mana yang paling tepat? {
+    ~A. Mengunci pintu dengan gembok biasa
+    =B. Memasang log akses pintu elektronik dan sensor gerak yang terhubung ke alarm
+    ~C. Meminta satpam berpatroli setiap 5 jam
+    ~D. Memasang poster larangan masuk
+    #### Feedback: Deteksi real-time dan log audit elektronik memberikan bukti forensik yang kuat. [C3]
+}
+
+// Soal 44: Bloom - Mengingat (C1)
+::Q44:: Apa tujuan dari "Hashing" dalam keamanan informasi? {
+    =A. Menjamin integritas data dengan menghasilkan nilai unik (fingerprint) untuk sebuah file
+    ~B. Mengenkripsi data agar tidak bisa dibaca orang lain
+    ~C. Memperkecil ukuran file video
+    ~D. Mempercepat pengiriman email
+    #### Feedback: Jika satu bit saja pada file berubah, nilai hash-nya akan berubah total. [C1]
+}
+
+// Soal 45: Bloom - Menganalisis (C4)
+::Q45:: Auditor mengamati bahwa server web publik berada di segmen jaringan yang sama dengan database internal. Risiko utamanya adalah... {
+    ~A. Website akan menjadi lambat saat database sibuk
+    =B. Jika server web diretas, penyerang dapat dengan mudah mengakses database internal secara langsung
+    ~C. Biaya kabel jaringan akan lebih murah
+    ~D. Tidak ada risiko selama firewall-nya bermerek terkenal
+    #### Feedback: Server publik harus diletakkan di zona terpisah yang disebut DMZ (Demilitarized Zone). [C4]
+}
+
+// Soal 46: Bloom - Mengingat (C1)
+::Q46:: Apa fungsi dari "UPS" (Uninterruptible Power Supply)? {
+    =A. Menyediakan daya cadangan sementara saat listrik utama padam agar sistem dapat dimatikan secara aman
+    ~B. Mendinginkan ruangan server
+    ~C. Mempercepat koneksi internet
+    ~D. Mengenkripsi transmisi data
+    #### Feedback: UPS melindungi ketersediaan sistem dan mencegah kerusakan hardware akibat mati listrik mendadak. [C1]
+}
+
+// Soal 47: Bloom - Memahami (C2)
+::Q47:: Apa yang dimaksud dengan "Air Gap" dalam keamanan jaringan? {
+    ~A. Menggunakan kipas angin di ruang server
+    =B. Memisahkan komputer atau jaringan secara fisik dari jaringan lain (termasuk Internet) untuk keamanan ekstrim
+    ~C. Menggunakan koneksi nirkabel (Wi-Fi)
+    ~D. Memberikan ventilasi udara pada kabel
+    #### Feedback: Air gap biasanya digunakan untuk sistem sangat rahasia atau sistem kendali industri (ICS/SCADA). [C2]
+}
+
+// Soal 48: Bloom - Mengaplikasikan (C3)
+::Q48:: Auditor ingin meminimalkan risiko "Tailgating" (orang asing mengikuti karyawan masuk pintu). Kontrol fisik mana yang paling efektif? {
+    ~A. Pintu kaca transparan
+    =B. Man-trap (pintu ganda dengan ruang antara) atau turnstile (pintu putar)
+    ~C. Memasang kamera CCTV di plafon
+    ~D. Menaruh pot bunga di depan pintu
+    #### Feedback: Man-trap memastikan hanya satu orang yang bisa masuk melalui otentikasi pada satu waktu. [C3]
+}
+
+// Soal 49: Bloom - Mengingat (C1)
+::Q49:: Apa itu "Trojan Horse"? {
+    =A. Malware yang menyamar sebagai perangkat lunak berguna untuk menipu pengguna agar menginstalnya
+    ~B. Patung kuda kayu di depan kantor TI
+    ~C. Software untuk mengedit foto kuda
+    ~D. Virus yang hanya menyerang sistem operasi Linux
+    #### Feedback: Trojan tidak dapat mereplikasi diri sendiri (berbeda dengan Worm), tetapi sangat berbahaya karena memberikan akses pintu belakang (backdoor). [C1]
+}
+
+// Soal 50: Bloom - Menganalisis (C4)
+::Q50:: Auditor menemukan bahwa kebijakan password perusahaan tidak mengharuskan karakter spesial atau angka. Akibatnya... {
+    ~A. Karyawan akan senang karena password mudah diingat
+    =B. Password menjadi sangat rentan terhadap serangan "Brute Force" atau "Dictionary Attack"
+    ~C. Keyboard akan lebih awet
+    ~D. Server akan memproses login lebih cepat
+    #### Feedback: Kompleksitas password adalah kontrol dasar untuk mempersulit upaya peretasan akun. [C4]
+}
+
+// Soal 51: Bloom - Mengingat (C1)
+::Q51:: Manakah dari berikut ini yang merupakan fungsi utama dari "Digital Signature"? {
+    ~A. Membuat tanda tangan di atas kertas secara otomatis
+    =B. Memberikan jaminan integritas pesan dan keaslian pengirim (non-repudiation)
+    ~C. Mengubah warna tulisan di dokumen digital
+    ~D. Menghapus virus di lampiran email
+    #### Feedback: Tanda tangan digital menggunakan enkripsi asimetris untuk memverifikasi bahwa pesan belum diubah. [C1]
+}
+
+// Soal 52: Bloom - Memahami (C2)
+::Q52:: Apa risiko utama dari penggunaan sistem biometrik terkait "False Acceptance Rate" (FAR)? {
+    ~A. Orang yang sah ditolak aksesnya
+    =B. Orang yang tidak sah diberikan akses ke sistem (celah keamanan)
+    ~C. Sistem menjadi sangat lambat saat memindai
+    ~D. Biaya pemeliharaan biometrik menjadi mahal
+    #### Feedback: FAR tinggi berarti sistem terlalu permisif, yang merupakan risiko keamanan serius. [C2]
+}
+
+// Soal 53: Bloom - Menganalisis (C4)
+::Q53:: Auditor menemukan bahwa organisasi tidak memiliki prosedur formal untuk mencabut akses karyawan yang berhenti. Risiko TERBESAR adalah... {
+    ~A. Karyawan baru tidak bisa mendapatkan akun
+    =B. Mantan karyawan dapat mengakses sistem secara ilegal untuk sabotase atau pencurian data
+    ~C. Biaya lisensi software akan membengkak
+    ~D. Ruang penyimpanan email akan penuh
+    #### Feedback: "Orphaned accounts" (akun yatim) adalah celah keamanan yang sering dimanfaatkan untuk insider threat. [C4]
+}
+
+// Soal 54: Bloom - Mengingat (C1)
+::Q54:: Manakah yang merupakan jenis firewall yang bekerja pada Layer 7 (Application) model OSI? {
+    =A. Proxy Firewall / Application Level Gateway
+    ~B. Packet Filtering Firewall
+    ~C. Circuit Level Gateway
+    ~D. Hub
+    #### Feedback: Application firewall dapat memeriksa isi paket data (seperti perintah HTTP) untuk keamanan yang lebih dalam. [C1]
+}
+
+// Soal 55: Bloom - Memahami (C2)
+::Q55:: Apa tujuan utama dari penggunaan "VLAN" (Virtual Local Area Network)? {
+    ~A. Mempercepat koneksi internet ke luar negeri
+    =B. Melakukan segmentasi jaringan secara logis untuk meningkatkan keamanan dan manajemen trafik
+    ~C. Menghubungkan printer ke seluruh komputer di dunia
+    ~D. Mengganti semua kabel fisik dengan Wi-Fi
+    #### Feedback: VLAN membatasi domain broadcast dan meningkatkan keamanan dengan memisahkan trafik antar departemen. [C2]
+}
+
+// Soal 56: Bloom - Mengaplikasikan (C3)
+::Q56:: Organisasi ingin memastikan bahwa data di laptop karyawan tetap aman jika laptop tersebut dicuri. Kontrol apa yang paling efektif? {
+    ~A. Memasang stiker nama perusahaan
+    =B. Enkripsi seluruh cakram keras (Full Disk Encryption)
+    ~C. Menggunakan password login Windows biasa
+    ~D. Mengunci laptop dengan kabel fisik ke meja
+    #### Feedback: Tanpa enkripsi disk, pencuri bisa membaca data dengan melepas harddisk dan memasangnya ke komputer lain. [C3]
+}
+
+// Soal 57: Bloom - Mengingat (C1)
+::Q57:: Apa yang dimaksud dengan "War Driving"? {
+    =A. Mencari jaringan Wi-Fi yang tidak aman dengan berkendara menggunakan komputer atau perangkat mobile
+    ~B. Mengendarai mobil tank di medan perang
+    ~C. Melakukan balapan komputer di kantor
+    ~D. Menyerang server militer secara langsung
+    #### Feedback: War driving adalah teknik pengumpulan informasi awal untuk menyerang jaringan nirkabel yang lemah. [C1]
+}
+
+// Soal 58: Bloom - Memahami (C2)
+::Q58:: Dalam Cloud Computing, apa yang dimaksud dengan "Shared Responsibility Model"? {
+    ~A. Pelanggan dan vendor cloud berbagi satu komputer yang sama
+    =B. Pembagian tanggung jawab keamanan antara penyedia cloud (provider) dan pelanggan (customer)
+    ~C. Seluruh keamanan adalah tanggung jawab provider cloud saja
+    ~D. Pelanggan harus membayar lebih untuk keamanan
+    #### Feedback: Tergantung modelnya (IaaS, PaaS, SaaS), tanggung jawab pelanggan terhadap data dan aplikasi bervariasi. [C2]
+}
+
+// Soal 59: Bloom - Menganalisis (C4)
+::Q59:: Auditor menemukan banyak staf menggunakan password yang sama untuk akun pribadi dan akun kantor. Risiko utamanya adalah... {
+    ~A. Karyawan akan lebih mudah mengingat password
+    =B. Jika salah satu layanan luar (seperti media sosial) bocor, akun kantor karyawan tersebut ikut terancam (Credential Stuffing)
+    ~C. Database kantor akan menjadi sinkron dengan media sosial
+    ~D. Tidak ada risiko selama password-nya rumit
+    #### Feedback: Kebijakan keamanan harus melarang penggunaan ulang password (password reuse) antar platform. [C4]
+}
+
+// Soal 60: Bloom - Mengingat (C1)
+::Q60:: Apa fungsi dari "Intrusion Detection System" (IDS)? {
+    =A. Memantau lalu lintas jaringan dan memberikan peringatan (alert) jika ditemukan tanda-tanda serangan
+    ~B. Memperbaiki file yang rusak secara otomatis
+    ~C. Menghapus virus dari flashdisk
+    ~D. Memblokir akses internet secara permanen
+    #### Feedback: IDS bersifat pasif (hanya mendeteksi dan memberi alarm), berbeda dengan IPS yang aktif memblokir. [C1]
+}
+
+// Soal 61: Bloom - Memahami (C2)
+::Q61:: Apa itu "Pharming"? {
+    ~A. Berkebun di dalam ruang server
+    =B. Teknik mengalihkan lalu lintas situs web yang sah ke situs web palsu dengan memanipulasi file host atau DNS
+    ~C. Mencuri data dari server farm
+    ~D. Menjual hasil audit kepada kompetitor
+    #### Feedback: Pharming lebih berbahaya dari phishing karena pengguna mengetik alamat yang benar namun tetap diarahkan ke situs palsu. [C2]
+}
+
+// Soal 62: Bloom - Mengaplikasikan (C3)
+::Q62:: Auditor ingin meminimalkan risiko "Dumpster Diving" (orang mencari data di tempat sampah). Kontrol apa yang paling tepat? {
+    ~A. Menjual sampah kertas kepada pengepul
+    =B. Penggunaan penghancur kertas (paper shredder) untuk semua dokumen sensitif sebelum dibuang
+    ~C. Memasang kamera CCTV di dekat bak sampah
+    ~D. Melarang karyawan membuang sampah di kantor
+    #### Feedback: Penghancuran fisik dokumen (cross-cut shredding) memastikan data tidak dapat direkonstruksi kembali. [C3]
+}
+
+// Soal 63: Bloom - Mengingat (C1)
+::Q63:: Apa tujuan dari "Security Awareness Training"? {
+    ~A. Mengajari staf cara melakukan hacking
+    =B. Mengedukasi staf tentang ancaman keamanan dan tanggung jawab mereka dalam melindungi aset informasi
+    ~C. Memberikan sertifikat formal untuk kenaikan gaji
+    ~D. Menghukum staf yang tidak tahu aturan IT
+    #### Feedback: Pelatihan kesadaran keamanan adalah kontrol administratif yang bertujuan mengurangi risiko human error. [C1]
+}
+
+// Soal 64: Bloom - Menganalisis (C4)
+::Q64:: Auditor menemukan bahwa sertifikat SSL/TLS pada website perusahaan sudah kadaluwarsa (expired). Dampak utamanya adalah... {
+    ~A. Website akan otomatis terhapus
+    =B. Pengguna akan menerima peringatan keamanan di browser dan tingkat kepercayaan pelanggan akan menurun drastis
+    ~C. Kecepatan loading website akan meningkat
+    ~D. Tidak ada dampak selama enkripsi masih jalan
+    #### Feedback: Sertifikat yang kadaluwarsa dapat menyebabkan kegagalan transaksi aman dan merusak reputasi perusahaan. [C4]
+}
+
+// Soal 65: Bloom - Mengingat (C1)
+::Q65:: Apa yang dimaksud dengan "Bring Your Own Device" (BYOD)? {
+    =A. Kebijakan yang mengizinkan karyawan menggunakan perangkat pribadi untuk bekerja dan mengakses data perusahaan
+    ~B. Membawa laptop kantor pulang ke rumah
+    ~C. Membeli laptop baru setiap bulan
+    ~D. Memberikan laptop gratis kepada semua tetangga karyawan
+    #### Feedback: BYOD meningkatkan produktivitas namun membawa tantangan besar dalam kontrol keamanan data. [C1]
+}
+
+// Soal 66: Bloom - Memahami (C2)
+::Q66:: Apa fungsi utama dari "Mobile Device Management" (MDM)? {
+    ~A. Mempercepat koneksi 4G/5G pada smartphone
+    =B. Mengelola, memantau, dan mengamankan perangkat mobile yang digunakan karyawan (seperti fitur remote wipe)
+    ~C. Menghitung jumlah pulsa karyawan
+    ~D. Mengganti casing HP karyawan secara otomatis
+    #### Feedback: MDM memungkinkan admin TI menghapus data perusahaan dari jarak jauh jika HP karyawan hilang atau dicuri. [C2]
+}
+
+// Soal 67: Bloom - Mengaplikasikan (C3)
+::Q67:: Saat melakukan audit Wi-Fi, ditemukan penggunaan protokol enkripsi WEP. Rekomendasi utama adalah... {
+    ~A. Menambah jumlah antena Wi-Fi
+    =B. Mengupgrade ke WPA2 atau WPA3 yang memiliki enkripsi jauh lebih kuat
+    ~C. Mematikan Wi-Fi di jam makan siang
+    ~D. Menggunakan password Wi-Fi yang sangat panjang (64 karakter)
+    #### Feedback: WEP sudah usang dan dapat dibobol dalam hitungan menit oleh penyerang. [C3]
+}
+
+// Soal 68: Bloom - Mengingat (C1)
+::Q68:: Apa peran "Privileged User" dalam sebuah sistem? {
+    =A. Pengguna dengan hak akses tinggi (seperti Admin) yang dapat mengubah konfigurasi sistem
+    ~B. Pengguna yang memiliki jabatan Direktur saja
+    ~C. Pengguna yang membayar biaya langganan tambahan
+    ~D. Tamu yang berkunjung ke kantor TI
+    #### Feedback: Akun privileged memiliki risiko tertinggi sehingga harus dipantau secara ekstra ketat. [C1]
+}
+
+// Soal 69: Bloom - Menganalisis (C4)
+::Q69:: Auditor mengamati bahwa firewall dipasang di antara internet dan jaringan internal, tetapi tidak ada firewall internal antar departemen. Risikonya adalah... {
+    ~A. Internet akan lambat
+    =B. Jika penyerang berhasil menembus pertahanan luar, mereka dapat bergerak bebas ke seluruh jaringan internal (flat network risk)
+    ~C. Penggunaan listrik akan lebih hemat
+    ~D. Tidak ada risiko selama firewall luarnya canggih
+    #### Feedback: Konsep "Defense in Depth" mengharuskan adanya lapisan keamanan di setiap tingkatan jaringan. [C4]
+}
+
+// Soal 70: Bloom - Mengingat (C1)
+::Q70:: Apa itu "Business Impact Analysis" (BIA)? {
+    =A. Proses mengidentifikasi proses bisnis kritikal dan dampak jika terjadi gangguan pada proses tersebut
+    ~B. Menghitung jumlah keuntungan perusahaan setiap hari
+    ~C. Menganalisis alasan mengapa pelanggan berhenti membeli
+    ~D. Menentukan harga jual produk TI
+    #### Feedback: BIA adalah dasar untuk menentukan prioritas dalam rencana pemulihan bencana (DRP). [C1]
+}
+
+// Soal 71: Bloom - Memahami (C2)
+::Q71:: Apa fungsi dari "Security Operations Center" (SOC)? {
+    ~A. Tempat penyimpanan server cadangan
+    =B. Unit terpusat yang menangani masalah keamanan secara organisasional dan teknis (monitoring, deteksi, respon)
+    ~C. Kantin khusus untuk staf keamanan
+    ~D. Ruang rapat untuk dewan direksi
+    #### Feedback: SOC berfungsi sebagai pusat komando keamanan yang memantau ancaman secara 24/7. [C2]
+}
+
+// Soal 72: Bloom - Mengaplikasikan (C3)
+::Q72:: Organisasi ingin mencegah serangan "Brute Force" pada halaman login. Kontrol mana yang paling efektif? {
+    ~A. Menggunakan warna latar belakang yang mencolok
+    =B. Account Lockout (Penguncian akun otomatis setelah beberapa kali gagal login)
+    ~C. Menghapus akun yang jarang digunakan
+    ~D. Memberikan instruksi password di layar login
+    #### Feedback: Account lockout menghentikan upaya penyerang yang mencoba ribuan kombinasi password secara otomatis. [C3]
+}
+
+// Soal 73: Bloom - Mengingat (C1)
+::Q73:: Apa itu "Botnet"? {
+    =A. Jaringan komputer yang terinfeksi dan dikendalikan secara jarak jauh oleh penyerang untuk melakukan serangan (seperti DDoS)
+    ~B. Sekumpulan robot di pabrik otomotif
+    ~C. Software untuk membantu chatting otomatis
+    ~D. Sistem internet yang sangat cepat
+    #### Feedback: Botnet sering digunakan untuk meluncurkan serangan skala besar yang terdistribusi. [C1]
+}
+
+// Soal 74: Bloom - Menganalisis (C4)
+::Q74:: Auditor menemukan bahwa database perusahaan dapat diakses langsung dari internet tanpa melalui VPN atau Firewall. Dampak utamanya adalah... {
+    ~A. Database akan mudah diupdate oleh staf dari rumah
+    =B. Risiko sangat tinggi terhadap pencurian data, manipulasi, atau penghapusan oleh siapa pun di dunia
+    ~C. Koneksi database akan menjadi sangat stabil
+    ~D. Perusahaan akan menghemat biaya server VPN
+    #### Feedback: Membuka port database langsung ke internet publik adalah pelanggaran keamanan yang sangat fatal. [C4]
+}
+
+// Soal 75: Bloom - Mengingat (C1)
+::Q75:: Apa yang dimaksud dengan "Hardening" pada sistem operasi? {
+    =A. Proses mengamankan sistem dengan mengurangi permukaan serangan (seperti mematikan layanan yang tidak perlu)
+    ~B. Membuat casing server dari baja yang kuat
+    ~C. Meningkatkan kecepatan prosesor secara paksa
+    ~D. Menghapus semua file user dari harddisk
+    #### Feedback: Hardening memastikan sistem memiliki konfigurasi keamanan yang paling ketat (secure baseline). [C1]
+}
+
+// Soal 76: Bloom - Memahami (C2)
+::Q76:: Apa itu "Privacy Impact Assessment" (PIA)? {
+    ~A. Menghitung biaya asuransi kesehatan karyawan
+    =B. Proses untuk mengevaluasi bagaimana pengumpulan data pribadi berdampak pada privasi individu dan kepatuhan hukum
+    ~C. Menghitung jumlah follower di media sosial
+    ~D. Menentukan siapa yang boleh melihat foto pribadi karyawan
+    #### Feedback: PIA penting untuk memastikan organisasi mematuhi prinsip perlindungan data pribadi. [C2]
+}
+
+// Soal 77: Bloom - Mengaplikasikan (C3)
+::Q77:: Auditor ingin memastikan bahwa data rahasia tidak bisa difoto dengan ponsel di ruang kerja sensitif. Kontrol mana yang paling tepat? {
+    ~A. Menutup mata karyawan saat bekerja
+    =B. Kebijakan larangan membawa ponsel (no smartphone policy) dan pemeriksaan fisik di pintu masuk
+    ~C. Menurunkan resolusi monitor agar tidak bisa difoto
+    ~D. Mematikan semua lampu di ruangan
+    #### Feedback: Kontrol fisik dan administratif diperlukan untuk mencegah kebocoran data melalui media visual. [C3]
+}
+
+// Soal 78: Bloom - Mengingat (C1)
+::Q78:: Apa peran "Chief Information Security Officer" (CISO)? {
+    =A. Eksekutif yang bertanggung jawab atas strategi dan pelaksanaan keamanan informasi di seluruh organisasi
+    ~B. Staf yang bertugas mengunci pintu kantor setiap malam
+    ~C. Penjual software antivirus kepada manajemen
+    ~D. Teknisi yang memperbaiki kabel jaringan yang putus
+    #### Feedback: CISO menjembatani aspek teknis keamanan dengan tujuan strategis bisnis. [C1]
+}
+
+// Soal 79: Bloom - Menganalisis (C4)
+::Q79:: Auditor menemukan banyak "Access Point" Wi-Fi di kantor tidak memiliki password. Risiko utamanya adalah... {
+    ~A. Sinyal Wi-Fi akan menjadi lebih kuat bagi semua orang
+    =B. Siapa pun di sekitar kantor dapat masuk ke jaringan internal dan mencuri data atau melakukan serangan
+    ~C. Router akan menghemat daya baterai
+    ~D. Tidak ada risiko selama jaringannya terpisah dari server
+    #### Feedback: Wi-Fi tanpa enkripsi/password adalah undangan terbuka bagi penyerang untuk menyusup ke jaringan. [C4]
+}
+
+// Soal 80: Bloom - Mengingat (C1)
+::Q80:: Apa yang dimaksud dengan "Data At Rest"? {
+    =A. Data yang disimpan secara permanen di media penyimpanan (seperti harddisk atau database)
+    ~B. Data yang sedang dikirim melalui email
+    ~C. Data yang sudah dihapus selamanya
+    ~D. Data yang hanya bisa dibuka saat hari libur
+    #### Feedback: Data at rest harus dilindungi dengan enkripsi disk atau enkripsi database. [C1]
+}
+
+// Soal 81: Bloom - Memahami (C2)
+::Q81:: Apa risiko utama dari "Shadow IT"? {
+    ~A. Biaya lisensi software menjadi lebih murah
+    =B. Penggunaan aplikasi atau layanan TI tanpa persetujuan resmi yang dapat membahayakan keamanan data karena tidak terkontrol
+    ~C. Karyawan menjadi terlalu pintar menggunakan komputer
+    ~D. Server pusat akan memiliki beban kerja yang ringan
+    #### Feedback: Shadow IT (misal: menggunakan Dropbox pribadi untuk data kantor) seringkali melanggar kebijakan keamanan dan kepatuhan. [C2]
+}
+
+// Soal 82: Bloom - Mengaplikasikan (C3)
+::Q82:: Organisasi ingin mendeteksi jika ada anomali penggunaan akun pengguna secara otomatis. Teknologi mana yang tepat? {
+    ~A. Antivirus biasa
+    =B. User and Entity Behavior Analytics (UEBA)
+    ~C. Menggunakan password yang berubah setiap jam
+    ~D. Memasang kamera di depan monitor
+    #### Feedback: UEBA menggunakan machine learning untuk mendeteksi perilaku yang tidak biasa (misal: login di jam 3 pagi dari lokasi asing). [C3]
+}
+
+// Soal 83: Bloom - Mengingat (C1)
+::Q83:: Apa yang dimaksud dengan "Multi-Factor Authentication" (MFA)? {
+    =A. Penggunaan dua atau lebih metode otentikasi dari kategori berbeda (Know, Have, Are)
+    ~B. Menggunakan dua password yang berbeda untuk satu akun
+    ~C. Meminta dua orang berbeda untuk melakukan login bersamaan
+    ~D. Menggunakan sidik jari jari telunjuk dan jari tengah secara bergantian
+    #### Feedback: MFA secara signifikan meningkatkan keamanan akun daripada hanya menggunakan password. [C1]
+}
+
+// Soal 84: Bloom - Menganalisis (C4)
+::Q84:: Auditor menemukan bahwa perusahaan tidak memiliki "Incident Response Plan". Dampaknya adalah... {
+    ~A. Insiden keamanan tidak akan pernah terjadi
+    =B. Ketidakpastian dan kekacauan saat terjadi serangan siber yang mengakibatkan kerusakan lebih parah dan waktu pemulihan lama
+    ~C. Perusahaan akan menghemat biaya operasional
+    ~D. Staf IT akan bekerja lebih santai saat terjadi krisis
+    #### Feedback: Respon yang tidak terencana seringkali menyebabkan kesalahan fatal dalam penanganan ancaman. [C4]
+}
+
+// Soal 85: Bloom - Mengingat (C1)
+::Q85:: Apa fungsi dari "Log File" dalam konteks keamanan? {
+    =A. Menyediakan jejak audit (audit trail) untuk merekonstruksi peristiwa atau mendeteksi aktivitas mencurigakan
+    ~B. Menyimpan salinan lengkap database setiap jam
+    ~C. Mempercepat koneksi ke server
+    ~D. Menampilkan iklan kepada administrator
+    #### Feedback: Log adalah bukti objektif utama dalam investigasi forensik digital. [C1]
+}
+
+// Soal 86: Bloom - Memahami (C2)
+::Q86:: Apa yang dimaksud dengan "Digital Forensics"? {
+    ~A. Memperbaiki komputer yang rusak akibat bencana
+    =B. Proses ilmiah untuk mengidentifikasi, mengumpulkan, dan menganalisis bukti digital untuk keperluan hukum atau audit
+    ~C. Membuat animasi 3D untuk film
+    ~D. Menghapus data secara permanen agar tidak bisa dilacak
+    #### Feedback: Forensik digital menjaga integritas bukti agar dapat diterima di pengadilan. [C2]
+}
+
+// Soal 87: Bloom - Mengaplikasikan (C3)
+::Q87:: Auditor ingin memastikan bahwa email rahasia hanya bisa dibaca oleh penerima yang dituju. Teknologi mana yang digunakan? {
+    ~A. Menggunakan font yang sangat kecil
+    =B. Enkripsi email (seperti PGP atau S/MIME)
+    ~C. Mengirim email hanya di jam kerja
+    ~D. Meminta penerima untuk menghapus email setelah dibaca
+    #### Feedback: Enkripsi menjamin kerahasiaan (Confidentiality) pesan selama perjalanan di jaringan publik. [C3]
+}
+
+// Soal 88: Bloom - Mengingat (C1)
+::Q88:: Apa itu "Key Management" dalam enkripsi? {
+    =A. Proses pengelolaan siklus hidup kunci kriptografi (pembuatan, penyimpanan, distribusi, penghancuran)
+    ~B. Daftar semua kunci pintu di kantor
+    ~C. Manajemen jadwal kerja karyawan
+    ~D. Cara mengatur tombol pada keyboard
+    #### Feedback: Keamanan enkripsi bergantung pada keamanan pengelolaan kuncinya. [C1]
+}
+
+// Soal 89: Bloom - Menganalisis (C4)
+::Q90:: Auditor mengamati bahwa kebijakan keamanan informasi perusahaan belum diperbarui selama 5 tahun. Risiko utamanya adalah... {
+    ~A. Kebijakan tersebut akan terlihat membosankan
+    =B. Kebijakan sudah tidak relevan dengan ancaman siber terbaru, perubahan teknologi (seperti cloud), dan regulasi hukum terkini
+    ~C. Kertas kebijakan akan menjadi kuning dan berdebu
+    ~D. Karyawan akan lupa isi kebijakan tersebut
+    #### Feedback: Kebijakan keamanan harus ditinjau secara berkala agar tetap efektif menghadapi lingkungan ancaman yang dinamis. [C4]
+}
+
+// Soal 90: Bloom - Mengingat (C1)
+::Q90:: Apa yang dimaksud dengan "Data Governance"? {
+    =A. Kerangka kerja untuk mengelola ketersediaan, kegunaan, integritas, dan keamanan data dalam organisasi
+    ~B. Cara pemerintah memata-matai data rakyat
+    ~C. Menghapus data lama secara otomatis
+    ~D. Menjual data kepada perusahaan iklan
+    #### Feedback: Tata kelola data memastikan data dikelola sebagai aset bisnis yang berharga. [C1]
+}
+
+// Soal 91: Bloom - Memahami (C2)
+::Q91:: Manakah yang merupakan contoh serangan "Brute Force"? {
+    ~A. Masuk ke kantor dengan mendobrak pintu secara paksa
+    =B. Mencoba setiap kemungkinan kombinasi karakter secara otomatis untuk menebak password atau kunci enkripsi
+    ~C. Memukul server dengan palu hingga rusak
+    ~D. Mengancam administrator agar memberikan password
+    #### Feedback: Brute force mengandalkan kekuatan komputasi untuk menebak kredensial. [C2]
+}
+
+// Soal 92: Bloom - Mengaplikasikan (C3)
+::Q92:: Auditor ingin meminimalkan risiko "Shoulder Surfing" (orang mengintip layar dari belakang). Kontrol apa yang paling tepat? {
+    ~A. Menggunakan monitor yang sangat gelap
+    =B. Penggunaan filter privasi pada layar monitor (privacy screen)
+    ~C. Memasang kamera di depan mata karyawan
+    ~D. Meminta semua karyawan bekerja di ruangan masing-masing
+    #### Feedback: Filter privasi membatasi sudut pandang layar sehingga hanya bisa dilihat dari depan. [C3]
+}
+
+// Soal 93: Bloom - Mengingat (C1)
+::Q93:: Apa fungsi dari "Security Information and Event Management" (SIEM)? {
+    =A. Mengumpulkan dan menganalisis log keamanan dari berbagai perangkat secara real-time untuk deteksi ancaman
+    ~B. Menyimpan password semua karyawan secara aman
+    ~C. Mempercepat koneksi server ke database
+    ~D. Menghasilkan laporan gaji bulanan otomatis
+    #### Feedback: SIEM adalah alat utama bagi tim SOC untuk memantau keamanan secara holistik. [C1]
+}
+
+// Soal 94: Bloom - Menganalisis (C4)
+::Q94:: Auditor menemukan bahwa kunci Private Key untuk sertifikat website disimpan di folder publik yang dapat diakses semua staf TI. Risikonya adalah... {
+    ~A. Website akan memiliki banyak sertifikat
+    =B. Siapa pun dapat memalsukan identitas website perusahaan atau menyadap komunikasi terenkripsi (Identity Impersonation)
+    ~C. Ukuran file kunci akan membengkak
+    ~D. Private key akan otomatis berubah menjadi Public key
+    #### Feedback: Private key harus dijaga kerahasiaannya dengan sangat ketat (kategori Confidential). [C4]
+}
+
+// Soal 95: Bloom - Mengingat (C1)
+::Q95:: Apa yang dimaksud dengan "Malware"? {
+    =A. Perangkat lunak berbahaya yang dirancang untuk merusak, mengganggu, atau mendapatkan akses tidak sah ke sistem
+    ~B. Perangkat keras yang rusak akibat panas
+    ~C. Software yang harganya sangat mahal
+    ~D. Aplikasi yang sudah kadaluwarsa
+    #### Feedback: Malware mencakup Virus, Worm, Trojan, Ransomware, dan Spyware. [C1]
+}
+
+// Soal 96: Bloom - Memahami (C2)
+::Q96:: Apa perbedaan utama antara Virus dan Worm? {
+    ~A. Virus hanya di komputer, Worm di internet
+    =B. Virus membutuhkan interaksi manusia (eksekusi file) untuk menyebar, sedangkan Worm dapat menyebar secara mandiri melalui jaringan
+    ~C. Worm merusak hardware, Virus merusak software
+    ~D. Tidak ada perbedaan
+    #### Feedback: Kemampuan Worm untuk bereplikasi sendiri membuatnya menyebar jauh lebih cepat di jaringan global. [C2]
+}
+
+// Soal 97: Bloom - Mengaplikasikan (C3)
+::Q97:: Sebuah perusahaan ingin melindungi pusat datanya dari gangguan lonjakan listrik tiba-tiba (Spike). Perangkat apa yang diperlukan? {
+    ~A. Kipas angin besar
+    =B. Surge Protector atau Stabilizer
+    ~C. Modem ADSL
+    ~D. Mouse nirkabel
+    #### Feedback: Surge protector melindungi sirkuit elektronik sensitif dari kerusakan akibat tegangan tinggi mendadak. [C3]
+}
+
+// Soal 98: Bloom - Mengingat (C1)
+::Q98:: Apa itu "Biometric Template"? {
+    =A. Representasi digital dari karakteristik fisik (sidik jari/wajah) yang disimpan di sistem untuk perbandingan otentikasi
+    ~B. Foto asli sidik jari yang ditempel di pintu
+    ~C. Gambar wajah semua karyawan yang dipajang di lobi
+    ~D. Alat untuk mencetak sidik jari palsu
+    #### Feedback: Sistem biometrik biasanya menyimpan nilai matematis (hash/template), bukan foto asli, untuk alasan privasi. [C1]
+}
+
+// Soal 99: Bloom - Menganalisis (C4)
+::Q99:: Auditor menemukan bahwa tidak ada "Security Baseline" untuk konfigurasi server baru. Akibatnya... {
+    ~A. Setiap server akan memiliki performa yang sama
+    =B. Setiap server dikonfigurasi secara tidak konsisten, yang berpotensi membiarkan celah keamanan terbuka pada server tertentu
+    ~C. Biaya instalasi server akan menjadi nol
+    ~D. Tidak ada dampak selama adminnya rajin
+    #### Feedback: Baseline memastikan standar keamanan minimum diterapkan pada setiap sistem yang baru diinstal. [C4]
+}
+
+// Soal 100: Bloom - Mengingat (C1)
+::Q100:: Apa peran utama auditor IS dalam perlindungan aset informasi? {
+    ~A. Menangkap hacker dan membawanya ke penjara
+    =B. Mengevaluasi apakah kontrol keamanan yang ada telah memitigasi risiko secara efektif sesuai dengan profil risiko organisasi
+    ~C. Menulis kode enkripsi baru untuk perusahaan
+    ~D. Menentukan password untuk setiap karyawan
+    #### Feedback: Auditor memberikan opini independen tentang kekuatan dan efektivitas postur keamanan organisasi. [C1]
+}
